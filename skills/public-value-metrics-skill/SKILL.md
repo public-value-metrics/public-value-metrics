@@ -5,6 +5,10 @@ description: Answer public value questions and build value-for-money arguments (
 
 # Public value metrics — applying this repo
 
+This is a content repo (64 Markdown topics, 131 locale directories), not software: nothing to install.
+Read files directly, or browse the published site (SvelteKit, `public-value-metrics.github.io/`).
+The maintainer-side skill is `public-value-metrics-maintainer-skill`; this one is for using the book.
+
 This repo (`locales/<locale>/topics/<slug>/index.md`, e.g.
 `locales/en-gb-oxendict/topics/social-return-on-investment/index.md`) is a curated reference: one
 file per metric or concept, each with a definition, why it matters, the method, a worked example,
@@ -84,3 +88,9 @@ re-verifying before it goes into a live business case.
   countries have their own appraisal guides and deprivation indices.
 - Don't present a computed metric without at least one caveat from that topic's Pitfalls section
   when it's plausibly relevant.
+
+## Locales and troubleshooting
+
+- English default is `en-gb-oxendict` (topics under `topics/`). Other locales translate both the topics directory name and each slug (for example `locales/cs-001/témata/...`); find the equivalent topic via the identical `.locale-peer-id` file, not by guessing the slug.
+- Topic slug not found: copy it from `README.md`, which links every topic with a one-line hook. `llms.txt` / `llms.json` on the built site list everything for machine use.
+- Each locale has an `index.md` Contents page listing its topics.
