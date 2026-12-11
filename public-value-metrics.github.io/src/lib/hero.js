@@ -540,6 +540,10 @@ export const HERO = {
  "gu-in": {
   "tagline": "સોફ્ટવેર એન્જિનિયરો માટે જાહેર મૂલ્યનું ગણિત, ઉદાહરણો અને તર્ક.",
   "translations": "અનુવાદો: "
+ },
+ "ha-ng": {
+  "tagline": "Lissafi, misalai da hujjoji kan ƙimar jama'a ga injiniyoyin manhaja.",
+  "translations": "Fassarori: "
  }
 };
 
@@ -632,6 +636,7 @@ export const ENDONYMS = {
  "gu-001": "ગુજરાતી",
  "gu-in": "ગુજરાતી (ભારત)",
  "ha-001": "Hausa",
+ "ha-ng": "Hausa (Najeriya)",
  "he-001": "עברית",
  "hr-001": "Hrvatski",
  "hr-hr": "Hrvatski (Hrvatska)",
