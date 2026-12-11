@@ -1,55 +1,51 @@
-# Efektiivse altruismi kuluefektiivsus
+# Efektiivse altruismi kulutõhusus
 
-Efektiivse altruismi (EA) kuluefektiivsuSe-räsoNeerimine rangjastab heategevuslikke interventsioone heA koGuSe järGi — enamasti väljendatuNa kui päästetud eluSid, või saavutatuD tervist, dollari kulutatuD kohta — ja suunab raha, kuhu interventsioon ostab kõige rohkem head marginaaLiL. GiveWell on feldi kõige mõjuKaM praktikant: see avaldab selgeSõnaliseD, uuendatuD kulu-pr.-eluSt-päästetuD ja kulu-pr.-tulemuS-hinnanguid lühikeseLe nimekirjaLe "top-heategevusorganisatsioonideSt," ja soovitab annetajaTel anda, millELe praegu on ruumi rohkemaKs rahastamiSeKs parimAl määrAl.
+Efektiivse altruismi (EA) kulutõhususe arutluskäik järjestab heategevuslikke sekkumisi hea koguse järgi — enamasti väljendatuna päästetud eludes või saavutatud tervisekasus kulutatud dollari kohta — ja suunab raha sellesse sekkumisse, mis ostab piiril kõige rohkem head. GiveWell on valdkonna mõjukaim praktik: see avaldab väikese „tippheategevusorganisatsioonide“ nimekirja kohta selgesõnalisi, ajakohastatud hinnanguid kulu kohta päästetud elu ja tulemuse kohta ning soovitab annetajatel anda sellele, kellel on praegu parima määraga ruumi lisarahastuseks.
 
 ## Miks see on oluline
 
-GiveWell nimetab kuluefektiivsuSe juhtivaKs kriteeriumiKs oma avaldatuD metodoloogiaS: see otsiB evidentsiL-põhiseid interventsioone, hindab nende kuluefektiivsuSt ühiseS ühikuS, ja rangjastab üle täiesti seostuSetutE sihtidE — voodiVõrgud malaariA vastu, A-vitamiini-lisandus, kontant-ülekanded, vaktSiini-stimuleerimiSe-makseD — üksikuL telgEl. See on otseNe import QALY/DALY-stiiL-räsoNeerimisest tervishoiuEkonoomikaSt filantroopiaSSE: nagu tervishoiuSüsteem küsib "kui palju QALYd naela kohta marginaaLiL," küsib GiveWell "kui palju eluSid, või eluAastaid, dollari kohta marginaaLiL," ja käsitleb sihTe asendatavaTeNa, kord kui need on konverteeritud sellESSE ühiSeSSE ühikuSSE. Vaata [kuluefektiivsuse analüüs valitsuses](../kuluefektiivsuse-analüüs-valitsuses/) sellE räsoNeerimis-raamistikU avaliku-sektori-nõbU jaoks.
+GiveWell nimetab oma avaldatud metoodikas kulutõhusust peamiseks kriteeriumiks: see otsib tõenditega toetatud sekkumisi, hindab nende kulutõhusust ühises ühikus ja järjestab sellel ühel teljel täiesti seosetuid eesmärke — malaariavastased voodivõrgud, A-vitamiini lisandid, rahaülekanded, vaktsineerimise stiimulmaksed. See on QALY/DALY-laadse arutluskäigu otsene ülevõtmine tervishoiuökonoomikast filantroopiasse: nii nagu tervishoiusüsteem küsib „mitu QALY-t naela kohta piiril“, küsib GiveWell „mitu elu või eluaastat dollari kohta piiril“ ja käsitleb eesmärke pärast ühisesse ühikusse teisendamist asendatavatena. Vt selle arutlusraamistiku avaliku sektori sugulase kohta [kulutõhususe analüüs valitsuses](../kuluefektiivsuse-analüüs-valitsuses/).
 
-Kõige tsiteerituM GiveWell-figuur puudutab Against Malaria Foundationi (AMF), mis distribUeerib insektitSiidiGa-töödeldud voodiVõrke. GiveWell'i avaldatud läbitöötatud näiteS (tõmmatud 2020-rahastamiSe-andmeTeST) rahastaS ligikaudu $4500 piisavalt võrke, et vältida ühT surmA, pärast arvesse võtmist imperfektseST võrgu-kasutuSest, baasJoonE-mortaliteediST ilma võrkudeTa, ja kohandumiST funginguLe — võimaluSeLe, et AMF oleks saanud osa sellest rahastamiSeST teiStelt annetajaTelt uanset. GiveWell on selgeSõnaline, et see figuur liigub üle aja ja üle geograafiate, kuna malaariA levik, võrgu-kulud, ja rahastuSE-lünGad muutuvaD, ja et eluD päästmiSe kulu üldiselt eeldataKse tõuSvaKs aja jooksul, kuna odavaimad võimalused võetaKse eKs; see on illustratiivne näide meetodiST, mitte fikseeritud hind.
+Enim tsiteeritud GiveWelli näitaja puudutab Against Malaria Foundationit (AMF), mis jagab insektitsiidiga töödeldud voodivõrke. GiveWelli avaldatud näites (2020. aasta rahastusandmete põhjal) rahastas ligikaudu $4500 piisavalt võrke ühe surma ärahoidmiseks, arvestades ebatäiuslikku võrkude kasutust, suremust ilma võrkudeta ja korrektsiooni asendatavuse (funging) jaoks — võimalust, et AMF oleks osa sellest rahast saanud teistelt annetajatelt niikuinii. GiveWell ütleb selgesõnaliselt, et see näitaja muutub ajas ja geograafiliselt, kui malaaria levimus, võrkude hind ja rahastuslüngad muutuvad, ning et elu päästmise kulu eeldatakse üldiselt aja jooksul tõusvat, sest kõige odavamad võimalused kasutatakse ära esimesena; see on meetodi näide, mitte fikseeritud hind.
 
 ## Arvutus
 
 ```
-Kuluefektiivsus = interventsiooni kulu / toodetuD heA
-                 ühikuD (nt $ eluSt päästetuD, $ DALY
-                 vältatuD, $ QALY)
+Kulutõhusus = sekkumise kulu / toodetud hea ühikud
+              (nt $ päästetud elu kohta, $ ärahoitud DALY kohta, $ QALY kohta)
 
-GiveWelli kett voodiVõrgu-programmiLe, illustratiivselt:
-  $ ostetud ja tarnitud võrgu kohta
-    ÷ tegelikult kasutatuD võrkude osa
-    ÷ kaitstud inimest võrgu kohta
-    × baasJoonE-aastane-mortaliteet ilma võrkudeTa
-    × mortaliteedi-vähenemine, mis on omistatav võrgu-
-      kasutamiseLe (RCT-evidentsIst)
-    × kaitSe-aastate arv võrgu kohta
-    ÷ kohandus funginguLe (raha, mis nihutab teisi
-      annetajaid)
-  = $ eluSt päästetuD (netoNa kontrafaktuaalseteST
-    rahastamiSe-efektiDest)
+GiveWelli ahel voodivõrkude programmi puhul, illustratiivselt:
+  $ ostetud ja kohale toimetatud võrgu kohta
+    ÷ tegelikult kasutatud võrkude osakaal
+    ÷ võrgu kohta kaitstud inimesed
+    × aastane suremus ilma võrkudeta
+    × võrgu kasutamisele omistatav suremuse vähenemine (RCT tõenditest)
+    × kaitseaastad võrgu kohta
+    ÷ asendatavuse korrektsioon (raha, mis tõrjub välja teiste annetajate rahastuse)
+  = $ päästetud elu kohta (kontrafaktuaalse rahastuse mõjust puhastatult)
 ```
 
-See kett on oluline, sest igA astE on kohT, kus kuluefektiivsuSe-hinnangud tavaliselt läheb valeSti — vaata lõksud allPool — ja sest see teeb selgeSõnaliseKs, et "kulu eluSt päästetuD kohta" ei ole mitte kunagi toores vaadeldAv hind; see on modelleeritud hinnang, ehitatud mitmeteST eraldi ebaKindlAteST sisendiTest.
+See ahel on oluline, sest iga samm on koht, kus kulutõhususe hinnangud sageli eksivad — vt lõkse allpool —, ja sest see teeb selgeks, et „kulu päästetud elu kohta“ ei ole kunagi toores täheldatud hind; see on modelleeritud hinnang, mis on ehitatud mitmest eraldi ebakindlast sisendist.
 
 ## Läbitöötatud näide
 
-Kaks hüpoteetiLiSt interventsiooni, mõlemad evidentsiL-põhiseD, konkureerivad samaLe marginaalseLe £100 000:
+Kaks hüpoteetilist sekkumist, mõlemad tõenditega toetatud, konkureerivad samade piiril olevate £100 000 pärast:
 
-- **VoodiVõrGud (AMF-stiiL)**: ligikaudu $4500 eluSt päästetuD kohta GiveWell'i avaldatud läbitöötatud näiteS, mis on tõmmatud 2020-andmeteST, mis tähendab ligikaudu 20 eluSid päästetuD £100 000 kohta, sõltuvalt vahetusKurSist ja kasutatuD aasta.
-- **UssiVastasE-ravi-programm**: puudub plausiBel mortaliteedi-kasu üldSe, kuid tugeV evidenTS pikaAjalisTeST sissetuleku-kasVudeST lapsPoLvE ussiVastaseST ravist; GiveWell väärtusTab sellE sissetuleku-kasvu-termineis, mitte eluSid-päästetuD, mis muudab selle raskeKs võrreldA otse voodiVõrkudeGa ühiSeTa ühikuTa. GiveWell kasutab selgeSõnalist "moraalseD kaalud"-raamistikKu, konverteeriMaKs mõlemad üheKs siseMiseKs ühikuKs rangjastamiSeKs.
+- **Voodivõrgud (AMF-i laadne)**: ligikaudu $4500 päästetud elu kohta GiveWelli avaldatud näites 2020. aasta andmete põhjal, st väga ligikaudu 20 päästetud elu £100 000 kohta, sõltuvalt kasutatud vahetuskursist ja aastast.
+- **Ussirohu programm**: üldse mitte usutavat suremuskasu, kuid tugevad tõendid lapsepõlves ussirohu andmise pikaajalise sissetulekukasu kohta; GiveWell väärtustab seda sissetulekukasu, mitte päästetud elude kaudu, mistõttu on seda ilma ühise ühikuta raske voodivõrkudega otse võrrelda. GiveWell kasutab selgesõnalist „moraalsete kaalude“ raamistikku, et teisendada mõlemad järjestamiseks üheks sisemiseks ühikuks.
 
-EA-meetodi distsipliin on sundiDA sedA võrdlust avatuSSE, mitte rahastaDa mõlemat, sest mõlemad "kõlavaD hästi." Vaata [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) ekvivalentSe sundiva funktsiooni jaoks, mida kasutavaD britiD sotsiaalseD ettevõtted ja kohaliKud tellijad, mis küsib sama küsimuSE — mis on parim tulu naela kohta — monetiseeritud-väärtuSe idioomiS, mitte eluD/DALY-idioomiS.
+EA meetodi distsipliin seisneb selles, et see sunnib võrdluse avalikuks, selle asemel et rahastada mõlemat, sest mõlemad „kõlavad hästi“. Vt [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) samaväärse sundmehhanismi kohta, mida kasutavad Ühendkuningriigi sotsiaalsed ettevõtted ja kohalikud teenuste tellijad ning mis esitab sama küsimuse — mis on parim tulu naela kohta — rahaliselt väärtustatud väärtuse, mitte elude/DALY-de keeles.
 
 ## Seos tarkvaraarendusega
 
-Insenerid, mis ehitavad annetaja-platvorme, grAndi-sobitamiSe-riistaD, või impact-dashboardiD EA-tasakaalustatuD rahastajaTeLe (Open Philanthropy, GiveWell ise, efektiivse-andmise-platvormid nagu Giving What We Can), vajavad kuluefektiivsuSe-hinnanguid esitaDA vahemikKudeNa angeTud eeldusTeGa, ei üksikuTe arVudeNa — alusOlev mudel oMab mitu multiplikatiivsEt ebaKindlAt sisendit, ja selle kollapseerimine üheKs figuuriKs dashboardiL misRepresenteerib usalduSt, mida GiveWell ise väidab. Versioneeri iga hinnang avaldamiSe-kuupäeva järGi; GiveWell revideerib oma numbrid, mõnikord oluliselt, kuna uus RCT-evidentS või rahastamiSe-lünGa-andmed saabub, ja platvorm, mis cacheb vana figuuri, läheb vaikselt valeKs.
+Insenerid, kes ehitavad EA-suunitlusega rahastajatele (Open Philanthropy, GiveWell ise, efektiivse annetamise platvormid nagu Giving What We Can) annetusplatvorme, toetuste sobitamise tööriistu või mõjutöölaudu, peavad esitama kulutõhususe hinnanguid vahemikena koos nimetatud eeldustega, mitte üksikute numbritena — aluseks oleval mudelil on mitu korrutuslikku ebakindlat sisendit, ja selle kokkusurumine töölaual üheks numbriks esitab valesti kindluse, mida GiveWell ise nimetab. Versioonige iga hinnang avaldamiskuupäeva järgi; GiveWell vaatab oma numbreid uute RCT tõendite või rahastuslünkade andmete saabudes üle, mõnikord oluliselt, ja platvorm, mis hoiab vana numbrit vahemälus, muutub vaikselt valeks.
 
 ## Lõksud
 
-- **KuluefektiivsuSe-hinnangu käsitlemine fikseeritud hinnaNa.** See on mudeli-väljund mitmeteGA ebaKindlAtEGa multiplikatiivseteGa sisendiTeGa (kasutuSE-määrad, baasJoonE-mortaliteet, funginguLe-kohandus); angma kuupäev ja versioon.
-- **Fungingu/nihutamise ignoreerimine.** Organisatsiooni rahastamine, mis oleks saanud raha teiST annetajaST niikuinii, ostab vähem kontrafaktuaalSt heaD, kui pealKiri soovitab — vaata [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ja [nihutamine ja omistamine](../nihutamine-ja-omistamine/).
-- **Võrdlemine üle inkompatiibleD ühikuteST konverteerimaTa.** "Elud päästetuD" ja "sissetulek saaduD" ei ole otse võrreldAvad ühEta selgeSõnaliseta moraalsetE-kaalude-raamistikuTa; nende esitamine kõrvuTi, nagu oleksid need sama, on kategooriA-viga.
-- **SihtVaLdkonna-tunneliVaade.** Rangjastamine ainult üheS sihtVaLdkonnaS (nt ainult globaalseD tervise-heategevusorganisatsioonid) ja võitja nimetamine "kõige kuluefektiivsemaKs heategevusorganisatsiooniKs" üleHindab väidet; GiveWell'i tvär-sihT-rangjastus on tahtLikuLt kitsaS (globaalne tervis ja heaolu), mitte universaalne.
+- **Kulutõhususe hinnangu käsitlemine fikseeritud hinnana.** See on mudeli väljund mitme ebakindla korrutusliku sisendiga (kasutusmäärad, baassuremus, asendatavuse korrektsioon); nimetage kuupäev ja versioon.
+- **Asendatavuse/väljatõrjumise eiramine.** Organisatsiooni rahastamine, mis oleks raha teiselt annetajalt niikuinii saanud, ostab vähem kontrafaktuaalset head, kui pealkiri viitab — vt [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ning [väljatõrjumine ja omistamine](../nihutamine-ja-omistamine/).
+- **Ühildumatute ühikute võrdlemine ilma teisenduseta.** „Päästetud elud“ ja „sissetulekukasu“ ei ole ilma selgesõnalise moraalsete kaalude raamistikuta otse võrreldavad; nende kõrvuti esitamine nii, nagu oleksid need võrreldavad, on kategooriaviga.
+- **Valdkonnatunneli nägemine.** Ainult ühe valdkonna sees järjestamine (nt ainult globaalse tervise heategevusorganisatsioonid) ja võitja nimetamine „kõige kulutõhusamaks heategevusorganisatsiooniks“ liialdab väitega; GiveWelli valdkondadeülene järjestus on teadlikult kitsas (globaalne tervis ja heaolu), mitte universaalne.
 
 ## Allikad
 

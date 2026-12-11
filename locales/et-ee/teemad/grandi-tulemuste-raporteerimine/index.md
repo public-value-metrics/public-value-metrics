@@ -1,51 +1,47 @@
-# Grandi tulemuste raporteerimine (IRIS+)
+# Toetuste tulemuste aruandlus (IRIS+)
 
-GrandI tulemuste raporteerimine on praktika, kus grAndi-saajad raporteerivad standardiseeritud, võrreldAvad tulemusMõõdikud tagasi rahastajateLe — vastuPidiselT selleLe, et iga rahastaja leiuTab oma skräddersyd raporteerimis-malli. IRIS+, mida vedaB Global Impact Investing Network (GIIN), on kõige laialDaseMalt vastuVõetud selline standard: katalooG eelUuritud sotsiaalseteST, keskkonnaLikeST, ja finantsiliSteST jõuDluSE-mõõdikuTest, mida impact-investorid ja, üha enam, grAndi-andvaD fondid nõuavaD või soovitavaD grAndi-saajateLt kasutada.
+Toetuste tulemuste aruandlus on tava, mille kohaselt toetuse saajad raporteerivad rahastajatele standardiseeritud, võrreldavaid tulemusmõõdikuid — vastupidiselt sellele, et iga rahastaja leiutab oma eritellimusel aruandlusvormi. IRIS+, mida haldab Global Impact Investing Network (GIIN), on enim kasutusele võetud selline standard: eelnevalt määratletud sotsiaalsete, keskkonnaalaste ja finantsiliste tulemuslikkuse mõõdikute kataloog, mille kasutamist mõjuinvestorid ja üha sagedamini ka toetusi andvad sihtasutused toetuse saajatelt nõuavad või soovitavad.
 
 ## Miks see on oluline
 
-Enne standardiseeritud raporteerimist küsis igA fond grAndi-saajaTeLt erinevat setTi indikaatoreid erinevaS formaadiS, ja kesksuurUne heategevusorganisatsioon kümneGa rahastajaTeGa saaks jooksutaDa kümme paralleelSEt raporteerimisProtsessi kattuvA töö jaoks — hästi-dokumenteeritud driver raporteerimisKoormaSt, mille vähendamiSeKs grAndi-tulemuste-standardiseerimine eksisteerib. IRIS+ adresseerib sedA, andeS rahastajaTeLe ja grAndi-saajateLe jagatuD vokabulaariGa: TuumAMõõdikuTe-settiD grupeeritud teemA järGi (nt taskukohane eluase, puhas-energia-ligiPääs, finantsiline inklusioon), igA mõõdik defineeritud piisavalt täpselt, et "loodud töökohad" või "teenindatuD leibkonnad" tähendaVad sama asja, ükskõik, kes seda raporteerib, ja joondatuD ÜN-i Sustainable-Development-Goals'iGa, nii et rahastaja saab rulliDA grAndi-saaja-tasandi andmed üles portfelli-tasandi-SDG-narratiiviKs. GIIN raporteerib, et IRIS-mõõdikuid kasutab roughLy pool impact-investoriST ja suuR enamuS fondI-halduriST, pankaDest, ja arenguFinants-institutsioonideST, mis on aktiivsed selles valdkonnaS.
+Enne standardiseeritud aruandlust küsis iga sihtasutus toetuse saajatelt erinevat näitajate kogumit erinevas vormingus, ja kümne rahastajaga keskmise suurusega heategevusorganisatsioon võis kattuva töö kohta pidada kümmet paralleelset aruandlusprotsessi — hästi dokumenteeritud aruandluskoormuse põhjus, mille vähendamiseks toetuste tulemuste standardiseerimine olemas ongi. IRIS+ lahendab selle, andes rahastajatele ja toetuse saajatele ühise sõnavara: teemade kaupa rühmitatud põhimõõdikute kogumid (Core Metrics Sets) (nt taskukohane eluase, puhta energia kättesaadavus, finantskaasatus), kus iga mõõdik on määratletud piisavalt täpselt, et „loodud töökohad“ või „teenindatud leibkonnad“ tähendaks sama, ükskõik kes seda raporteerib, ja mis on seotud ÜRO säästva arengu eesmärkidega, nii et rahastaja saab toetuse saajate tasandi andmed koondada portfelli tasandi SDG-narratiiviks. GIIN teatab, et IRIS-e mõõdikuid kasutab ligikaudu pool mõjuinvestoritest ning valdav enamik valdkonnas tegutsevatest fondijuhtidest, pankadest ja arengu finantseerimise asutustest.
 
-Standardiseerimine on kõige oluliseM, kus see interakteerub [tulemustega versus väljunditeGa](../tulemused-versus-väljundid/): IRIS+ lükkab raporteerimist defineeritud tulemuSe- ja impact-mõõdikuTe suunas, selle asemel, mida grAndi-saaja eksisteerivA juhtumiHalDuSe-süsteem juhuslikult logib, mis on täpselt lünk, mida [kulu tulemuse kohta](../kulu-tulemuse-kohta/) versus [kulu abiSaaja kohta](../kulu-abisaaja-kohta/) kirjelDaVaD.
+Standardiseerimine on kõige olulisem seal, kus see puutub kokku teemaga [tulemused versus väljundid](../tulemused-versus-väljundid/): IRIS+ suunab aruandlust määratletud tulemus- ja mõjumõõdikute poole, mitte selle poole, mida toetuse saaja olemasolev juhtumihaldussüsteem juhtumisi logib, ja see on täpselt see lõhe, mida kirjeldab [kulu tulemuse kohta](../kulu-tulemuse-kohta/) versus [kulu abisaaja kohta](../kulu-abisaaja-kohta/).
 
 ## Arvutus
 
-GrandI tulemuste raporteerimine on raamistik ja protsess, mitte formula:
+Toetuste tulemuste aruandlus on raamistik ja protsess, mitte valem:
 
 ```
-1. Rahastaja valib TuumAMõõdikuTe-setti, mis on relevantne
-   grAndi teemaLe (nt IRIS+ "Financial Inclusion" või
-   "Sustainable Agriculture")
-2. Igal mõõdikul on fikseeritud definitsioon, ühik, ja
-   arvutusMeetod, mida avaldab GIIN — ei leiuTatuD pr.-
-   rahastaja
-3. GrAndi-saaja raporteerib vastu samaDeLe mõõdiku-
-   definitsioonidEle üle kõikidE oma rahastajatE, kasutaDES
-   sedA standardIt, lõiGaTes dupliTseeritud raporteerimis-
-   vaeva
-4. Rahastaja agregeerib grAndi-saaja-tasandi mõõdikuD
-   portfelli-tasandi raporteerimiSeKs, võrreldAv aasta-
-   aasta ja üle grAndi-saajateST, kasutaDES sama mõõdikuT
+1. Rahastaja valib toetuse teemaga seotud põhimõõdikute kogumi
+   (nt IRIS+ „Financial Inclusion“ või „Sustainable Agriculture“)
+2. Igal mõõdikul on GIIN-i avaldatud fikseeritud määratlus, ühik ja
+   arvutusmeetod — mitte iga rahastaja jaoks eraldi leiutatud
+3. Toetuse saaja raporteerib samade mõõdikumääratluste järgi kõigile
+   sama standardit kasutavatele rahastajatele, vähendades topeltaruandlust
+4. Rahastaja koondab toetuse saajate tasandi mõõdikud portfelli tasandi
+   aruandluseks, mis on võrreldav aastast aastasse ja sama mõõdikut
+   kasutavate toetuse saajate vahel
 ```
 
-EfektiivsuSe-kasv on kombinatoriaalne: N rahastaja × M grAndi-saaja standardiseerimine ühEle jagatud vokabulaariLe pöörab N×M skräddersyd raporteerimisSuhted roughLy N+M kaardistusEKs vastu üheLE standardiLe.
+Tõhususe kasv on kombinatoorne: N rahastaja × M toetuse saaja viimine ühisele sõnavarale muudab N × M eritellimusel aruandlussuhet ligikaudu N + M vastavuseks ühe standardiga.
 
 ## Läbitöötatud näide
 
-**GrAndi-saaja kolmeGa rahastajaGa, enne standardiseerimist**: raporteerib "inimest teenindatuD" Rahastaja 1-le kasutaDES peaArVU-definitsiooni, "abiSaajaid jõutuD" Rahastaja 2-le kasutaDES leibkonna-definitsiooni, ja "individuaalid mõjutatuD" Rahastaja 3-le kasutaDES teenuSe-episoodi-definitsiooni (nii et üks isik, mis külastab kaks korda, loeB kaks korda). Kolm raportit, kolm numbrit, mitte ükS võrreldAv, ja mitte ükS võrreldAv teiST grAndi-saaja numbriteGa, isegi sama rahastajA portfelli sees.
+**Kolme rahastajaga toetuse saaja enne standardiseerimist**: raporteerib rahastajale 1 „teenindatud inimesed“ peaarvu määratluse järgi, rahastajale 2 „jõutud abisaajad“ leibkonna määratluse järgi ja rahastajale 3 „mõjutatud isikud“ teenusepisoodi määratluse järgi (nii et kaks korda külastanud inimene loetakse kaks korda). Kolm aruannet, kolm numbrit, mitte ükski võrreldav ja mitte ükski võrreldav teise toetuse saaja numbritega isegi sama rahastaja portfelli sees.
 
-**Sama grAndi-saaja IRIS+ all**: raporteerib vastu defineeritud IRIS+-individuaalid-jõutuD-mõõdikuLe koos defineeritud tulemusMõõdikuGa relevantsEST TuumAMõõdikuTe-setiST, kasutaDES GIINi avaldatud arvutusMetodoloogiat mõlemaLe. Kõik kolm rahastajat saavaD nüüD samA numbri, arvutatud sama viisil, ja saavaD võrrelDA sellE grAndi-saaja kulu IRIS+-defineeritud ühikuLe vastu teiStE grAndi-saajateGa oma portfellis, kasutaDES identilist mõõdikut — ekvivalent, raporteerimiS-infrastruktuuri-skaalal, jagatud [ühikukulu andmebaaSi](../ühikukulu-andmebaasid/) omamiseLe.
+**Sama toetuse saaja IRIS+ alusel**: raporteerib määratletud IRIS+ jõutud isikute mõõdiku järgi koos asjakohase põhimõõdikute kogumi määratletud tulemusmõõdikuga, kasutades mõlema puhul GIIN-i avaldatud arvutusmetoodikat. Kõik kolm rahastajat saavad nüüd sama numbri, mis on arvutatud samal viisil, ja saavad võrrelda selle toetuse saaja kulu IRIS+ määratletud ühiku kohta teiste oma portfelli toetuse saajatega identse mõõdiku abil — aruandlustaristu mastaabis samaväärne ühise [ühikukulude andmebaasi](../ühikukulu-andmebaasid/) olemasoluga.
 
 ## Seos tarkvaraarendusega
 
-GrAndi-halDuSe-platvormid peaksid käsitlema IRIS+-mõõdiku-identifikaatoreid võõrVõtmeKs, mitte vabaTekstiKs: avaldatuD mõõdiku-koodi säiLitamine koos grAndi-saaja raporteeritud väärtuSeGa (selle asemel, et lokaalSelt leiuTatud väljA nimeGa "abiSaajaD") on, mis muudab tvär-rahastaja- ja tvär-portfelli-agregatSiooni võimalikuKs hiljem, dataKoristusE-projektiTa. Kus platvorm peab toetama rahastajaid, mis ei ole IRIS+ võtnud kasutuselE, on pragmaatiLine disain lubaDA lokaalSE mõõdikU kaardistuSE lähimaLe IRIS+-definitsioonile, selle asemel, et sundiDA iga rahastajaT standardiLe otsekohE — võrreldAvuS paraneb inkrementAalSelt, kuna rohkem graafiST kaardistub jagatud identifikaatoriteLe. Vaata sõsarTeemat [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle kohta, millEKs raporteeritud numbrid peaksid olema kasutatuD arvutamiSeKs, kord kui kogutuD.
+Toetuste haldamise platvormid peaksid käsitlema IRIS+ mõõdikute identifikaatoreid võõrvõtmena, mitte vabatekstina: avaldatud mõõdikukoodi salvestamine toetuse saaja raporteeritud väärtuse kõrvale (mitte kohalikult leiutatud väli nimega „abisaajad“) teeb rahastajate- ja portfellideülese koondamise hiljem võimalikuks ilma andmepuhastusprojektita. Kui platvorm peab toetama rahastajaid, kes pole IRIS+-i kasutusele võtnud, on pragmaatiline lahendus lasta kohalikul mõõdikul vastendada lähima IRIS+ määratlusega, selle asemel et sundida kõiki rahastajaid kohe standardile — võrreldavus paraneb järk-järgult, kui üha suurem osa graafist vastendub jagatud identifikaatoritega. Vt sõsarteemat [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle kohta, mida raporteeritud numbritega pärast kogumist arvutada tuleks.
 
 ## Lõksud
 
-- **IRIS+-vastuVõtu käsitlemine automaatSe võrreldAvuSeNa.** Kaks grAndi-saajat saavaD mõlemad raporteerida vastu samaLe IRIS+-mõõdikuLe ja ikkagi mitte olla võrreldAvad, kui nende alusOlev andmeKvaliteet või kontrafaktuaalseD eeldused erineVaD; standard fikseerib definitsioonid, ei mõõtmiSE-rangust.
-- **RahastajaLeiuTatuD "IRIS-tasakaalustatuD" mõõdikud.** MõõdiK, mis on lihtsalt inspireeritud IRIS+-keeleST, kuid mitte tegelik avaldatuD definitsioon, taasToob fragmentatSiooni, millE lahendamiSeKs standard eksisteerib.
-- **RaporteerimiSE-väsimus üleSelekteerimiSeST.** GrAndi-saaja nõudmine raporteerida vastu terveLe TuumAMõõdikuTe-setile, kui ainult kaks või kolm mõõdikut on otsuSE-relevantseD, taasLooB koormuSE-probleemi standardiseeritud pakenDiS.
-- **Mitte ükS tulemusMõõdik üldSe.** IRIS+ sisaldab mitmeid puhtaST väljundiMõõdikuSt (nt teenindatuD inimeste loenDus); valides ainult neid, ja mitte ükS tulemuSE-tiiri-mõõdikuST, toodab [kulu-abiSaaja-kohta](../kulu-abisaaja-kohta/)-kujuLiSt raporteerimist tulemuste-raporteerimiSe-sildiL.
+- **IRIS+ kasutuselevõtu käsitlemine automaatse võrreldavusena.** Kaks toetuse saajat võivad mõlemad raporteerida sama IRIS+ mõõdiku järgi ja ikkagi mitte olla võrreldavad, kui nende aluseks olevate andmete kvaliteet või kontrafaktuaalsed eeldused erinevad; standard fikseerib määratlused, mitte mõõtmise ranguse.
+- **Rahastaja leiutatud „IRIS-iga joondatud“ mõõdikud.** Mõõdik, mis on vaid inspireeritud IRIS+ sõnastusest, kuid ei ole tegelik avaldatud määratlus, toob tagasi killustatuse, mille lahendamiseks standard olemas on.
+- **Ülevalikust tingitud aruandlusväsimus.** Kui toetuse saajalt nõutakse raporteerimist kogu põhimõõdikute kogumi järgi, kuigi otsuste jaoks on olulised vaid kaks või kolm mõõdikut, taastatakse koormuse probleem standardiseeritud ümbrises.
+- **Tulemusmõõdiku täielik puudumine.** IRIS+ sisaldab palju puhtaid väljundmõõdikuid (nt teenindatud inimeste arv); ainult nende valimine ilma ühegi tulemustaseme mõõdikuta annab tulemusaruandluse sildi all [kulu abisaaja kohta](../kulu-abisaaja-kohta/) kujuga aruandluse.
 
 ## Allikad
 

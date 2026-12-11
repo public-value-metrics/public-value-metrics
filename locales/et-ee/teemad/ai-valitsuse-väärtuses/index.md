@@ -1,80 +1,70 @@
-# AI valitsuse väärtuses
+# AI väärtus valitsuses
 
-AI valitsuSE väärtuSES on nõue, et AI-süsteem, mida kasutatakse avalikus teenuSeS, läbib sama value-for-money- ja avaliku-väärtuse-bari, kui iga muu kulutuSE-otsus — ei madalaMat üheT, sest see on uuDne, ja ei kõrgeMat üheT, sest sellE kardetaKse. See on küsimus, millEle tarneMeeskond peab suutma vastaTa enne, ei pärast, AI-funktsiooni lancEerimist: toodab see rohkem väärtust, kui see kulutab, kord kui garantEerimine, järelevalve, ja risk on ausalt hinnastatuD?
+AI väärtus valitsuses tähendab nõuet, et avalikus teenuses kasutatav tehisintellekti süsteem ületaks sama raha eest saadava väärtuse ja avaliku väärtuse lati nagu iga teine kuluotsus — mitte madalama lati, sest see on uus, ega kõrgema, sest seda kardetakse. See on küsimus, millele tarnemeeskond peab oskama vastata enne, mitte pärast AI funktsiooni käivitamist: kas see loob rohkem väärtust, kui see maksab, kui kindlustamine, järelevalve ja risk on ausalt hinnastatud?
 
 ## Miks see on oluline
 
-Ühendkuningriigi Central Digital and Data Office (CDDO) avaldaS oma Generative AI Framework for Government 2024, ehitaDes varasemaLe interim-juhendiLe juuniST 2023, ja struktureeriS sellE kümnE printsiibi ümber, mis katavaD, mis on generatiivne AI, selle eetiliseD implikatsioonid, riista-turvalisuS, kvaliteedi-garantii-kontrollid, täielikU generatiivsE-AI-elutsükli haldamine, genuine kasutusjuhtumite identifitseerimine, tvär-riiklik koostöö, transparentsuS, oskused, ja juhtimine. RaamistikU insisteerimine "meaningful inimese-kontrolli" ja täieliku-elutsükli-halduSe peal eksisteerib, sest AI-projektI-äriJuhtumiD oMavaD spetsiifilisE ebaõnnestumisMustri, mida muu IT-kulutuS ei oma: pilootI pealKirja-produktiivsuSe-numbEr on lihtne toota ja lihtne üleHinDa, sest see on mõõdetud enne, kui verifikatSiooni-, korrektsiooni-, ja järelevalve-koormuS, millE riist loob, on arvesse võetud. Koos raamistikuGa nõuab Algorithmic Transparency Recording Standard (ATRS), et riiklikud organid avaldaksiD standardiseeritud registri — eesmärk, kasutatuD andmed, jõuDluS, õiglusE-testimine, inimese-järelevalvE-korraldused — algoritmilisTeLe riistaDeLe, millel on signifikantNe mõju otsusteLe indiviide kohta, mis muudab AI-süsteemi garantii-kulu avalikuKs registriKs, ei siseMiseKs hinnanguKs, millE meeskond saaB vaikselt vaheLe jätta.
+Ühendkuningriigi Central Digital and Data Office (CDDO) avaldas 2024. aastal valitsusele mõeldud generatiivse AI raamistiku (Generative AI Framework for Government), tuginedes 2023. aasta juuni ajutistele juhistele. Raamistik on üles ehitatud kümnele põhimõttele, mis käsitlevad seda, mis generatiivne AI on, selle eetilisi mõjusid, tööriistade turvalisust, kvaliteedi tagamise kontrolle, generatiivse AI kogu elutsükli juhtimist, tõeliste kasutusjuhtude leidmist, valitsusasutuste koostööd, läbipaistvust, oskusi ja juhtimist. Raamistik nõuab „sisulist inimkontrolli“ ja kogu elutsükli juhtimist, sest AI projektide äriloogikal on eriomane ebaõnnestumise viis, mida muudel IT-kuludel ei ole: piloodi pealkirjaks olevat tootlikkuse numbrit on lihtne toota ja lihtne paisutada, sest see mõõdetakse enne, kui tööriista tekitatud kontrollimise, parandamise ja järelevalve koormus on arvesse võetud. Raamistiku kõrval nõuab algoritmilise läbipaistvuse registreerimise standard (Algorithmic Transparency Recording Standard, ATRS), et avalik-õiguslikud asutused avaldaksid algoritmiliste tööriistade kohta, millel on üksikisikuid puudutavatele otsustele märkimisväärne mõju, standardiseeritud kirje: eesmärk, kasutatud andmed, toimivus, õigluse testimine ja inimjärelevalve korraldus. Nii saab AI süsteemi kindlustamise kulust avalik teave, mitte sisemine hinnang, mille meeskond võib vaikselt vahele jätta.
 
 ## Arvutus
 
-AI-adoptsioon hinnataKse lisandUseNa standardseLe [value-for-money](../raha-eest-saadav-väärtus/)-hindamiseLe, ei aseNDuseNa sellELe, AI-spetsiifiliseteGa termineiTeGa muudetuD selgeSõnaliseKs, selle asemel, et nad oleksiD foldituD üheKs-ainsaKs "produktiivsuSE-kasvu"-numbriKs:
+AI kasutuselevõttu hinnatakse lisana standardsele [raha eest saadava väärtuse](../raha-eest-saadav-väärtus/) hindamisele, mitte selle asemel, ja AI-spetsiifilised liikmed tuuakse eraldi välja, selle asemel et need ühte „tootlikkuse kasvu“ numbrisse peita:
 
 ```
-AI-süsteemi netoVäärtus =
-    produktiivsuSE-kasv (säästetuD aeg × laetuD personali-
-    kulu)
-  − litsentsi-/compute-kulu
-  − inimese-verifikatSiooni- ja järelevalve-kulu
-    (AI-väljundi kontrollimine enne, kui sellE peal
-    tegutsetakse — see ei kahane nulliLe isegi matuurseTeLe
-    riistaDele)
-  − ATRS-dokumentatSiooni- ja jooksvA-monitoorimiSe-kulu
-  − riski-kohandatuD kahjuKulu vigadeST, kallutatuSeST, või
-    hallutsinatSioonIst, kaalutuD selleGa, kes kannab selle
-    kahju (jaotuslik kaalumine)
+AI süsteemi netoväärtus =
+    tootlikkuse kasv (säästetud aeg × töötaja täiskulu)
+  − litsentsi- ja arvutuskulu
+  − inimkontrolli ja järelevalve kulu (AI väljundi kontrollimine enne
+    selle põhjal tegutsemist — see ei kahane nullini ka küpsete tööriistade puhul)
+  − ATRS-i dokumenteerimise ja pideva seire kulu
+  − riskiga korrigeeritud kahjukulu vigadest, kallutatusest või hallutsinatsioonidest,
+    kaalutud selle järgi, kes kahju kannab (distributional-weighting)
 
-PilootI produktiivsuSE-figuur, mis väljaJätab järelevalve-
-termini, ei ole võrreldAv business-as-usual-kulu-baasJooneGa,
-mis juba sisaldab ekvivalentSE inimese-läbiVaate — vaata AI-
-produktiivsuS-avalikuS-sektoriS fulleMa produktiivsuSE-
-mõõtmise-distsipliini jaoks, millest see laenab.
+Piloodi tootlikkuse arv, milles järelevalve liige puudub, ei ole
+võrreldav tavapärase tegevuse kulubaasiga, mis sisaldab juba
+samaväärset inimkontrolli — vt ai-productivity-in-the-public-sector,
+kust see laiem tootlikkuse mõõtmise distsipliin pärineb.
 ```
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus, mis kasutab generatiivSEt AI-riista, kirjutaMaKs esimesi vastuseid routine-kinnisvaraMaksU-küsimuSteLe**: 25 000 küsimust/aastas, varem käsitletuD täielikult juhtumitöötajaTe poolt keskmiselt 14 minutil/küsimus, laetuD personali-kulu £34/tund.
+**Kohalik omavalitsus kasutab generatiivse AI tööriista, et koostada rutiinsetele kohalikku maksu (council tax) puudutavatele päringutele esimene vastuse mustand**: 25 000 päringut aastas, mida varem käsitlesid täielikult menetlejad keskmiselt 14 minutiga päringu kohta; töötaja täiskulu £34 tunnis.
 
 ```
-BaasJoonE (ei AI) kulu:
-  25 000 × (14/60) × £34 = £198 333/aastas
+Baaskulu (ilma AI-ta):
+  25 000 × (14/60) × £34 = £198 333 aastas
 
-PilootI pealKirjaVäide: AI koostab vastuse 90 sekundiS,
-juhtumitöötaja "lihtsalt läbiVaataB ja saadaB" — väidetuD
-uus aeg on 3 minutit
-  25 000 × (3/60) × £34 = £42 500/aastas
-  → väidetuD sääst £155 833/aastas (näeb transformatiivNe
-    välja)
+Piloodi pealkirjaväide: AI koostab vastuse 90 sekundiga,
+menetleja „ainult vaatab üle ja saadab“ — väidetav uus aeg on 3 minutit
+  25 000 × (3/60) × £34 = £42 500 aastas
+  → väidetav sääst £155 833 aastas (näib murranguline)
 
-TäielikuLt-laetud figuUr, mõõdetuD pärast 3 kuuD live'is,
-ei piloodi käsitSi-valitud test-juhtumites:
-  Tegelik läbiVaate + korrektSiooni-aeg vastuse kohta: 6
-  minutit (koostatuD vastused vajavaD reaalSt toimetamist
-  kompleksSeteLe või emotSionaalselT-sensitiivseteLe
-  küsimusteLe)
-  25 000 × (6/60) × £34 = £85 000/aastas
-  Litsentsi-/compute-kulu: £38 000/aastas
-  ATRS-dokumentatsioon ja kvartaalne bias-/kvaliteedi-
-  monitooring: £14 000/aastas
-  KoGukulu = 85 000 + 38 000 + 14 000 = £137 000/aastas
+Täiskulu arv, mõõdetud pärast 3 kuud reaalset kasutust, mitte
+piloodi hoolikalt valitud testjuhtudel:
+  Tegelik ülevaatuse ja parandamise aeg vastuse kohta: 6 minutit
+  (mustandeid tuleb keeruliste või emotsionaalselt tundlike
+  päringute puhul päriselt toimetada)
+  25 000 × (6/60) × £34 = £85 000 aastas
+  Litsentsi- ja arvutuskulu: £38 000 aastas
+  ATRS-i dokumentatsioon ning kvartaalne kallutatuse ja kvaliteedi seire: £14 000 aastas
+  Kogukulu = 85 000 + 38 000 + 14 000 = £137 000 aastas
 
-Reaalne sääst = 198 333 − 137 000 = £61 333/aastas —
-genuine ja väärT säiLitaDa, kuid hästi allA pooleST
-piloodi pealKirjaVäiteST, ja see nõuDiS ausat järelevalve-
-aja-mõõtmist, ei piloodi parimA-juhtumi-üht, selle
-leiDmiSeKs.
+Tegelik sääst = 198 333 − 137 000 = £61 333 aastas — ehtne ja
+säilitamist väärt, kuid tublisti alla poole piloodi pealkirjaväitest,
+ja selle leidmiseks oli vaja ausalt mõõdetud järelevalveaega,
+mitte piloodi parima juhtumi oma.
 ```
 
 ## Seos tarkvaraarendusega
 
-Siin kohtuvaD [AI-produktiivsuS-avalikuS-sektoriS](../ai-produktiivsus-avalikus-sektoris/) ja see teema: inseneriMeeskonnad, mis ehitavaD AI-funktsiooniD avalikuTeSSE teenusteSSE, oMavaD instrumenteerimiSe, mis muudab "reaalSe" figuuri läbitöötatud näiteS võimalikuKs — logiDes tegelikku läbiVaate-aega, editeerimis-distantsi vaStuSE-mustandi ja saadetud vastuse vahel, ja eskalatSiooni-määrA, selle asemel, et usaldaDA piloodi demo-tingimusi. AI-funktsioonid peaksid olema hinnatud vastu [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 9 (turvaline teenus, kasutaja-privaatsus) ja tvär-refereeritud [riiklikU-sektori-küberturvalisuse-väärtuSeGa](../statsliku-sektori-küberturvalisuse-väärtus/), kus riist puutub kokku kodaniku-andmeteGa, ja mistahes AI-süsteem signifikantSe mõjuGa otsusteLe indiviidiDe kohta vajab ATRS-registrit, enne kui sedA saaB käsitleda hindamiSeKs-valmiS, samal viisil, kui teenus vajab läbitUd [digitaalseS teenusestandardis](../digitaalne-teenusestandard/)-hindamist enne live'i minemist.
+Siin kohtuvad teemad [AI tootlikkus avalikus sektoris](../ai-produktiivsus-avalikus-sektoris/) ja see teema: inseneride meeskonnad, kes ehitavad AI funktsioone avalikesse teenustesse, vastutavad mõõtevahendite eest, mis teevad näite „tegeliku“ arvu üldse võimalikuks. Nad logivad tegelikku ülevaatusaega, mustandi ja saadetud vastuse erinevust (edit distance) ning eskaleerimise määra, selle asemel et usaldada piloodi demotingimusi. AI funktsioone tuleks hinnata [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 9. punkti (turvaline teenus, kasutaja privaatsus) järgi ja võrrelda teemaga [avaliku sektori küberturvalisuse väärtus](../statsliku-sektori-küberturvalisuse-väärtus/), kui tööriist puutub kokku kodanike andmetega. Iga AI süsteem, millel on märkimisväärne mõju üksikisikuid puudutavatele otsustele, vajab ATRS-i kirjet, enne kui seda saab hindamiseks valmis lugeda — samamoodi nagu teenus vajab enne avalikuks tegemist läbitud [digitaalse teenusestandardi](../digitaalne-teenusestandard/) hindamist.
 
 ## Lõksud
 
-- **AI-pesemine.** OlemasolevA reeglI-põhiSE automatSiooni ümbermärgistamine "AI'Ks," tagaMaKs rahastuST või tähelepanuT, mis on märgitud AI-adoptsioonile, ühEta täpsuse- või kallutatuSe-riskidETa, mis tegelikult õigustaVad raamistikU lisaGranskumist.
-- **PilootI produktiivsuse, ei produktsiooni-produktiivsuse mõõtmine.** Piloodid jooksevaD kuraTeeritud test-juhtumitEl engaGEeritud, tähelepanelikuTeGa läbiVaataJateGa; produktsioon jookseb täieliKuL segaseL juhtumiMiksil läbiVaataJateGa, mis aja jooksul arendavaD automatSiooni-kallutatuSe ja alaKontrolliVaD väljundeid — mõlemad moonutavaD ausat järelevalve-kulu-figuuri.
-- **ATRS-registratSiooni vahele jätmine, sest riist "ei ole tõepoolest automatiseeritud otsuseTegeMine".** StandardI tärskel on signifikantNe mõju otsuSeLe indiviidi kohta, millE kõige kodanikuLe-vendaTuD AI-koostamiSe- või triaazh-riistaD täidavaD, isegi kui inimene tehniliselT kinnitab.
-- **Vigade distributsiooniLisE mõjU ignoreerimine.** AI-süsteemi vea-määr, keskmistatuD üle kõigi kasutajaTe, saaB peitA palju kõrgeMA vea- või kallutatuSe-määra spetsiifiliseTeLe grupiDeLe; [jaotusliK kaalumine](../jaotuslik-kaalumine/) peaks olema rakendatud riski-kohandatuD kahju-terminiLe, ei lihtsalt aggregeeritud täpsusE-figuuriLe.
+- **AI-pesu (AI-washing)**: olemasoleva reeglipõhise automaatika ümbernimetamine „AI-ks“, et pääseda ligi AI kasutuselevõtuks eraldatud rahale või tähelepanule, ilma täpsus- ja kallutatusriskideta, mis raamistiku lisakontrolli tegelikult õigustavad.
+- **Piloodi tootlikkuse mõõtmine tootmise tootlikkuse asemel**: piloodid töötavad hoolikalt valitud testjuhtudel ning pühendunud ja tähelepanelike ülevaatajatega; tootmises on kogu segane juhtumite valik ja ülevaatajad, kellel tekib aja jooksul automaatikakallutatus ja kes kontrollivad väljundeid liiga vähe — mõlemad moonutavad ausat järelevalvekulu arvu.
+- **ATRS-i registreerimise vahelejätmine, sest tööriist „ei tee tegelikult automatiseeritud otsuseid“**: standardi lävi on märkimisväärne mõju üksikisikut puudutavale otsusele, ja enamik kodanikele suunatud AI mustandi- või triaaživahendeid ületab selle ka siis, kui inimene formaalselt otsuse kinnitab.
+- **Vigade jaotusliku mõju eiramine**: AI süsteemi kõigi kasutajate keskmine veamäär võib varjata palju kõrgemat vea- või kallutatusmäära teatud rühmadele; [jaotuslikku kaalumist](../jaotuslik-kaalumine/) tuleks rakendada riskiga korrigeeritud kahju liikmele, mitte ainult koondtäpsusele.
 
 ## Allikad
 

@@ -1,73 +1,67 @@
-# Kulu transaktsiooni kohta
+# Kulu tehingu kohta
 
-Kulu transaktsiooni kohta on pealKirjaLinE ühikuEkonoomikA-mõõdik riiklikuLe digiTeenuseLe: koGu kulu kanali tarnimiSeKs, jagatuD lõpetatud transaktsioonide arvuGa. See oli flagship-figuur vanAl GOV.UK Performance Platform'il, ja see on numbEr, mis rahastaS dekaadi "digitaalne-vaikimisi"-investeeringut — mis on täpselt, miks see on ka mõõdik, mida kõige sagedamini manipuleeritaKse.
+Kulu tehingu kohta on valitsuse digiteenuse peamine ühikuökonoomika mõõdik: kanali osutamise kogukulu jagatud selle kaudu lõpetatud tehingute arvuga. See oli vana GOV.UK Performance Platformi lipulaev-näitaja ja see on number, mis rahastas kümme aastat „vaikimisi digitaalse“ investeeringuid — ja just seepärast on see ka mõõdik, millega kõige kergemini manipuleeritakse.
 
 ## Miks see on oluline
 
-Cabinet Office'i 2012. aasta Digital Efficiency Report pani kanali-kulu-võrdluSe termineiS, mis jäivaD kleePuma: digiTaalseD transaktsioonid leiti maksvaD ligikaudu 20 korda vähem kui telefoni teel ja ligikaudu 50 korda vähem kui näost-näGu sarnasteLe kohalikuLe-valitsuSe-teenustEle, illustratiivseteGa numbriteGa ligikaudu £0,15 web-transaktsiooni kohta vastu £2,83 telefoni teel ja £8,62 näost-näGu. See üksik võrdlus saiS õigustamiSeKs 25 näidisteenusELe nimetatuD Government Digital Strategy's ümber-disainimiSeKs, ja igALe osakondliKuLe äriJuhtumiLe, mis on tsiteerinud kanalivahetuSE-säästEt sellest ajaST. FiguUr on genuinely kasulik suurusJärgu-signaaliKs, kuid suhe sõltub täielikult sellEst, mis loetakse kummalgi poolel: aus telefoni-kanali-kulu sisaldab callCentri personaLi, telefoni-lepingut, treeningut ja pindA; aus digiTaalne kulu sisaldab hostimiSt, jooksvaid toote-meeskonna-palki, support-desk-aega ebaõnnestunud teekondadeLe, ja assisteeritud-digiTaalsE kanali, mida nõuab [digitaalne teenusestandard](../digitaalne-teenusestandard/) punkt 5. EemaLDa piisavalt neist digiTaalseLt poolelt ja mistahes teenus näeb odav välja.
+Cabinet Office'i 2012. aasta Digital Efficiency Report esitas kanalikulude võrdluse sõnastuses, mis jäi meelde: digitaalsed tehingud osutusid umbes 20 korda odavamaks kui telefoni teel ja umbes 50 korda odavamaks kui silmast silma, illustratiivsete kohaliku omavalitsuse arvudega ligikaudu £0,15 veebitehingu kohta, £2,83 telefoni teel ja £8,62 silmast silma. See üks võrdlus sai õigustuseks valitsuse digistrateegias nimetatud 25 näidisteenuse ümberkujundamisele ja igale ministeeriumi äriloogikale, mis on sestpeale kanalivahetuse säästudele viidanud. Arv on suurusjärgu signaalina tõesti kasulik, kuid suhe sõltub täielikult sellest, mida kummalgi poolel arvestatakse: õiglane telefonikanali kulu sisaldab kõnekeskuse töötajaid, telefonilepingut, koolitust ja ruume; õiglane digitaalne kulu sisaldab majutust, tootemeeskonna jooksvaid palku, kasutajatoe aega nurjunud teekondade jaoks ja abistatud digikanalit, mida nõuab [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 5. punkt. Eemaldage digitaalselt poolelt piisavalt neist ja iga teenus paistab odav.
 
 ## Arvutus
 
 ```
-Kulu transaktsiooni kohta = koGu allokeeritud kanali-kulu /
-                            lõpetatud transaktsioonid
+Kulu tehingu kohta = kanalile jaotatud kogukulu / lõpetatud tehingud
 
-KoGu allokeeritud kanali-kulu peaks sisaldaMa:
-  + hostimine ja infrastruktuur
-  + produkti-/inseneri-/support-meeskonna-kulu (amortiseeritud)
-  + sisu- ja teenuse-disaini-kulu (amortiseeritud)
-  + assisteeritud-digiTaalsE/ligiPääsetAvuSE-toe-kulu
-  + ebaõnnestumisE-nõudlusE-kulu (kasutajad, mis ebaõnnestuvaD
-    digitaalselt ja langevaD tagasi telefoniLe)
-  − ühekordne ehitusKulu amortiseeritaKse eeldatud teenuse-
-    elueA üle, ei kuluTataKse täielikult esimesEl aastal
+Kanalile jaotatud kogukulu peaks sisaldama:
+  + majutus ja taristu
+  + toote-, inseneri- ja tugimeeskonna kulu (amortiseeritud)
+  + sisu ja teenusedisaini kulu (amortiseeritud)
+  + abistatud digi- ja ligipääsetavustoe kulu
+  + ebaõnnestumisnõudluse kulu (kasutajad, kellel digitaalne nurjub ja kes lähevad telefonile)
+  − ühekordne ehituskulu amortiseeritakse teenuse eeldatava eluea peale,
+    mitte ei kanta tervenisti esimese aasta kuludesse
 
-Levinud raamatuPidamiSE-trikK:
-  "Marginaalne kulu transaktsiooni kohta" (ainult hostimine,
-  kord ehitatud) tsiteeritaKse, kui oleKs see "keskmine kulu
-  transaktsiooni kohta" (koGu kulu sealhulgas meeskond, mis
-  jätkab sellE ehitamist ja käitamist). Need kaks saaVaD
-  erineda 10x või rohkem teenuSeLe suurE, aktiivse tarne-
-  meeskonnaGa.
+Levinud raamatupidamistrikk:
+  „Piirkulu tehingu kohta“ (ainult majutus, kui teenus on valmis) esitatakse
+  nii, nagu oleks see „keskmine kulu tehingu kohta“ (kogukulu koos
+  meeskonnaga, kes seda edasi ehitab ja käitab). Suure aktiivse
+  tarnemeeskonnaga teenuse puhul võivad need erineda 10 korda või rohkem.
 ```
 
 ## Läbitöötatud näide
 
-**Sõiduki-maksu-uuendamiSe-teenus**: 4 miljonit transaktsiooni/aastas.
+**Sõidukimaksu pikendamise teenus**: 4 miljonit tehingut aastas.
 
 ```
-Ainult-marginaalne figuUr (trikK):
-  Ainult hostimine + makse-töötlemine = £180 000/aastas
-  Kulu transaktsiooni kohta = 180 000 / 4 000 000 = £0,045
-  → pealKirjaFiguUr tsiteeritud äriJuhtumis
+Ainult piirkulu (trikk):
+  Ainult majutus + makseteenus = £180 000 aastas
+  Kulu tehingu kohta = 180 000 / 4 000 000 = £0,045
+  → äriloogikas esitatud pealkirjanumber
 
-TäielikuLt-laetud figuUr (aus üks):
-  Hostimine + maksed                     £180 000
-  Produkti-/inseneri-meeskond (8 FTE)     £720 000
-  Support-desk (ebaõnnestunud/küsituD
-  transaktsioonid)                        £310 000
-  AssisteeritUD-digiTaalnE telefoniLiiN    £140 000
-  Total                                   £1 350 000
-  Kulu transaktsiooni kohta = 1 350 000 / 4 000 000 = £0,3375
+Täiskulu (aus number):
+  Majutus + maksed                      £180 000
+  Toote- ja inseneri meeskond (8 FTE)   £720 000
+  Kasutajatugi (nurjunud/küsimustega tehingud) £310 000
+  Abistatud digi telefoniliin           £140 000
+  Kokku                                 £1 350 000
+  Kulu tehingu kohta = 1 350 000 / 4 000 000 = £0,3375
 
-TäielikuLt-laetud figuUr on ikka ligikaudu 8x odavaM, kui
-£2,83-telefoni-kanali-võrdlusObjekt Digital Efficiency
-Reportist — reaalne ja kaitstAv sääst — kuid 7,5x kõrgeM, kui
-ainult-marginaalne figuUr tsiteeritud lühenDatud versioonis.
-Mõlemad numbrid on "tõesed"; ainult üks on võrreldAv telefoni-
-kanali-kuluGa, mille vastu see on sEaDuD.
+Täiskulu on endiselt ligikaudu 8 korda odavam kui Digital Efficiency
+Reporti £2,83 telefonikanali võrdlusalus — päris ja kaitstav sääst —,
+kuid 7,5 korda kõrgem kui lühiteel esitatud ainult piirkulu.
+Mõlemad numbrid on „tõesed“; ainult üks on võrreldav telefonikanali
+kuluga, mille vastu seda pannakse.
 ```
 
 ## Seos tarkvaraarendusega
 
-Kulu transaktsiooni kohta on, kus arhitektuuri-otsused saavaD finants-numbriKs: teenus, mis skaleerub puhTalt automaatSelt ja vajab vähe manuaalSet interventsiooni, viib sellE figuuri allA aja jooksul; üks, mis genereerib kõrgE support-ticket-volümeni segadusTekitaVaTeST vea-olekuTeST, viib selle ülES, hoolimata hostimisE-efektiivsuSeST. See on loomulik kaasnev mõõdik [digitaalseLe teenusestandardile](../digitaalne-teenusestandard/) punkt 10 ("defineeri, mis edu näeb välja nagu, ja avalda jõuDluSe-andmed"), ja [teenuseStandardideLe ja transaktsiooni-mõõdikuteLe](../teenusestandardid-ja-transaktsioonimõõdikud/), mis sätestab fulleMa KPI-setti, mille sees see figuur istuB. See toidab ka otse [kanalivahetuSE-säästuDe](../kanalivahetuse-säästud/)-arvutuSSE ja peaks olema forEenitud vastu [koGu-omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/), nii et platVormi- ja jagatuD-teenuse-üldKulud mitte vaikselt kaotataKs.
+Kulu tehingu kohta on koht, kus arhitektuuriotsused muutuvad finantsnumbriks: teenus, mis skaleerub puhtalt automaatselt ja vajab vähe käsitsi sekkumist, viib selle arvu aja jooksul alla; teenus, mis tekitab segaste veaolekutega palju tugipileteid, viib selle üles, olenemata majutuse tõhususest. See on loomulik kaaslane [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 10. punktile („määratlege, milline näeb välja edu, ja avaldage tulemusandmed“) ning teemale [teenusestandardid ja tehingumõõdikud](../teenusestandardid-ja-transaktsioonimõõdikud/), mis kirjeldab täielikumat KPI-de kogumit, mille osa see arv on. See toidab otse ka [kanalivahetuse säästude](../kanalivahetuse-säästud/) arvutusi ja tuleks ühitada [omamise kogukuluga valitsuse IT-s](../koguomandikulu-statslikus-it-s/), et platvormi ja jagatud teenuste üldkulud ei kaoks vaikselt.
 
 ## Lõksud
 
-- **Marginaalne kulu riietatuD keskmiseKs kuluKs.** AinultHostimiSe-kulu tsiteerimine, kord kui teenus on ehitatud, väljaJättes jooksvA meeskonna, mis hooLDab, itereerib ja suPordib sedA — vaata läbitöötatud näide üleval.
-- **Assisteeritud-digiTaalsE kulu väljaJätmine.** Kanal ei ole "digitaalne-vaikimisi"-compliant, ja selle tõeline kulu ei ole jäädvustatud, kui telefoni-/paberi-fallback, mida nõuab [digitaalne kaasatuS](../digitaalne-kaasatus/), on kulu-arVestatuD eraldi või ignoreeritud.
-- **EbaõnnestumisE-nõudluSe ignoreerimine.** Transaktsioonid, mis alustaVad digitaalselt ja ebaõnnestuvaD, genereeriDes telefoniKõne või paberIVormi uanset, on digiTaalsE kanali kulu, ei kanali, mis püüAb ebaõnnestumise.
-- **Erineva kompleksSuSeGa transaktsioonide võrdlemine üle kanaliTe.** TelefoniKõned käsitlevaD disproportsionaalSelt raskeId juhtumeid (mitmeD ülalPeetavaD, veaKorrektsioon, vulnerabEl taotlejaD); keskmiSE telefoni-kulu võrdlemine keskmiSE digiTaalsE kuluGa üleHindab suhet, vÄlja arvaTud juhul, kui transaktsioonI-miks on sobitatud.
+- **Keskmiseks kuluks maskeeritud piirkulu**: ainult majutuskulu esitamine pärast teenuse valmimist, jättes välja jooksva meeskonna, kes seda hooldab, arendab ja toetab — vt ülaltoodud näidet.
+- **Abistatud digi kulu väljajätmine**: kanal ei vasta „vaikimisi digitaalse“ nõuetele ja selle tegelik kulu ei ole kaetud, kui [digitaalse kaasatuse](../digitaalne-kaasatus/) nõutud telefoni- või paberivaru kalkuleeritakse eraldi või jäetakse tähelepanuta.
+- **Ebaõnnestumisnõudluse eiramine**: tehingud, mis algavad digitaalselt ja nurjuvad ning tekitavad niikuinii telefonikõne või paberivormi, on digikanali kulu, mitte selle kanali kulu, mis nurjumise kinni püüab.
+- **Eri keerukusega tehingute võrdlemine kanalite vahel**: telefonikõned käsitlevad ebaproportsionaalselt keerulisi juhtumeid (mitu ülalpeetavat, vigade parandamine, haavatavad taotlejad); keskmise telefonikulu võrdlemine keskmise digitaalse kuluga liialdab suhtega, kui tehingute segu ei ole viidud vastavusse.
 
 ## Allikad
 

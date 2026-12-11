@@ -1,68 +1,61 @@
-# AI-produktiivsus avalikus sektoris
+# AI tootlikkus avalikus sektoris
 
-MõõdikuD selleLe, mida AI-kodimiSE-assistentS tegelikult teeb inseneri-väljundiLe — soovituSe-vastuvõtu-määraD, kontrollitud-uuringu-kiirenDuSed, PR-throughput, ja koodi-retentsioon — kannaVaD genuinely vastuolulisT evidensiBaasi juba enne avaliku-sektori-piirangute lisamist: andme-klassifikatsioon piirab, millisT osA legacy-ejendiST AI-riist võib üldSe puutuDa, hankimiS-tsüklid tähendavaD, hinnatuD riist on sageli mudeli-generatsiooni vÕrra tagA praegusES kapatsiteediS, ja turvalisuSE-load-nõuDed juhiVaD, kes saaB kasutada sedA millEl.
+Mõõdikud selle kohta, mida AI kodeerimisabi inseneride töö tulemusega tegelikult teeb — soovituste vastuvõtmise määr, kontrollitud uuringute kiirendus, PR-ide läbilaskevõime ja koodi püsimine —, toetuvad sisuliselt vastuolulisele tõendusbaasile juba enne, kui avaliku sektori piirangud lisanduvad. Andmete klassifitseerimine piirab, milliseid pärandsüsteemi osi AI tööriist üldse puudutada tohib; hanketsüklite tõttu on hinnatav tööriist sageli ühe mudelipõlvkonna võrra praegusest võimekusest maas; ja julgeolekukontrolli nõuded määravad, kes ja millega seda kasutada võib.
 
 ## Miks see on oluline
 
-Kaks kõige-tsiteeritumAt kontrollitud uuringut osutaVaD vastandLikuTeLe suunDadeLe. Peng et al.'i 2023. aasta GitHub-Copilot-RCT leiuS, arendajad lõpetasiD greenfield-HTTP-serveri-ülesanDe 55,8 % kiiremiNi Copilot'iGa (1t11m vs. 2t41m, n=95). METR'i 2025. aasta RCT leiuS, kogeNud open-source-arendajad, mis töötasiD *oma matuursETel repositooriumiTel*, oliD 19 % aeglaseMaD varaseGa-2025-AI-riistaGa, samal ajal, kui uskuSid, et oliD ligikaudu 20 % kiireMaD. Mõlemad uuringud on sound; vastuolu on fund — greenfield-ülesanDe-efikaasuS ei ülekaNDu matuursE-kodeBaasI-efektiivsuSeLe, ja suuR osA riiklikuST inseneriTööST on matuursE-kodeBaasi-töö ejendiTel, mis on vanemaD ja idioSinkraatiliseMad, kui mediaan-kommertSliK repositoorium. Central Digital and Data Office'i Generative AI Framework for HMG (2024, <https://www.gov.uk/government/publications/generative-ai-framework-for-hmg>) sätestab printsiibid vastutustuNdlikuLe adoptsiooniLe täpselt sellepärast, et see evidensiBaas ei saaB olla lihtsalt importeeritud tarnija-demonstratSioonideST; osakondadEst eeldatakse, et hindavaD riistaD vastu oma andme-käsitlemiSE- ja turvalisuSE-nõuDeiD enne käiVitamist.
+Kaks enim tsiteeritud kontrollitud uuringut osutavad vastupidistes suundades. Peng jt 2023. aasta GitHub Copiloti randomiseeritud kontrollkatse leidis, et arendajad lahendasid nullist alustatava HTTP-serveri ülesande Copilotiga 55,8 % kiiremini (1 h 11 min vs. 2 h 41 min, n = 95). METRi 2025. aasta randomiseeritud kontrollkatse leidis, et kogenud avatud lähtekoodiga arendajad, kes töötasid *oma küpsetes repositooriumides*, olid 2025. aasta alguse AI tööriistadega 19 % aeglasemad, uskudes samal ajal, et on umbes 20 % kiiremad. Mõlemad uuringud on korralikud; vastuolu ongi tulemus. Nullist alustatava ülesande tõhusus ei kandu üle küpse koodibaasi tulemuslikkusele, ja suur osa valitsuse inseneritööst on küpse koodibaasi töö süsteemides, mis on vanemad ja omapärasemad kui keskmine äriline repositoorium. Central Digital and Data Office'i Generative AI Framework for HMG (2024, <https://www.gov.uk/government/publications/generative-ai-framework-for-hmg>) seab vastutustundliku kasutuselevõtu põhimõtted just seepärast, et seda tõendusbaasi ei saa lihtsalt tarnijate demonstratsioonidest üle võtta; ministeeriumidelt oodatakse, et nad hindaksid tööriistu enne kasutuselevõttu oma andmekäitluse ja turvanõuete järgi.
 
 ## Arvutus
 
 ```
-Vastuvõtu-määr   = vastuvõetuD soovitused / näiDatuD
-                   soovitused
-Retentsiooni-määr = AI-kood, mis ellujääb mergeNi /
-                   vastuvõetud AI-kood
-Kiirenduse-määr   = (t_kontroll − t_AI) / t_kontroll (ainult
-                   kontrollitud võrdlusEST)
-ThroughPuti-delta = Δ mergeTud PR'id/arendaja/nädal
+Vastuvõtumäär     = vastu võetud soovitused / näidatud soovitused
+Püsimismäär       = ühendamiseni (merge) jõudnud AI kood / vastu võetud AI kood
+Kiirendus         = (t_kontroll − t_AI) / t_kontroll  (AINULT kontrollitud võrdlusest)
+Läbilaskevõime muutus = Δ ühendatud PR-id arendaja kohta nädalas
 
-AvaLiku-sektori-kaTvuS-faktor:
-  õigustatuD-kodebaasi-osaKaal = LOC süsteemideL, kus
-    klassifikatsioon (OFFICIAL, OFFICIAL-SENSITIVE, SECRET)
-    lubab riista üldSe
+Avaliku sektori katvustegur:
+  sobiva koodibaasi osakaal = koodiread süsteemides, mille klassifikatsioon
+    (OFFICIAL, OFFICIAL-SENSITIVE, SECRET) lubab tööriista üldse kasutada
 
-VäärtuSE-mudel = arendajad × õigustatuD-kaTvuS × säästetuD
-                aeg × laetuD määr × utiliseerimine
-                — igA term vajab lokaalSt mõõtmist, ja
-                kaTvuS-faktoril ei ole mingit erasektorI-
-                ekvivalenti
+Väärtusmudel = arendajad × sobiv katvus × säästetud aeg × täiskulu määr × kasutusaste
+             — iga liige vajab kohalikku mõõtmist, ja katvusteguril
+             ei ole erasektoris vastet
 ```
 
 ## Läbitöötatud näide
 
-Riiklik osakond piloteerib AI-kodimiSE-assistentI üle 300 arendaja, kuid ainult süsteemid klasseFitseeritud OFFICIAL on õigustatud riista-kasutuSeKs — 70 % ejendiST personali-arvu-allokatSiooni järGi, ülejäänuDeGa 30 % (kõrgeMa-klassifikatsiooni-süsteemid) väljaJäetuD täielikult.
+Ministeerium katsetab AI kodeerimisassistenti 300 arendajaga, kuid tööriista tohib kasutada ainult süsteemides klassifikatsiooniga OFFICIAL — 70 % süsteemidest töötajate jaotuse järgi; ülejäänud 30 % (kõrgema klassifikatsiooniga süsteemid) on täielikult välja jäetud.
 
 ```
-Õigustatud arendajad = 300 × 0,70 = 210
+Sobivad arendajad = 300 × 0,70 = 210
 
-Piloodi tulemus: iseRaporteeritud säästetuD aeg 40 min/päev;
-               mõõdetuD ülesanDe-tasandi-sääst 12 min/päev
-               (0,2t) — METR-tajuMise-lünk, reprodutseeritud
-               reaalseS maailmaS
+Piloodi tulemus: arendajate endi hinnangul säästetud aeg 40 min päevas;
+                 ülesande tasemel mõõdetud sääst 12 min päevas (0,2 h)
+                 — METRi tajulõhe, korratud päriselus
 
-Väärtus-sätA MÕÕDETUD numbEr:
-  210 × 0,2t × 220 päeva × £55/t laetuD × 0,6 utiliseerimine
+Väärtustage MÕÕDETUD arv:
+  210 × 0,2 h × 220 päeva × £55 tunnis täiskulu × 0,6 kasutusaste
   = 210 × 44 tundi × £55 × 0,6
-  = 9240 tundi × £55 × 0,6 ≈ £304 920/aastas kapatsiteet
+  = 9240 tundi × £55 × 0,6 ≈ £304 920 aastas võimekust
 
-Kulu: 210 litsentseeritud kohT × £22/kuu × 12 ≈ £55 440/aastas
+Kulu: 210 litsentsikohta × £22 kuus × 12 ≈ £55 440 aastas
 
-Netto kapatsiteedi-suhe ≈ 304 920 / 55 440 ≈ 5,5:1
+Neto võimekussuhe ≈ 304 920 / 55 440 ≈ 5,5 : 1
 ```
 
-RahastataV roughLy üheL-kolmandikul iseRaporteeritud kasuST, ja ainult pärast, kui klassifikatsiooni-lagi on rakendatuD — kõigi 300 arendaja litsentseerimine iseRaporteeritud figuuri tugevuseL oleKs üleHinnanuD nii õigustatuD populatsiooni, kui tõelist sääsTu.
+Rahastatav ligikaudu kolmandiku ulatuses arendajate endi hinnatud kasust ja ainult pärast klassifikatsiooni lae rakendamist. Kõigi 300 arendaja litsentsimine enesehinnangulise arvu põhjal oleks liialdanud nii sobiva sihtrühma kui ka tegeliku säästuga.
 
 ## Seos tarkvaraarendusega
 
-DistsipliiNid, mis kannavaD otse üle: käivita **pragmaatiliseD katseD** osakonna oma kodebaasil ja reaalseL tickeTidel, ei tarnija-demonstratSiooni-ülesanDeiL, sest METR-tulemus on spetsiifiLiselt matuursE-kodebaasi-fund; käsitle **vastuvõtu-määra proksiNa, ei tulemuseNa** — kõrgE vastuvõtu-määr madalaGa retentsiooniGa on software-ekvivalent üleDiagnosEErimiseLe; paarIsta igA throughput-väide **stabiilsuSE-kontrolliGa**, sest DORA 2025. aasta raport leiuS, AI-adoptsioon tõstab throughput'i, kuid degradeerib muudatuSe-stabiilsust, mis on täpselt netokasu-analüüs, millEKs [DORA-mõõdikud avaliku väärtuse jaoks](../dora-mõõdikud-avaliku-väärtuse-jaoks/) on ehitatud; ja ole aus, et AI-riistaD saaVaD laiendaDa, ei kitsenDaDa, lünka [tehniliSe-võla](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/)-rasKeTel legacy-ejenDitel, sest treeninGuAndmed alaEsindavaD COBOL, 4GL, ja skräddersyd mainframe-koodi levinuD valitsuses, nii et soovituSe-kvaliteet täpselt neiL süsteemidel, mis kõige rohkem vajavaD abi, on sageli nõrgim. See istuB koos laieMa [AI valitsuSe väärtuseS](../ai-valitsuse-väärtuses/)-küsimuseGa ja peaks olema juHiTud samADeST [riiklikU-sektori-küberturvalisuse-väärtuSe](../statsliku-sektori-küberturvalisuse-väärtus/)-piirangutest, mis piiraVad, kus mistahes kolmandA-osapoole-riist üldSe saaB näha koodi või andmeid.
+Otse üle kanduvad distsipliinid: korraldage **pragmaatilisi katseid** ministeeriumi enda koodibaasil ja päris tööpiletitel, mitte tarnija demoülesannetel, sest METRi tulemus puudutab just küpset koodibaasi; käsitlege **vastuvõtumäära asendusnäitajana, mitte tulemusena** — kõrge vastuvõtumäär madala püsimismääraga on tarkvaramaailma ülediagnoosimine; siduge iga läbilaskevõime väide **stabiilsuse kontrolliga**, sest DORA 2025. aasta aruanne leidis, et AI kasutuselevõtt tõstab läbilaskevõimet, kuid halvendab muudatuste stabiilsust — just sellise netokasu analüüsi tegemiseks on loodud [DORA mõõdikud avaliku väärtuse jaoks](../dora-mõõdikud-avaliku-väärtuse-jaoks/); ja olge aus, et AI tööriistad võivad [tehnilise võla](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/) koormatud pärandsüsteemides lõhet hoopis suurendada, sest treeningandmetes on valitsuses levinud COBOL, 4GL ja eritellimusel tehtud suurarvutikood alaesindatud, nii et soovituste kvaliteet on sageli nõrgim just süsteemides, mis abi kõige rohkem vajavad. See kuulub laiema küsimuse [AI väärtus valitsuses](../ai-valitsuse-väärtuses/) juurde ja peaks alluma samadele [avaliku sektori küberturvalisuse väärtuse](../statsliku-sektori-küberturvalisuse-väärtus/) piirangutele, mis määravad, kus mis tahes kolmanda osapoole tööriist üldse koodi või andmeid näha tohib.
 
 ## Lõksud
 
-- **TarnijA-uuringu-transplantatSioon.** Greenfield-RCT-kiirenduSTe rakendamine legacy-integratsiooni-tööLe on täpselt viga, millE METR-uuring eksponeeriS.
-- **IseRaport mõõtmiseNa.** 20-protsendipunkti-tajuMise-versus-mõõDetuD-lünk on suurim teaDaolev bias sellES kirjanduseS, ja see infleerib äriJuhtumeid, mis tuGineVad ainult arendaja-uuringuteLe.
-- **Klassifikatsiooni-lagE ignoreerimine.** LitsentseerimiSE- ja väärtuSE-mudelid, ehitatuD koGu-personali-arvu peal, ei õigustatuD, klassifikatsiooni-kinnitatuD alamhulGa peal, üleHindaVaD süstemaatiLiselt nii kuluefektiivsuSt kui saavutataVat kaTvuSt.
-- **HankimiS-tsükli-lag.** FramewoRk-põhine riista-hankimine saaB tähendaDa, et pilot hindab mudeli-generatsiooni, mis on 12-18 kuuD maHA sellest, mis on avalikult saadaval ajaKs, mil fulleM käiVitamine toimub, muutES originaalse äriJuhtumi kiirenDuSE-eeldusE vananeNuKs enne go-live'i.
+- **Tarnija uuringu ülekandmine**: nullist alustatava ülesande randomiseeritud katse kiirenduse rakendamine pärandsüsteemide integreerimistööle on täpselt see viga, mille METRi uuring paljastas.
+- **Enesehinnang mõõtmise pähe**: 20 protsendipunkti suurune lõhe tajutu ja mõõdetu vahel on selle kirjanduse suurim teadaolev kallutatus, ja see paisutab äriloogikat, mis tugineb ainult arendajate küsitlustele.
+- **Klassifikatsiooni lae eiramine**: litsentsi- ja väärtusmudelid, mis põhinevad kogu töötajaskonnal, mitte sobival, klassifikatsiooni järgi lubatud alamhulgal, liialdavad süstemaatiliselt nii kuluefektiivsuse kui ka saavutatava katvusega.
+- **Hanketsükli viivitus**: raamlepingupõhine tööriistade hange võib tähendada, et pilootprojekt hindab mudelipõlvkonda, mis on täieliku kasutuselevõtu ajaks 12–18 kuud avalikult saadaolevast maas, nii et algse äriloogika kiirenduse eeldus on enne käivitamist aegunud.
 
 ## Allikad
 

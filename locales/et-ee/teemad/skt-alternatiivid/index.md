@@ -1,58 +1,52 @@
-# SKT alternatiivid
+# SKP alternatiivid
 
-SKT alternatiivid on mõõdikud, mis on ehitatud fikseeriMaKs, mida SisemajanDusE KoguToodang strukturaalSelt ignoreerib: tasuSTaMaTa hoolDusTöö, keskkonnaLinE ammendUmine, sissetulekujaotuS, ja kas kasv tegelikult parandab eluid. Kõige tuntuMad on Genuine Progress Indicator (GPI) ja Bhutan'i Gross National Happiness (GNH) Index; juhtumi võtmiSe sedA seriöösSelt teGi kõige mõjuKaMalt 2009. aasta Stiglitz-Sen-Fitoussi-komisjon. InseneriDeLe, mis ehitavaD riiklikuD dashboardIt või KPI-süsteemE, on "millinE number loeB edeneMiSeKs" disaini-otsuS reaalseTeGa tagajärGedeGa selleLe, mida rahastatakse.
+SKP alternatiivid on mõõdikud, mis on loodud selle tabamiseks, mida sisemajanduse koguprodukt oma ülesehituselt eirab: tasustamata hoolduskoormus, keskkonna ammendumine, sissetulekute jaotus ja see, kas kasv tegelikult elusid parandab. Tuntuimad on tõelise arengu indikaator (Genuine Progress Indicator, GPI) ja Bhutani rahvusliku õnne koguindeks (Gross National Happiness, GNH); kõige mõjukamalt põhjendas nende tõsiselt võtmise vajadust 2009. aasta Stiglitzi-Seni-Fitoussi komisjon. Valitsuse töölaudu või KPI-süsteeme ehitavate inseneride jaoks on küsimus „milline number loeb arenguks“ disainiotsus, millel on päris tagajärjed selle jaoks, mida rahastatakse.
 
 ## Miks see on oluline
 
-Simon Kuznets, mis ehitaS amerikA rahVuslikuD arvestused 1930nenDaTeL, hoiatas Kongressi 1934, et "rahVa heaolu saaB vaevalT tuletaDa rahVuslikU sissetuleku mõõdikuST" — hoiatus, millest figuuR väljakasvaS peaaegu kohe. SKT loeB naftaReostuSe puhastamiSE kasvuKs ja lapseVanema tasuSTaMaTa lasteHooLduSe mitte midagiKs; see ei eristA kulutuSt, mis ehitab vastupidaVa heaolu, kulutuSeST, mis lihtsalt kompenseerib juba tehtud kahju. Stiglitz-Sen-Fitoussi-komisjon, kokKuKutsutuD prantsuSe presidendi Nicolas Sarkozy poolt ja juHiTud Joseph Stiglitz'i, Amartya Sen'i, ja Jean-Paul Fitoussi'i poolt, raporteeriS 2009, et statistiLiseD süsteemid peaksid nihutaMa fookuSe "majanDusLikU tootmisE mõõtmiSeST inimeste heaolu mõõtmiSeLe," ja et jätkusuutlikKuSt peaks jälgitama eraldi jooksvaST heaolust, selle asemel, et foldidA seda ühTE numbriSSE. SKT-alternatiivid operatsionaliseerivaD sedA soovitust. GPI, väljaTöötatud think-tank Redefining Progress'i poolt 1990nenDateL ja ehitatuD William Nordhaus'i ja James Tobin'i 1972. aasta Measure of Economic Welfare peal, algab personaalSeST tarbimiSeST (nagu SKT teeb) ja lisab seejärel mitte-turu-kasud, mida SKT väljaJätab (leibkonna-töö, vabaTahtlikuS), samal ajal, kui see substrueerib defensiivseD ja ammendUmise-kulud (kuritegevuS, reostuS, pendlAmine, ressursSi-ammendumine), mida SKT valesti loeB positiivseKs. Bhutan'i GNH Index, administreeritud GNH Centre Bhutan'i poolt (<https://www.gnhcentre.bt/>), läheb veel kauGemale, asendaDes kasvu riigi angtuD konstitutsiooniliseKs eesmärgiKs: see agregeerib 33 indikaatorit üle 9 domeenI — psühholoogiline heaolu, tervis, haridus, aja-kasutus, kultuuriline mitmekesisus, juhtimine, kogukonna-vitaalsuS, ekoloogiline mitmekesisus, ja elamisStandardid — üheKs piisavuS-põhiseKs skooriKs, mida kasutatakse otse valitsuse-poliitikaEttepanekute sõelumiSeKs.
+Simon Kuznets, kes ehitas 1930. aastatel üles USA rahvamajanduse arvepidamise, hoiatas 1934. aastal Kongressi, et „rahva heaolu saab rahvatulu mõõtmisest vaevalt järeldada“ — hoiatus, millest näitaja kasvas peaaegu kohe välja. SKP loeb naftareostuse koristamise kasvuks ja vanema tasustamata lapsehoiu mitte millekski; see ei erista kulutusi, mis loovad püsivat heaolu, kulutustest, mis üksnes tasakaalustavad juba tehtud kahju. Prantsusmaa president Nicolas Sarkozy kokku kutsutud ning Joseph Stiglitzi, Amartya Seni ja Jean-Paul Fitoussi juhitud komisjon teatas 2009. aastal, et statistikasüsteemid peaksid nihutama rõhku „majandusliku tootmise mõõtmiselt inimeste heaolu mõõtmisele“ ja et jätkusuutlikkust tuleks jälgida praegusest heaolust eraldi, mitte ühte numbrisse kokku sulatatuna. SKP alternatiivid viivad selle soovituse ellu. GPI, mille töötas 1990. aastatel välja mõttekoda Redefining Progress, tuginedes William Nordhausi ja James Tobini 1972. aasta majandusliku heaolu mõõdule (Measure of Economic Welfare), alustab eratarbimisest (nagu SKP) ning liidab seejärel turuvälised kasud, mille SKP välja jätab (kodutöö, vabatahtlik töö), ja lahutab kaitse- ja ammendumiskulud (kuritegevus, saaste, pendelränne, ressursside kahanemine), mida SKP ekslikult positiivseks loeb. Bhutani GNH-indeks, mida haldab GNH Centre Bhutan (<https://www.gnhcentre.bt/>), läheb veelgi kaugemale ja asendab kasvu riigi põhiseadusliku eesmärgina: see koondab 33 näitajat 9 valdkonnast — psühholoogiline heaolu, tervis, haridus, ajakasutus, kultuuriline mitmekesisus, valitsemine, kogukonna elujõud, ökoloogiline mitmekesisus ja elatustase — üheks piisavusel põhinevaks skooriks, mida kasutatakse otse valitsuse poliitikaettepanekute sõelumiseks.
 
 ## Arvutus
 
 ```
-GPI = personaalnE tarbimisKulu
-    + mitte-turu-kasud (leibkonna-töö, vabaTahtlikuS,
-      kõrgeM haridus)
-    − defensiivseD ja sotsiaalseD kulud (kuritegevuS,
-      reostuS, pendlAmine, perekonna-lagunemine)
-    − looduSliKu ja sotsiaalsE kapitali ammendUmine
-      (ressursSi-ammendumine, põllumajandusMaa-kadu)
+GPI = eratarbimiskulud
+      + turuvälised kasud (kodutöö, vabatahtlik töö, kõrgharidus)
+      − kaitse- ja sotsiaalsed kulud (kuritegevus, saaste, pendelränne, perede lagunemine)
+      − loodus- ja sotsiaalse kapitali ammendumine (ressursside kahanemine, põllumaa kadu)
 
-GNH piisavuS-skoor, domeenI kohta:
-  isik on "piisav" domeeniS, kord kui need klaarivad selle
-  tärskli igaL indikaatoril
-  Õnne-indeks = (% populatsiooniST piisav ≥ 6-S 9
-               domeeniST) + (kaalutud keskmine puudujääk
-               "mitte-veel-õnneliku" minoriteediLe)
+GNH piisavusskoor valdkonna kaupa:
+  inimene on valdkonnas „piisav“, kui ta ületab läve igas selle näitajas
+  Õnneindeks = (% elanikkonnast, kes on piisav ≥ 6 valdkonnas 9-st)
+               + („veel mitte õnnelike“ vähemuse kaalutud keskmine puudujääk)
 ```
 
 ## Läbitöötatud näide
 
-**Regioon, GPI**: personaalnE tarbimine on $50 miljardit. LisA hinnanguLinE leibkonna- ja vabaTahtlikU-tööjõu-väärtus $12 miljardit (aseNdamiSKulu-palgamäärad — vaata [vabaTahtlikU aja väärtus](../vabatahtliku-aja-väärtus/)). SubtraHeeri hinnanguliseD aastaseD pendlAmise-trängi-kulud ($3 miljardit), kuritegevus ($4 miljardit), ja pikaAjaline ressursSi-ammendumine ($6 miljardit):
+**Piirkond, GPI**: eratarbimine on $50 mld. Liitke kodutöö ja vabatahtliku töö hinnanguline väärtus $12 mld (asenduskulu palgamäärade järgi — vt [vabatahtliku aja väärtus](../vabatahtliku-aja-väärtus/)). Lahutage pendelrände ummikute ($3 mld), kuritegevuse ($4 mld) ja pikaajalise ressursside ammendumise ($6 mld) hinnangulised aastakulud:
 
 ```
-GPI = 50 + 12 − 3 − 4 − 6 = 49 ($ miljardid)
+GPI = 50 + 12 − 3 − 4 − 6 = 49 ($ mld)
 ```
 
-Kui SKT kasvaS $50 miljardiST $55 miljardiLe sellel aastaL (+10 %), kuid defensiivseD ja ammendumise-kulud kasvasiD kiireMini kui tarbimine, saaB GPI langeda, ka kui SKT tõuseb — "tärskel-hüpotees," millELe GPI-teadlaseD viitAvad kõrgE-sissetuleku-majanduSteLe alates roughLy 1970nenDateST, kui kasv jätkaS ronimiSt, samal ajal, kui GPI plateau'nuS.
+Kui SKP kasvas sel aastal $50 miljardilt $55 miljardile (+10 %), kuid kaitse- ja ammendumiskulud kasvasid kiiremini kui tarbimine, võib GPI langeda isegi siis, kui SKP tõuseb — „lävehüpotees“, millele GPI uurijad viitavad kõrge sissetulekuga majanduste puhul alates ligikaudu 1970. aastatest, kui kasv jätkus, kuid GPI jäi platoole.
 
-**Kodanik, GNH**: respondent klaarib piisavuS-tärskli 7-S 9 domeeniST (tervis, haridus, elamisStandardid, kogukonna-vitaalsuS, kultuuriline mitmekesisus, ekoloogiline mitmekesisus, aja-kasutus), kuid jääb pootA psühholoogiliseL heaoluL ja juhtimiseL. Sest 7 ≥ 6, loeTakse neid "õnnelikuKs" loenduSeS; indeks jälgib eraldi nende kahE puudujäägi sügavuSt, nii et napiS-läbinuD ei ole eristaMatu mugavalT-läbinuD'St.
+**Kodanik, GNH**: vastaja ületab piisavuse läve 9 valdkonnast 7-s (tervis, haridus, elatustase, kogukonna elujõud, kultuuriline mitmekesisus, ökoloogiline mitmekesisus, ajakasutus), kuid jääb alla psühholoogilises heaolus ja valitsemises. Kuna 7 ≥ 6, loetakse ta pearvestuses „õnnelikuks“; indeks jälgib eraldi tema kahe puudujäägi sügavust, et napp läbimine ei oleks eristamatu mugavast.
 
 ## Seos tarkvaraarendusega
 
-- KPI-dashboard, modelleeritud ainult läbilaskvuseGa või kulutuSeGa (SKT-mustEr), missiB süstemaatiliselt kahju, mis tehakse selle läbilaskvuse genereerimisel — support-ticket-volümen, käsitletud "engagementiKs" selle asemel, kui "kasutaja-stressiKs," on sama softwareTarne-versioon nafta-reostuSe kasvuKs loenDamiSest.
-- GPI-stiiLinE arvestus on kasulik auditi-mustEr igaLe [avaliku-sektori-KPI](../avaliku-sektori-kpid/)-suite'ile: igALe pealKirja-väljundi-mõõdikuLe, küsi, millE defensiivsE kulu see vaikselt loob (uuestiTöö, incidentI-respons, läBiPõlemine), ja netteeri see, viisil, millEGa GPI netteerib defensiivse-kulutuse tarbimiSeST.
-- GNH domeenI-piisavuSe-meetod — läbib/ei-läbi dimensiooni kohta, seejärel aggregeeri — on struktuuriLiselt sama tehnika kui [multikriteeriumI-otsuste-analüüs](../multikriteeriumi-otsuste-analüüs/) ja on väärT taaskasutaDA, kus üksik skalar-skoor peiDaKs kriitiliSe ebaõnnestuva dimensiooni.
+- KPI-töölaud, mis on modelleeritud ainult läbilaskevõime või kulutuste järgi (SKP muster), jätab süstemaatiliselt tähelepanuta selle läbilaskevõime tekitamisel tehtud kahju — tugipiletite mahu käsitlemine „kaasatusena“, mitte „kasutaja hädana“, on tarkvaratarne versioon naftareostuse kasvuks lugemisest.
+- GPI-laadne arvestus on kasulik auditimuster iga [avaliku sektori KPI](../avaliku-sektori-kpid/) komplekti jaoks: küsige iga pealkirja väljundmõõdiku kohta, millist kaitsekulu see vaikselt tekitab (ümbertöö, intsidentidele reageerimine, läbipõlemine), ja arvestage see maha, nagu GPI arvestab kaitsekulutused tarbimisest maha.
+- GNH valdkonnapõhise piisavuse meetod — läbis/ei läbinud iga mõõtme kohta, seejärel koondamine — on struktuurilt sama tehnika mis [mitmekriteeriumiline otsuseanalüüs](../multikriteeriumi-otsuste-analüüs/) ja seda tasub taaskasutada kõikjal, kus üks skalaarne skoor peidaks kriitiliselt läbikukkuva mõõtme.
 
 ## Lõksud
 
-- **GPI käsitlemine täpSE rahVuslikKu arvestuseNa.** Erinevalt SKT-St ei ole GPI'L ükS standardiseeritud metodoloogia; erinevad uuringud kaaluvaD pendlAmisE-kulud, vabaTahtlikU-aja, või ressursSi-ammendumisE erinevalt, nii et tvär-uuringu-GPI-võrdlused on palju vähem usaldusVäärseD, kui tvär-riigI-SKT-ühED.
-- **GNH importimine täielikult teiSe poliitikaKultuuri.** SellE domeenI-kaalud ja piisavuS-tärsklid seaDiD Bhutani konsultatSiooni kaudu; numbri kopeerimine alusOlevaTa konsultatSiooni-protsessiTa toodab tühja mõõdikut, mida keegi ei usalDA.
-- **Eeldamine, et SKT-alternatiiv asendab kulu-kasu-hindamiSe.** Need on diagnostiliseD, majandus-laiAD indikaatorid, ei otsuSE-riistaD üksikuLe programmiLe; kasuta [sotsiaalne kulu-kasu-analüüs](../sotsiaalse-kulu-kasu-analüüs/) selle asemel.
+- **GPI käsitlemine täpse rahvamajanduse arvepidamisena** — erinevalt SKP-st puudub GPI-l üks standardiseeritud metoodika; eri uuringud kaaluvad pendelrände kulusid, vabatahtlikku aega või ressursside ammendumist erinevalt, nii et uuringutevahelised GPI võrdlused on palju vähem usaldusväärsed kui riikidevahelised SKP võrdlused.
+- **GNH tervikuna ülevõtmine teise poliitikakultuuri** — selle valdkondade kaalud ja piisavuse läved määrati Bhutani konsultatsioonide kaudu; numbri kopeerimine ilma aluseks oleva konsultatsiooniprotsessita annab õõnsa mõõdiku, mida keegi ei usalda.
+- **Eeldus, et SKP alternatiiv asendab kulu-tulu hindamise** — need on diagnostilised, kogu majandust hõlmavad näitajad, mitte üksiku programmi otsustusvahendid; selleks kasutage hoopis [sotsiaalset kulu-tulu analüüsi](../sotsiaalse-kulu-kasu-analüüs/).
 
 ## Allikad
 
-- Stiglitz JE, Sen A, Fitoussi J-P. "Report by the Commission on the Measurement of Economic
-  Performance and Social Progress." (2009) <https://ec.europa.eu/eurostat/documents/118025/118123/Fitoussi+Commission+report>
+- Stiglitz JE, Sen A, Fitoussi J-P. "Report by the Commission on the Measurement of Economic Performance and Social Progress." (2009) <https://ec.europa.eu/eurostat/documents/118025/118123/Fitoussi+Commission+report>
 - GNH Centre Bhutan. <https://www.gnhcentre.bt/>
 - Redefining Progress. "The Genuine Progress Indicator: A Tool for Sustainable Development."
 - Nordhaus WD, Tobin J. "Is Growth Obsolete?" (1972), NBER.

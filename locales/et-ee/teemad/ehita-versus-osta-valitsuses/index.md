@@ -1,66 +1,59 @@
-# Ehita versus osta valitsuses
+# Ehitada või osta valitsuses
 
-EhitA-versus-ostA on struktureeritud, riski-kohandatuD võrdlus skräddersyd arenduSe vastu kommertSliKuLe või kommodity-anskaFimiseLe, võrreldud diskonteeritud [koGuOmandiKuluL](../koguomandikulu-statslikus-it-s/), ajaNi-väärtuseNi, ja riskiL. Valitsus on strukturaalSelt ostev sektor — Technology Code of Practice seaB eelDusE kommodity- ja cloud-lahendusTe suunas — kuid inseneriMeeskonnad osakondade sees vaikivaD ikkagi ehitusE suunas, samaDeST põhjusTeST, millEst ehitajaD kõikjal teevaD.
+Ehitamise ja ostmise võrdlus on struktureeritud, riskiga korrigeeritud võrdlus eritellimusel arenduse ning kommertsliku või standardlahenduse soetamise vahel, diskonteeritud [omamise kogukulu](../koguomandikulu-statslikus-it-s/), väärtuseni jõudmise aja ja riski alusel. Valitsus on oma ülesehituselt ostev sektor — Technology Code of Practice eeldab vaikimisi standard- ja pilvelahendusi —, kuid ministeeriumide inseneride meeskonnad eelistavad ikka ehitada, samadel põhjustel nagu ehitajad kõikjal.
 
 ## Miks see on oluline
 
-Government Digital Service'i Technology Code of Practice (<https://www.gov.uk/guidance/the-technology-code-of-practice>) ja kaasnEv Service-Manual-juhend otsustamiSeKs, kas ehitada või ostA, lükkaVad osakondi õigustaMa skräddersyd arendust vastu eelDusELe, et kommodity-kapatsiteet peaKs olema ostetuD, ei ehitatuD, ja et ainult genuinely uuDne, missiooni-eristaV kapatsiteet õigustab skräddersyd koodi. HM Treasury optimismi-bias-täiendav-juhend Green Book'ile, tõmmatuD 2002. aasta Mott-MacDonald-läbivaatuSeST suurteST avaLikeST hangeTeST, annab IT-projektideLe laieMa opJustEerimiSe-vahemikU, kui mistahes muu hinnatuD kategooria — kapitaliKulu-hinnangud soovitatuD opJustEeriMiSeKs 10 %-GA madalaL otsaL ja kuni 200 %-GA kõrgeL otsaL, enne kui neid kasutatakse hindamiseS, peegeldaDes, kui halvasti software-ehitused on ajalooLiselt alaHinnatuD üle avaliku hankimiSe. EhitA-versus-ostA-analüüS eksisteerib täpselt sellE riski-kohanduSe sundimiSeKs lauaLe enne kinnitust, selle asemel, et laSta sellE eksponeeruDA aastaSeSe üleKulutuSE-taotluSeNa.
+Government Digital Service'i Technology Code of Practice (<https://www.gov.uk/guidance/the-technology-code-of-practice>) ja sellega kaasnevad Service Manuali juhised ehitamise või ostmise otsustamiseks suunavad ministeeriume põhjendama eritellimusel arendust eelduse vastu, et standardvõimekus tuleb osta, mitte ehitada, ning et ainult tõeliselt uudne ja missiooni eristav võimekus õigustab eritellimusel koodi. HM Treasury Green Booki täiendavad juhised optimismikallutatuse kohta, mis tuginevad Mott MacDonaldi 2002. aasta ülevaatele suurtest avalikest hangetest, annavad IT-projektidele kõigist hinnatud kategooriatest kõige laiema tõstevahemiku: kapitalikulude hinnanguid soovitatakse enne hindamises kasutamist tõsta madalamas otsas 10 % ja kõrgemas otsas kuni 200 %, mis peegeldab seda, kui halvasti on tarkvaraarendusi avalikes hangetes ajalooliselt alahinnatud. Ehitamise ja ostmise analüüs on olemas just selleks, et see riskikorrektsioon jõuaks lauale enne heakskiitu, mitte ei ilmuks hiljem aasta sees lisaraha taotlusena.
 
 ## Arvutus
 
 ```
-Võrdle üle sama 3-5-aastaSe horisondi, diskonteeritud
-Green-Book-sotsiaalseL diskontomäärAl (vaata social-
-discount-rate.md):
+Võrrelge sama 3–5-aastase horisondi jooksul, diskonteerituna Green Booki
+sotsiaalse diskontomääraga (vt social-discount-rate.md):
 
-NPV_variant = PV(kasud, nihutatuD ajaNi-väärtuseNi) −
-             PV(TCO)
+NPV_variant = PV(kasud, nihutatud väärtuseni jõudmise aja võrra) − PV(TCO)
 
-Riski-kohandused (Green-Book-optimismi-bias-mustEr):
-  ehitusKulu × 1,1-3,0        (IT-projekti-opJustEerimiSe-
-                              vahemik, Mott MacDonald)
-  ehitusE-ajaNi-väärtuseNi + 40-60% (deployment-viivituSe-prior)
-  ostA: lisA integratSiooni-realiteedi-kontroll ja lepingu-
-       exit-kulud selle asemel
+Riskikorrektsioonid (Green Booki optimismikallutatuse muster):
+  ehitamise kulu × 1,1–3,0            (IT-projektide tõstevahemik, Mott MacDonald)
+  ehitamise väärtuseni jõudmise aeg + 40–60 % (eelnev juurutusviivitus)
+  ostmine: lisage selle asemel integratsiooni tegelikkuse kontroll ja lepingust väljumise kulud
 
-OtsuSE-driverid, järGus, milles need tavaliselt otsustaVaD:
-  1. diferentseerimine — on see kapatsiteet missioon, või
-     torustik?
-  2. ajaNi-väärtuseNi × viivituSE kulu (vaata cost-of-delay-
-     in-public-programmes.md)
-  3. riski-kohandatuD koGuOmandiKulu
+Otsustegurid selles järjekorras, milles need tavaliselt otsustavad:
+  1. eristumine — kas see võimekus on missioon või torustik?
+  2. väärtuseni jõudmise aeg × viivituse kulu (vt cost-of-delay-in-public-programmes.md)
+  3. riskiga korrigeeritud omamise kogukulu
 ```
 
 ## Läbitöötatud näide
 
-KohaliK omavalitsus vajab juhtumiHalDuSe-süsteemi täiskasvanute-sotsiaalhoolDuSeLe. OstA: SaaS £180 000/aastas, live 4 kuuGa. EhitA: hinnanguliselt £900 000 pluss £150 000/aastas hooLdus, live 14 kuuGa.
+Kohalik omavalitsus vajab täiskasvanute sotsiaalhoolekande juhtumihaldussüsteemi. Ostmine: SaaS hinnaga £180 000 aastas, kasutusel 4 kuu pärast. Ehitamine: hinnanguliselt £900 000 pluss £150 000 aastas hoolduseks, kasutusel 14 kuu pärast.
 
 ```
-Riski-kohandatuD ehitusKulu = 900 000 × 1,4 = £1 260 000
-5-aastaNe TCO:
-  ostA  = 180 000 × 5 = £900 000
-  ehitA = 1 260 000 + 150 000 × 5 = £2 010 000
+Riskiga korrigeeritud ehituskulu = 900 000 × 1,4 = £1 260 000
+5 aasta TCO:
+  ostmine  = 180 000 × 5 = £900 000
+  ehitamine = 1 260 000 + 150 000 × 5 = £2 010 000
 
-ViivituSE-term: süsteem väldiB £40 000/kuu duplikeeritud
-hindamisTeS; ehitA saabub 10 kuuD hiljem, kui ostA.
+Viivituse liige: süsteem väldib £40 000 kuus dubleeritud hindamistes;
+ehitatud süsteem saabub 10 kuud hiljem kui ostetud.
 CoD = 10 × 40 000 = £400 000
 
-Efektiivne võrdlus: £900 000 (ostA) vs. £2 010 000 +
-£400 000 = £2 410 000 (ehitA)
+Tegelik võrdlus: £900 000 (ostmine) vs. £2 010 000 + £400 000 = £2 410 000 (ehitamine)
 ```
 
-OstA võidab roughLy £1,5 miljoniGa üle viiE aasta, ja suurim üksik rida pärast ehitusE-hinnangut ise on viivitusE-kulu, mida puhas capex-võrdlus mitte kunagi ei oleKs eksponeerinud.
+Ostmine võidab viie aasta jooksul ligikaudu £1,5 miljoniga, ja suurim üksik rida pärast ehitushinnangut ennast on viivituse kulu, mida puhas kapitalikulude võrdlus poleks kunagi esile toonud.
 
 ## Seos tarkvaraarendusega
 
-DistsipliiNid, mis liiguvaD otse seST analüüsiST tarnePraktikaSSE: **prior-põhine riski-kohandus** — Mott-MacDonald-opJustEerimine on software-ekvivalent Green-Book-optimismi-biasiLe, rakendatuD mehhaaniLiselt, nii et meeskonnad peaksid argumenteeriMa erandi eest selleLe, ei eeldaMa, et nende hinnang on erand; **komparatori-ausuS** — alternatiiV ehitamiSeLe on parim saadaval olEv ostA-variant, ei "mitte midagi," mis seob otse [alternatiivkuluGa avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/); ja **aus TCO-võrdlus** — igA ehitA-ettepanek peaks olema võrreldud vastu ostA-variandi täieliku [koGuOmandiKuluGa](../koguomandikulu-statslikus-it-s/), ei selle nimekirjaHinnaGa. Kus ehitA genuinely võidab, peaks lisandUva ehitusE-aja [viivituSE kulu](../viivituse-kulu-avalikes-programmides/) olema prisSetud explicit äriJuhtumis, ei jäetuD väljaütlemaTa eeldusEKs, et aeg ei loeB.
+Distsipliinid, mis kanduvad sellest analüüsist otse tarnepraktikasse: **eelteadmisel põhinev riskikorrektsioon** — Mott MacDonaldi tõste on tarkvara vaste mehaaniliselt rakendatud Green Booki optimismikallutatusele, nii et meeskonnad peaksid argumenteerima erandi poolt, mitte eeldama, et nende hinnang ongi erand; **võrdlusaluse ausus** — ehitamise alternatiiv on parim saadaolev ostuvariant, mitte „mitte midagi“, mis seob selle otse teemaga [alternatiivkulu avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/); ja **aus TCO võrdlus** — iga ehitusettepanekut tuleks võrrelda ostuvariandi täieliku [omamise kogukuluga](../koguomandikulu-statslikus-it-s/), mitte selle hinnakirja hinnaga. Kui ehitamine tõesti võidab, tuleks täiendava ehitusaja [viivituse kulu](../viivituse-kulu-avalikes-programmides/) äriloogikas selgesõnaliselt hinnastada, mitte jätta välja ütlemata eeldusena, et aeg ei loe.
 
 ## Lõksud
 
-- **Tarnija-nimekirjaHinna võrdlemine mitte-riski-kohandatuD ehitusE-hinnanguGa.** See topelt-smigerdab ehitusT kahekorDA, korD kuluL ja korD ajaKaval.
-- **NulL-prisSetud siseMine tööJõud.** AmetniKu inseneri-aeg käsitletakse "tasuTA," sest see on juba osakondlikuL personali-arvu-eelArveL, mis peiDaB selle tõelist alternatiivKulu vastu muuLe tööLe, millE see meeskond saaKs teha.
-- **UPrisSetud lock-in mõlemaS suunaS.** TarNiJa-exit- ja andme-portatiivsuSe-kulud on reaalseD, kuid sama on skräddersyd ehitusE bus-faktor ja selle sõltuvus säiLitaDa väikseT, raskeSti-asendataVat majaSisest meeskonda üle selle elu.
-- **Missiooni-diferentseerimine väidetuD torustikuLe.** "See on tuumA meiLe" väidetuD integratSiooni-middleware'i või dokumendi-storE kohta — testi sedA vastu selleLe, kas kodanik või juhtumitöötaja mitte kunagi märkaKs, kumb neST jookseb allPool.
+- **Tarnija hinnakirja hinna võrdlemine riskiga korrigeerimata ehitushinnanguga**: see meelitab ehitamist kahekordselt, kord kulu ja kord ajakava pealt.
+- **Nullhinnaga sisemine tööjõud**: riigiteenistuse inseneride aega peetakse „tasuta“ olevaks, sest see on juba ministeeriumi töötajate eelarves, mis peidab selle tegeliku alternatiivkulu võrreldes muu tööga, mida meeskond võiks teha.
+- **Hinnastamata lukustumine mõlemas suunas**: tarnijast väljumise ja andmete ülekantavuse kulud on päris, kuid sama päris on eritellimusel arenduse „bussifaktor“ ja selle sõltuvus väikesest, raskesti asendatavast sisemisest meeskonnast kogu eluea jooksul.
+- **Missiooni eristavust väidetakse torustiku kohta**: „see on meie jaoks põhiline“ väidetakse integratsiooni vahevara või dokumendihoidla kohta — kontrollige seda küsimusega, kas kodanik või menetleja märkaks kunagi, milline neist all töötab.
 
 ## Allikad
 

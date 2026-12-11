@@ -1,78 +1,69 @@
-# Nihutamine ja omistamine
+# Väljatõrjumine ja omistamine
 
-Nihutamine toimub, kui programmi ilmne kasu saavutatakse tegevuse või kasu äraVõtmisega mujalt, mitte millegi uue loomisega — teie võit on kellegi teise kadu. Omistamine on seotud küsimus selle kohta, kui palju vaadeldud tulemust teie interventsioon saab tõepoolest endale omistada, kui ka teised osalejad ja faktorid aitasid kaasa. Mõlemad on standardKohandused Ühendkuningriigi avaliku sektori hindamisJuhendis, koos surnudKaalu ja lekkega, ja mõlemad jäetakse regulaarselt vahele mõjuVäidetes, mis näivad palju tugevamad kui need on.
+Väljatõrjumine tekib siis, kui programmi näiline kasu saavutatakse tegevuse või kasu äravõtmisega kusagilt mujalt, mitte millegi uue loomisega — teie võit on kellegi teise kaotus. Omistamine on sellega seotud küsimus, kui suure osa täheldatud tulemusest võib teie sekkumine tegelikult enda arvele kirjutada, kui sellesse panustasid ka teised osalised ja tegurid. Mõlemad on Ühendkuningriigi avaliku sektori hindamisjuhistes standardsed korrektsioonid surnud kaalu ja lekke kõrval, ja mõlemad jäetakse rutiinselt vahele mõjuväidetes, mis paistavad palju tugevamad, kui nad on.
 
 ## Miks see on oluline
 
-Kohaliku omavalitsuse ettevõteToetuseSkeem, mis aitab 50 kauplusel regeneratsiooniTsooni ümber paikneda, võib raporteerida "50 ettevõtet toetatud, 200 töökohta loodud" — kuid kui need ettevõtted lihtsalt liikusid naaberTänaValt, mitte laienesid, olid töökohad nihutatud, mitte loodud, ja linnaosa-laiuSE (või regiooni-laiuSE) netoEfekt võib olla lähedal nullile. HM Treasury Magenta Book ja kaua-kestnud Additionality Guide käsitlevad nihutamist nõutud mahaArvamiseNa täpselt sellepärast, et kohalikud edulood on tavalised isegi kui need ei toota mingit netoRiiklikku või netoRegionaalset kasu — väärtus on lihtsalt liikunud, sageli kahjuks alale või osalejatele, kes selle kaotasid. StruktuurFondide hindamisJuhend (kasutusel endiste ELi Regional Development Fund programmide ja nende koduMaa järeltulijate, nagu UK Shared Prosperity Fund, jaoks) formaliseerib seda kolmel ruumilisel skaalal: lokaalne nihutamine (linna sees), regionaalne nihutamine (regiooni sees), ja riiklik nihutamine (üle Ühendkuningriigi), sest interventsioon võib olla täiendav ühel skaalal, olles samas puhas nihutamine laiemal — tööHõiveProgramm, mis tõmbab töötajaid naaberlinnaSt, on riiklikult neutraalne, isegi kui see näeb välja kui kohalik edu.
+Kohaliku omavalitsuse ettevõtlustoetuse skeem, mis aitab 50 kauplusel kolida taaselustamispiirkonda, võib raporteerida „toetatud 50 ettevõtet, loodud 200 töökohta“ — kuid kui need ettevõtted lihtsalt kolisid naaberkaubandustänavalt, selle asemel et laieneda, siis töökohad tõrjuti välja, mitte ei loodud, ja kogu linnaosa (või piirkonna) netomõju võib olla nullilähedane. HM Treasury Magenta Book ja kauaaegne Additionality Guide käsitlevad väljatõrjumist kohustusliku mahaarvamisena just seepärast, et kohalikud edulood on tavalised ka siis, kui need ei too riiklikku ega piirkondlikku netokasu — väärtus on lihtsalt liikunud, sageli selle piirkonna või osaliste kahjuks, kes selle kaotasid. Struktuurifondide hindamisjuhised (mida kasutati endiste ELi Regionaalarengu Fondi programmide ja nende kodumaiste järglaste, näiteks UK Shared Prosperity Fundi puhul) vormistavad selle kolmel ruumilisel tasandil: kohalik väljatõrjumine (linna sees), piirkondlik väljatõrjumine (piirkonna sees) ja riiklik väljatõrjumine (üle kogu Ühendkuningriigi), sest sekkumine võib olla ühel tasandil täiendav ja laiemal tasandil puhas väljatõrjumine — tööhõiveprogramm, mis tõmbab töötajaid naaberlinnast, on riiklikult neutraalne, isegi kui see paistab kohaliku eduna.
 
-Omistamine on sõsarProbleem partnerluse-rohkeSE tarnes, mis on nüüd norm sotsiaalsektori ja ametiteVahelise avaliku teenuse töös. Kui kolm organisatsiooni ühiselt tarnivad kodutuseEnnetamiSE teenust, võib iga organisatsiooni aastaRaport sõltumatult väita krediiti samale langusele tänaValMagamiseS — raportite peale kokku liidetuna, võib väidetav mõju ületada vaadeldud reaalMaailma muutust, mõnikord mitme kordse. Magenta Booki juhend panuseAnalüüsi kohta eksisteerib täpselt sellepärast, et juhuslik omistamine ühele osalejale on sageli võimatu mitme-ameti tarnes, ja aus vastus on sageli "me aitasime kaasa sellele tulemusele", mitte "me põhjustasime selle tulemuse."
+Omistamine on sõsarprobleem partnerlusrohkes tarnes, mis on nüüd sotsiaalsektori ja asutusteülese avaliku teenuse töö norm. Kui kolm organisatsiooni osutavad ühiselt kodutuse ennetamise teenust, võib iga organisatsiooni aastaaruanne iseseisvalt võtta au sama tänaval magamise vähenemise eest — aruannete peale kokku võib väidetav mõju ületada täheldatud tegelikku muutust, mõnikord mitmekordselt. Magenta Booki juhised panuse analüüsi (contribution analysis) kohta on olemas just seepärast, et randomiseeritud omistamine ühele osalisele on mitme asutuse tarnes sageli võimatu, ja aus vastus on sageli „me panustasime sellesse tulemusse“, mitte „me põhjustasime selle tulemuse“.
 
 ## Arvutus
 
-Nihutamine osana standardsest netoMõju järjestusest (vaata [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) täieliku ahela jaoks):
+Väljatõrjumine standardse netomõju arvutuskäigu osana (vt kogu ahela kohta [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/)):
 
 ```
-NetoTäiendav mõju = BrutoTulemus − SurnudKaal −
-                    Nihutamine − Leke, × Multiplikaator
+Netolisamõju = brutotulemus − surnud kaal − väljatõrjumine − leke, × mitmikmõju
 
-Nihutamise määr = mujalt ümberSuunatud kasu/tegevus /
-                  vaadeldud koguBrutoKasu/tegevus
+Väljatõrjumise määr = mujalt ümber suunatud kasu/tegevus
+                      / kogu täheldatud brutokasu/-tegevus
 ```
 
-Omistamine, kus mitu osalejat panustab ühte tulemusse, väljendub tüüpiliselt panuseOsana, mitte täpse protsendina, sest seda ei saa tavaliselt mõõta samasuguse rangusega kui nihutamist:
+Omistamist, kui ühte tulemusse panustavad mitu osalist, väljendatakse tavaliselt panuse osakaaluna, mitte täpse protsendina, sest seda ei saa tavaliselt mõõta sama rangusega kui väljatõrjumist:
 
 ```
-OmistatAv osa ≈ f(põhjuslikE panuse tugevus, teiste
-                osalejate panused, väliseD/kontekstuaalseD
-                faktorid)
+Omistatav osakaal ≈ f(põhjusliku panuse tugevus, teiste osaliste panused,
+                      välised ja kontekstuaalsed tegurid)
 
-Väidetav mõju ei peaks kunagi ületama:
-  Σ (iga partneri omistatav osa) ≤ 100% kogu vaadeldud
-                                    tulemusest
+Väidetav mõju ei tohi kunagi ületada:
+  Σ (iga partneri omistatav osakaal) ≤ 100 % kogu täheldatud tulemusest
 ```
 
 ## Läbitöötatud näide
 
-**RegeneratsiooniGrAnt**: linnavalitsuse tänaVa-grAntSkeem raporteerib 200 uut jaeKaubanduseTöökohta loodud rahastatud tsoonis. JärelKontrolli-uuring leiab, et 60 neist töökohtadest tulid ettevõtetelt, mis liikusid naaberSt, rahastamataSt tänaVaSt sama linnaosa sees, ja veel 30 tulid rahvusvahelistelt kettidelt, mis avaksid harusid, mis oleksid avatud kuskil regioonis grAndist sõltumata.
+**Taaselustamistoetus**: nõukogu kaubandustänavate toetusskeem teatab, et rahastatud piirkonnas loodi 200 uut jaekaubanduse töökohta. Järeluuring leiab, et 60 neist töökohtadest tulid ettevõtetest, mis kolisid samast linnaosast naabruses asuvalt rahastamata kaubandustänavalt, ja veel 30 tulid riiklikest kettidest, mis avasid filiaale, mis oleks avatud kusagil piirkonnas toetusest olenemata.
 
 ```
-BrutoTöökohad väidetud = 200
-Lokaalne nihutamine = 60 (liikus linnaosa sees)
-Regionaalne nihutamine = 30 (oleks regionaalselt niikuinii
-                         avatud)
+Väidetud bruto töökohad = 200
+Kohalik väljatõrjumine = 60 (kolisid linnaosa sees)
+Piirkondlik väljatõrjumine = 30 (oleks piirkonnas avatud niikuinii)
 
-NetoTäiendavad töökohad (linnaosa tasand) = 200 − 60 = 140
-NetoTäiendavad töökohad (regionaalne tasand) = 200 − 60 − 30
-                                              = 110
+Täiendavad töökohad neto (linnaosa tasandil) = 200 − 60 = 140
+Täiendavad töökohad neto (piirkonna tasandil) = 200 − 60 − 30 = 110
 ```
 
-Aus pealKiri sõltub geograafilisest skaalaSt, mida rahastaja hoolib — Treasury äriJuhtum, mida hinnatakse riiklikul või regionaalsel tasandil, peaks kasutama 110, mitte linnaosa-tasandi 140, ja kindlasti mitte raw 200.
+Aus pealkirjanumber sõltub geograafilisest mõõtkavast, mis rahastajale korda läheb — riiklikul või piirkondlikul tasandil hinnatud Treasury äriloogika peaks kasutama 110, mitte linnaosa tasandi 140, ja kindlasti mitte toorest 200.
 
-**Mitme-ameti kodutuseTeenus**: kolm partnerOrganisatsiooni (linnavalitsus, elamispinnaheategevusorganisatsioon, ja tervishoiuAmet) tarnivad ühiselt tänaValMagamiSE vähendamisE teenust. TänaValMagamiNe alas langes 30 inimese võrra üle aasta. Iga organisatsiooni individuaalne aastaRaport väidab "me vähendasime tänaValMagamist 30 võrra" — kokku liidetuna väidavad kolm raportit 90 abistatud inimest, kolm korda tegelikust vähenemisest. PanuseAnalüüs, mis annab igale partnerile osa (ütleme, 40 % linnavalitsus, 35 % heategevusorganisatsioon, 25 % tervishoiuAmet, põhineNa dokumenteeritud rollil ja sõltumatul hinnangul), raporteeriks vastavalt 12, 10,5, ja 7,5, liitudes korrektselt vaadeldud 30-ni.
+**Mitme asutuse kodutuseteenus**: kolm partnerorganisatsiooni (nõukogu, eluaseme heategevusorganisatsioon ja tervishoiuasutus) osutavad ühiselt tänaval magamise vähendamise teenust. Tänaval magajate arv piirkonnas vähenes aasta jooksul 30 inimese võrra. Iga organisatsiooni enda aastaaruanne väidab: „Me vähendasime tänaval magamist 30 võrra“ — kokku liidetuna väidavad kolm aruannet 90 aidatud inimest, kolm korda rohkem kui tegelik vähenemine. Panuse analüüs, mis määrab igale partnerile osakaalu (näiteks 40 % nõukogu, 35 % heategevusorganisatsioon, 25 % tervishoiuasutus, dokumenteeritud rolli ja sõltumatu hinnangu põhjal), raporteeriks vastavalt 12, 10,5 ja 7,5, mis annavad kokku õigesti täheldatud 30.
 
 ## Seos tarkvaraarendusega
 
-Nihutamine ja omistamine kujundavad, kuidas mõjuJälgimise- ja tulemusteRaporteerimisSüsteemid peaksid olema disainitud mitme-asukoha või mitme-partneri tarne jaoks:
+Väljatõrjumine ja omistamine kujundavad seda, kuidas mitme asukoha või mitme partneriga tarne mõju jälgimise ja tulemuste aruandluse süsteemid peaksid olema üles ehitatud:
 
-- GeograafiLine ja organisatsioonILine ulatus peaksid olema selgeSõnalised, esmaKlassi väljad igas mõjuDashboardis — näitaja, mis on raporteeritud "linnaosa jaoks" ja sama näitaja raporteeritud "regiooni jaoks" on erinevad numbrid, ja süsteem, mis need segab, toodab numbreid, mida ei saa portfelli-tasandil ühildada.
-- Kus mitu partnerit tarnivad ühiselt, peaks tulemusteSüsteem registreerima panuseOsad (või vähemalt märgistama ühise omistamise), mitte lubama igal partneri raporteerimisMoodulil sõltumatult väita 100 % jagatud tulemusest — muidu portfelli-tasandi koKkuVõtted ülehindavad koguMõju, mõnikord tõsiselt.
-- See ühendub [sotsiaalse tulu investeeringult](../sotsiaalne-tulu-investeeringult/) ja [grAndi tulemusteRaporteerimisega](../grandi-tulemuste-raporteerimine/): SROI või IRIS+ arvutus, mis ignoreerib nihutamist või üleOmistab jagatud tulemusi, toodab inflatsioonitud suhtarve, mis ei läbi auditit või replikatsiooni.
+- Geograafiline ja organisatsiooniline ulatus peaksid olema igas mõjutöölauas selged esmaklassilised väljad — „linnaosa kohta“ ja „piirkonna kohta“ raporteeritud sama näitaja on erinevad numbrid, ja süsteem, mis need kokku sulatab, toodab numbreid, mida ei saa portfelli tasandil ühitada.
+- Kui mitu partnerit tarnivad ühiselt, peaks tulemuste süsteem salvestama panuse osakaalud (või vähemalt märkima ühise omistamise), selle asemel et lasta iga partneri aruandlusmoodulil iseseisvalt väita 100 % jagatud tulemusest — muidu liialdavad portfelli koondaruanded kogumõjuga, mõnikord tugevalt.
+- See seostub teemadega [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) ja [toetuste tulemuste aruandlus](../grandi-tulemuste-raporteerimine/): SROI või IRIS+ arvutus, mis eirab väljatõrjumist või omistab jagatud tulemusi üle, annab paisutatud suhtarvu, mis auditile või kordamisele vastu ei pea.
 
 ## Lõksud
 
-- **Kohaliku eduKa raporteerimine laiema nihutamise kontrollimata.** Programm võib näha väga edukas välja kõige väiksema raporteerimisSkaala juures, olles samas neutraalne või isegi negatiivne laiemal; ütle alati, millisele geograafilisele skaalale netoNäitaja kehtib.
-- **Iga partneri laskmine ühises tarnes väita täielikku krediiti.** Kui panuseOsad ei ole kokkuLepitud ja dokumenteeritud, ülehindab koKkuVõtteRaporteerimine üle partnerite koguMõju — kontrolli, et partneri-tasandi väited liituksid mitte rohkem kui vaadeldud koguSummani.
-- **Omistamise käsitlemine täpse protsendina, kui see on tegelikult hinnang.** PanuseAnalüüs, erinevalt juhuslikust kontrafaktuaalisest, toodab kaitstava hinnanguJ, mitte mõõdetud fakti; esita see sobiva ebaKindlusega, mitte vale täpsusega.
-- **Nihutamise ignoreerimine turuLe-suunatud interventsioonides.** EttevõteToetus, tööHõiveSkeemid, ja koha-põhine regeneratsioon on klassikalised kõrge-nihutamise kategooriad; käsitle nihutamise-kontrolle nende puhul kohustuslikuKs, mitte valikuliseKs.
+- **Kohaliku edu raporteerimine laiemat väljatõrjumist kontrollimata.** Programm võib kõige väiksemal aruandlustasandil paista väga edukas ja olla laiemal tasandil neutraalne või isegi negatiivne; nimetage alati geograafiline mõõtkava, mille kohta netoarv kehtib.
+- **Ühistarne iga partneri lubamine täit au võtma.** Kui panuse osakaalud pole kokku lepitud ja dokumenteeritud, liialdab partnerite koondaruandlus kogumõjuga — kontrollige, et partnerite väited ei annaks kokku rohkem kui täheldatud kogutulemus.
+- **Omistamise käsitlemine täpse protsendina, kuigi see on tegelikult hinnang.** Panuse analüüs annab erinevalt randomiseeritud kontrafaktuaalist kaitstava hinnangu, mitte mõõdetud fakti; esitage see asjakohase määramatusega, mitte näilise täpsusega.
+- **Väljatõrjumise eiramine turule suunatud sekkumistes.** Ettevõtlustoetus, tööhõiveskeemid ja kohapõhine taaselustamine on klassikalised suure väljatõrjumisega kategooriad; käsitlege väljatõrjumise kontrolli nende puhul kohustuslikuna, mitte valikulisena.
 
 ## Allikad
 
-- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020), including
-  guidance on contribution analysis. <https://www.gov.uk/government/publications/the-magenta-book>
-- HM Treasury / Department for Business, Innovation and Skills, "Additionality Guide: A Standard
-  Approach to Assessing the Additional Impact of Interventions" (3rd edition).
-- European Commission, "Evalsed: The Resource for the Evaluation of Socio-Economic Development" —
-  guidance on local, regional, and national displacement scales.
-- Mayne J. "Contribution Analysis: An Approach to Exploring Cause and Effect." ILAC Brief No. 16,
-  2008.
+- HM Treasury, "The Magenta Book: Central Government Guidance on Evaluation" (2020), sh juhised panuse analüüsi kohta. <https://www.gov.uk/government/publications/the-magenta-book>
+- HM Treasury / Department for Business, Innovation and Skills, "Additionality Guide: A Standard Approach to Assessing the Additional Impact of Interventions" (3. väljaanne).
+- Euroopa Komisjon, "Evalsed: The Resource for the Evaluation of Socio-Economic Development" — juhised kohaliku, piirkondliku ja riikliku väljatõrjumise tasandite kohta.
+- Mayne J. "Contribution Analysis: An Approach to Exploring Cause and Effect." ILAC Brief No. 16, 2008.
