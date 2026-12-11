@@ -6,7 +6,7 @@ Täiendavus küsib, kas interventsioon põhjustas tulemuse, mis muidu ei oleks j
 
 "Toetasime 500 ettevõtet kasvama" kõlab saavutuseN, kuid kui 300 neist ettevõtetest oleks kasvanud niikuinii — sest kohalik majandus taastus, sest neil olid teised rahastamisTeed, sest nad olid juba kasvuTrajektooril enne programmi algust — on programmi tegelik täiendav panus 200, mitte 500. HM Treasury Magenta Book ja kaua-kestnud HM Treasury/BIS "Additionality Guide" (algselt väljaTöötatud regionaalse arendUsE ja regeneratsiooniProgrammide jaoks, ja laialdaselt kasutatud üle Ühendkuningriigi valitsuse hindamise sellest ajast) formaliseerivad surnudKaalu esimese kohanduseNa standardses netoMõju järjestuses: brutoEfekt miinus surnudKaal, miinus nihutamine, miinus leke, kohandatud multiplikaatorEfektideks, võrdub netoTäiendav mõju. Selle sammu vaheleJätmine on üks levinum viis, kuidas avaliku ja sotsiaalsektori mõjuVäited inflatsioonitakse, kas sihilikult või mitte — toetusProgramm, mis mõõdab ainult brutoOsaleja-tulemusi, võrdluse-grupita, ei saa eristada oma mõju sellest, mis oleks niikuinii juhtunud.
 
-SurnudKaal ei ole fikseeritud protsent; see sõltub täielikult kontrafaktuaalist konkreetse populatsiooni ja interventsiooni jaoks (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)). Inglise regionaalse-arenduse hindamised varasemate Regional Development Agencies all leidsid tüüpiliselt surnudKaalu määrad vahemikus 20-60% sõltuvalt ettevõtteToetuse tüübist, mistõttu usaldusväärsed programmHindamised raporteerivad surnudKaal-kohandatud vahemiku, mitte ühte eeldatud näitajat, ja mistõttu rahastajad nagu National Lottery Community Fund ja Big Society Capital nõuavad toetuseSaajatelt surnudKaalu selgeSõnalist käsitlemist tulemusteRaportites, mitte brutoOsaleja-arvude raporteerimist.
+SurnudKaal ei ole fikseeritud protsent; see sõltub täielikult kontrafaktuaalist konkreetse populatsiooni ja interventsiooni jaoks (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)). Inglise regionaalse-arenduse hindamised varasemate Regional Development Agencies all leidsid tüüpiliselt surnudKaalu määrad vahemikus 20-60 % sõltuvalt ettevõtteToetuse tüübist, mistõttu usaldusväärsed programmHindamised raporteerivad surnudKaal-kohandatud vahemiku, mitte ühte eeldatud näitajat, ja mistõttu rahastajad nagu National Lottery Community Fund ja Big Society Capital nõuavad toetuseSaajatelt surnudKaalu selgeSõnalist käsitlemist tulemusteRaportites, mitte brutoOsaleja-arvude raporteerimist.
 
 ## Arvutus
 
@@ -39,16 +39,16 @@ NetoTäiendavad tulemused = BrutoTulemused × (1 −
 
 **EttevõtteToetuseGrandiProgramm**: regionaalne toetusSkeem raporteerib 500 toetatud ettevõttet suurendasid tööHõivet järgneval aastal, keskmiselt 3 töökohta igaüks — brutoVäide 1500 töökohta.
 
-Sarnaste mitte-toetatud ettevõtete sobitatud võrdlusGrupp (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)) näitab, et 40% toetatud ettevõtete tööHõiveKasvust oleks juhtunud niikuinii, põhineNa, kuidas sobitatud grupp toimis samal perioodil.
+Sarnaste mitte-toetatud ettevõtete sobitatud võrdlusGrupp (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)) näitab, et 40 % toetatud ettevõtete tööHõiveKasvust oleks juhtunud niikuinii, põhineNa, kuidas sobitatud grupp toimis samal perioodil.
 
 ```
 SurnudKaalu määr = 40%
 NetoTäiendavad töökohad = 1500 × (1 − 0,40) = 900 töökohta
 ```
 
-Programmi ausalt raporteeritav saavutus on 900 töökohta, mitte 1500 — 40%-line vähenemine puhtalt surnudKaalu kohandusEst, enne kui nihutamist või leket üldse arvestataksegi.
+Programmi ausalt raporteeritav saavutus on 900 töökohta, mitte 1500 — 40 %-line vähenemine puhtalt surnudKaalu kohandusEst, enne kui nihutamist või leket üldse arvestataksegi.
 
-**Heategevusorganisatsiooni tööHõiveProgramm**: heategevusorganisatsioon paigutab 200 pikaAjalist töötut töökohtadele kuluga 600 000 £ (3000 £ paigutuse kohta, bruto). Riiklikud tööJõuTuruAndmed näitavad, et ilma mingi interventsioonita leiab ligikaudu 15% võrreldavaSt pikaAjaliSe töötuSe kohortiSt tööd samal perioodil loomuliku tööTuru liikumise kaudu.
+**Heategevusorganisatsiooni tööHõiveProgramm**: heategevusorganisatsioon paigutab 200 pikaAjalist töötut töökohtadele kuluga 600 000 £ (3000 £ paigutuse kohta, bruto). Riiklikud tööJõuTuruAndmed näitavad, et ilma mingi interventsioonita leiab ligikaudu 15 % võrreldavaSt pikaAjaliSe töötuSe kohortiSt tööd samal perioodil loomuliku tööTuru liikumise kaudu.
 
 ```
 SurnudKaalu määr = 15%
@@ -57,7 +57,7 @@ Tegelik kulu täiendava paigutuse kohta = 600 000 £ / 170
                                         ≈ 3529 £
 ```
 
-BrutoKulu-paigutuse-kohta näitaja (3000 £) alaHindab heategevusorganisatsiooni täiendava panuse tegelikku kulu ligikaudu 15% võrra.
+BrutoKulu-paigutuse-kohta näitaja (3000 £) alaHindab heategevusorganisatsiooni täiendava panuse tegelikku kulu ligikaudu 15 % võrra.
 
 ## Seos tarkvaraarendusega
 

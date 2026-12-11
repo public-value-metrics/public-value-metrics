@@ -1,10 +1,10 @@
-# Flow-mõõdikud statslikus tarnes
+# Flow-mõõdikud riiklikus tarnes
 
 Flow-mõõdikud — Little'i Seadus, work-in-progress (WIP) piirangud, ja flow-efektiivsuS — kirjelDavaD, kui kiiresti töö liigub süsteemi kaudu piiratuGa kapatsiteediGa. SprintI-board on üks selline süsteem; toetuSE-nõuDeTe-jäRJekord, planeerimiS-taotluSe-register, või viisA-juhtumitöö-backLog on täpselt sama matemaatika erinevaS uniForMiS.
 
 ## Miks see on oluline
 
-StatslikuD juhtumiKoormuSed on jäRJekorrA-süsteemid, ja jäRJekorrA-süsteemid järgivaD jäRJekorrA-seadusi, ükskõik, kas keegi mõõdab neid. StatutoorsED määramiSe-perioodid teevaD selle selgeSõnaliseKs: Town-and-Country-Planning-regiiMi all, enamik minor-planeerimiS-taotluSi kannaVad 8-nädaliST statutoorSt määramiSE-eesmärki, ja major-taotlused 13 nädalaT — tsükliAja-kohustus, mis on küpsetatuD otse seaduSeSSE. Home Office'i varjupaiga-juhtumitöö-backLog, mida on korDuvalt granskitud National Audit Office'i ja Home Affairs Select Committee'i poolt, on hästi-dokumenteeritud juhtum avalikuST süsteemiST, kus work-in-progress kasvaS kiireMini, kui throughput, sustained perioodiKs, vedaDes tsükli-aegu kauGele mistahes statutoorseST või teenuse-ooteGa. Flow-mõõdikud annaVaD inseneriDeLe ja juhtumitöö-juhtidELe jagatud, kvantitatiivse vokabulaari täpselt sellELe ebaõnnestumisMustriLe, selle asemel, et jätta sedA kvalitatiivseKs "backLog-probleemiKs."
+RiiklikuD juhtumiKoormuSed on jäRJekorrA-süsteemid, ja jäRJekorrA-süsteemid järgivaD jäRJekorrA-seadusi, ükskõik, kas keegi mõõdab neid. StatutoorsED määramiSe-perioodid teevaD selle selgeSõnaliseKs: Town-and-Country-Planning-regiiMi all, enamik minor-planeerimiS-taotluSi kannaVad 8-nädaliST statutoorSt määramiSE-eesmärki, ja major-taotlused 13 nädalaT — tsükliAja-kohustus, mis on küpsetatuD otse seaduSeSSE. Home Office'i varjupaiga-juhtumitöö-backLog, mida on korDuvalt granskitud National Audit Office'i ja Home Affairs Select Committee'i poolt, on hästi-dokumenteeritud juhtum avalikuST süsteemiST, kus work-in-progress kasvaS kiireMini, kui throughput, sustained perioodiKs, vedaDes tsükli-aegu kauGele mistahes statutoorseST või teenuse-ooteGa. Flow-mõõdikud annaVaD inseneriDeLe ja juhtumitöö-juhtidELe jagatud, kvantitatiivse vokabulaari täpselt sellELe ebaõnnestumisMustriLe, selle asemel, et jätta sedA kvalitatiivseKs "backLog-probleemiKs."
 
 ## Arvutus
 
@@ -40,7 +40,7 @@ Flow-efektiivsus = 6 tundi / (56 päeva × 8 tööTunDi/päev)
                   = 6 / 448 ≈ 1,3%
 ```
 
-Vacanti benchmark software-meeskondadeLe paneb tüüpiliSe flow-efektiivsuSe 15-20%-le; statslik juhtumitöö, mitmeGa statutoorseGa konsultandi-üleAndmiSeGa ja avaliku konsultatsiooni-aknaGa, jookseb sageli suurusJärgu madalaMalt. 98,7% "ootE"-ajaST on, kuhu kaheksa nädalaT tegelikult läheb — ei juhtumitöötaja-kapatsiteediS.
+Vacanti benchmark software-meeskondadeLe paneb tüüpiliSe flow-efektiivsuSe 15-20 %-le; riiklik juhtumitöö, mitmeGa statutoorseGa konsultandi-üleAndmiSeGa ja avaliku konsultatsiooni-aknaGa, jookseb sageli suurusJärgu madalaMalt. 98,7 % "ootE"-ajaST on, kuhu kaheksa nädalaT tegelikult läheb — ei juhtumitöötaja-kapatsiteediS.
 
 **WIP-piiri-interventsioon**: avatuD taotluSte limiteerimine juhtumitöötaja kohta 15-le, selle asemel, kui piiramaTa 25-le (hoiDes throughput'i konstantSeNa), nihutab WIP'i 400-St roughLy 240-le üle 16-persoNi-meeskonda:
 
@@ -57,7 +57,7 @@ Flow-mõõdikud on jagatud keel tarneMeeskonna Kanban-boardi ja juhtumitöö-põ
 ## Lõksud
 
 - **WIP-piirangute lisamine tõeliseT flaskeKaela parandamaTa.** Kui piirang on väline statutoorNe konsultandi-respons-aeg, piiramine juhtumitöötaja-WIP'i lihtsalt liigutab jäRJekorrA üleSPoolE, ei lühenDa sedA.
-- **Flow-efektiivsuSe käsitlemine mängiTavaKs eesmärgiKs.** 1,3% aktiivseST ajaST kiirustamine vaevalt liigutab tsükliAega; leVerage on peaaegu alati ooteOlekuTeS, mis tavaliselt tähendab protsessi-redisaini, ei juhtumitöötaja-kiirust.
+- **Flow-efektiivsuSe käsitlemine mängiTavaKs eesmärgiKs.** 1,3 % aktiivseST ajaST kiirustamine vaevalt liigutab tsükliAega; leVerage on peaaegu alati ooteOlekuTeS, mis tavaliselt tähendab protsessi-redisaini, ei juhtumitöötaja-kiirust.
 - **Variaabliuse ignoreerimine.** Little'i Seadus kirjelDab keskmisi; juhtumiKoormuS kõrgEGa nõudluSe-variantsiGa vajab puhver-kapatsiteeti, ei ainult tiHedaMat WIP-piirangut, või statutoorseD deadline'id libiSevaD ikkagi volatiilseL tailiL, isegi kui keskmine paraneb.
 - **WIP'i mõõtmine ebakonsistentselt.** Juhtum, "avatud" süsteemi-rekordiS, kuid tegelikult seisaTuD, ooDataDes kolmandat osapoolT, on ikka WIP; selle väljaJätmine smigerdab numbreid, kodaniku-vendaTuD realiteeti muutmaTa.
 

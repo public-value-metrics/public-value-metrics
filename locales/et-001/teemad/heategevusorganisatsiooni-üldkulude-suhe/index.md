@@ -6,7 +6,7 @@ HeategevusorganisatsiooNi üldkulude suhe on administratiivne ja fundraising-kul
 
 17. juunil 2013 avaldasid GuideStar, BBB Wise Giving Alliance, ja Charity Navigator — kolm suuriMat amerikA mittetulundusLiKU-hinDamisE ja -informatsiooni-organit, mille oma ajalooLised hinnangud olid aidanud kinnistaDa üldkulude-suhte heategevusLikU kvaliteedi lühendiKs — ühise avatud-kirja ameriKA annetajaTeLe, "The Overhead Myth," sedastaDES selgeSõnaliselt, et üldkulude-suhe on halB mõõDik heategevusorganisatsiooni jõuDluSeLe, ja õhutaDES annetajaid vaataMa selle asemel transparentsust, haldAmist, ja tulemusi. See oli otseNe pöörE täpselt nendE institutSioonideSt, mis olid ehitanud annetaja-kultuuri sellE suhte ümber dekaadi vältel.
 
-AlusOlev probleem on struktuurne, mitte lihtsalt optikA pärast: madal üldkulude-suhe saab olla saavutatuD alaInvestEerimiseGa täpselt sellESSE, mis muudab heategevusorganisatsiooni efektiivseKs — korraLik juhtumiHalDuSe-süsteem, treenitud personal, jälgimine ja hindamine — sest need sageli raamatuPidatakse "admin'iKs," ei "programmi"-kuluKs. HeategevusOrganisatsioon, mis nälGitaB oma tagaOsakonDa raporteeriMaKs 5% üldkulu, võib olla vähem võimeline tarnima tulemusi kui üks, mis kulutab 20% korralikuLt ressursSeerituD operatsioonile. Inglismaal ja Walesis juhiB Charity Commission'i juhend usaldusMeesteLe eemale üksikuSt üldkulude-protsendiSt efektiivsuSe-testiNa, ja küsib selle asemel usaldusMeesteLt raporteerida, mida heategevusorganisatsioon saavutaS vastu eesmärgiDeLe — vaata SORP-raporteerimiS-nõuDeid, mida on diskuteeritud [kulu abiSaaja kohta](../kulu-abisaaja-kohta/)-s.
+AlusOlev probleem on struktuurne, mitte lihtsalt optikA pärast: madal üldkulude-suhe saab olla saavutatuD alaInvestEerimiseGa täpselt sellESSE, mis muudab heategevusorganisatsiooni efektiivseKs — korraLik juhtumiHalDuSe-süsteem, treenitud personal, jälgimine ja hindamine — sest need sageli raamatuPidatakse "admin'iKs," ei "programmi"-kuluKs. HeategevusOrganisatsioon, mis nälGitaB oma tagaOsakonDa raporteeriMaKs 5 % üldkulu, võib olla vähem võimeline tarnima tulemusi kui üks, mis kulutab 20 % korralikuLt ressursSeerituD operatsioonile. Inglismaal ja Walesis juhiB Charity Commission'i juhend usaldusMeesteLe eemale üksikuSt üldkulude-protsendiSt efektiivsuSe-testiNa, ja küsib selle asemel usaldusMeesteLt raporteerida, mida heategevusorganisatsioon saavutaS vastu eesmärgiDeLe — vaata SORP-raporteerimiS-nõuDeid, mida on diskuteeritud [kulu abiSaaja kohta](../kulu-abisaaja-kohta/)-s.
 
 ## Arvutus
 
@@ -28,8 +28,8 @@ Mitte ükS neST formuLiST ei sisalda mingit informatsiooni saavutatuD tulemuste 
 
 Kaks heategevusorganisatsiooni, sama koGu kulutuS:
 
-- **HeategevusOrganisatsioon A**: £1 000 000 koGu kulutuS, £80 000 admin + fundraising → üldkuludE suhe 8%. Selle puudub jälgimiSe- ja hindamiSe-funktsioon, üks üleKoormatuD finantsAmetnik, ja mingit juhtumiHalDuSe-süsteemi; personali-voolAvuS on kõrgE ja tulemuSe-andmeid ei koguTa.
-- **HeategevusOrganisatsioon B**: £1 000 000 koGu kulutuS, £220 000 admin + fundraising → üldkuludE suhe 22%. Selle rahastab väikseT hindamiSMeeskonDa, juhtumiHalDuSe-süsteemi, mis fikseerib tulemuSe-järel-kontrolli, ja korralikKu kaitse-koolitust.
+- **HeategevusOrganisatsioon A**: £1 000 000 koGu kulutuS, £80 000 admin + fundraising → üldkuludE suhe 8 %. Selle puudub jälgimiSe- ja hindamiSe-funktsioon, üks üleKoormatuD finantsAmetnik, ja mingit juhtumiHalDuSe-süsteemi; personali-voolAvuS on kõrgE ja tulemuSe-andmeid ei koguTa.
+- **HeategevusOrganisatsioon B**: £1 000 000 koGu kulutuS, £220 000 admin + fundraising → üldkuludE suhe 22 %. Selle rahastab väikseT hindamiSMeeskonDa, juhtumiHalDuSe-süsteemi, mis fikseerib tulemuSe-järel-kontrolli, ja korralikKu kaitse-koolitust.
 
 Annetaja, mis sõeluB puhTAlt üldkuludE-suhte pealT, valib A ja lükkab tagasi B — vastuPidine selleLe, mida [kulu-tulemuse-kohta](../kulu-tulemuse-kohta/)-evidenTS tõenäoliselt näitaks, sest B on neist kahEst üksik, positsioneeritud demonstreeriMaKs, või parandaMaKs, oma tegelikke tulemusi.
 
@@ -39,7 +39,7 @@ Finants- ja grAndi-raporteerimiS-tarkvara sektorile hardkodeerib sageli üldkulu
 
 ## Lõksud
 
-- **ÜldkuludE-suhte kasutamine sõelumiSe-lõiKEpunktiNa.** Mistahes heategevusorganisatsiooni lükkamine tagasi üle arbitraarsE tärskli (nt "mitte rohkem kui 15% üldkulud") karistab süstemaatiLiselt korralikuLt ressursSeeritud, hästi-hinnatuD organisatsioone ja premEeriB alaInvestEerimiSt.
+- **ÜldkuludE-suhte kasutamine sõelumiSe-lõiKEpunktiNa.** Mistahes heategevusorganisatsiooni lükkamine tagasi üle arbitraarsE tärskli (nt "mitte rohkem kui 15 % üldkulud") karistab süstemaatiLiselt korralikuLt ressursSeeritud, hästi-hinnatuD organisatsioone ja premEeriB alaInvestEerimiSt.
 - **OtseSE-tarne-kulu valesti kategoriseerimine üldkuluKs**, või vastuPidi — raamatuPidamiSe-konventsioonid selle kohta, mis loeb "programmiKs" versus "adminiKs," varieeruvaD piisavalt heategevusorganisatsioonideTe vahel, et suhted sageli ei ole isegi võrreldAvaD pealiSkaudsEl vaatluSel.
 - **Eeldamine, et madal üldkulu implitseerib kõrgE impacti.** Need kaks on, parimALE juhul, korreleerimata; vaata 2013. aasta Overhead-Myth-kirja tuumVäidet.
 - **Ignoreerimine, et mõned legitiimseD strateegiaD vajavad kõrgemat lühiAjalist üldkulu.** KapatsiteedI-ehitamiSe- või organisatSiooniliSe-arendamiSe-faas tõstab tahtLikuLt admin-kulutuSt, parandaMaKs hilisemat tarnet.

@@ -1,10 +1,10 @@
 # Digitaalne kaasatus
 
-Digitaalne kaasatuS on distsipliin kindlusTamaKs, et "digitaalne-vaikimisi" ei muutuKs "ainult-digitaalseKs" — et avalikud teenused, disainitud odavaimA kanali ümber, töötavaD ikka kodanikuTeLe, kes ei saa või ei taHA kasutada sedA abiTa. GDS leiuTas spetsiifilisE tarne-mehhanismi, "assisteeritud digitaalsuS," kohustuslikuKs nõudeKs igALe statslikuLe digiTeenuseLe, ei valikuliseKs lisaKs.
+Digitaalne kaasatuS on distsipliin kindlusTamaKs, et "digitaalne-vaikimisi" ei muutuKs "ainult-digitaalseKs" — et avalikud teenused, disainitud odavaimA kanali ümber, töötavaD ikka kodanikuTeLe, kes ei saa või ei taHA kasutada sedA abiTa. GDS leiuTas spetsiifilisE tarne-mehhanismi, "assisteeritud digitaalsuS," kohustuslikuKs nõudeKs igALe riiklikuLe digiTeenuseLe, ei valikuliseKs lisaKs.
 
 ## Miks see on oluline
 
-2012. aasta Government Digital Strategy seadiS ambitsiooni selgeLt: digiTeenused peaksid olema ehitatud digitaalne-vaikimisi, kuid strateegia ise tunnistaS, et ligikaudu 10% britI täiskasvanuteST ei oleKs võimelised neid kasutama abiTa, ja kohustaS osakondi pakkuma assisteeritud-digitaalsE toe — inimese-vahendatuD tee, telefoni, isiklikult, või vaheMeeste kaudu — osaNa teenuSeST, ei eraldi fallback'iNa, mis lisataKse hiljem. See kohustuS on nüüD [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 5, "kindlusta, et kõik saaVad kasutada teenust." Jätkuva väljaJäetuSe skaalat jälgib Lloyds Banking Groupi aastaNe UK Consumer Digital Index: 2024. aasta väljaanne leiuD, et ligikaudu 1,6 miljonit inimest Ühendkuningriigis jäävaD offline'i, ja see grupp skewib tugevalT vanusEGrupPi 70-79, neiLe, mis teenivaD allA £35 000, ja neiLe, mis on pensioneeritud või töötud — täpselt sedA populatsiooni, mis on kõige tõenäolisemalt sõltuV avalikuTeST teenusteST, mida ümber disainitakse. SamA raport leiuS, et ainult 48% britI tööJõuST suuDaB lõpetada kõik 20 ülesanDet Essential Digital Skills-raamistikuS, mis tähendab, väljaJäetuS ei ole binaarne ühendatuS, see on spektrum oskusEst, kindlusEst, ja usaldusESt, mida lihtne "oMab lairiBa" mõõDik täielikult missiB.
+2012. aasta Government Digital Strategy seadiS ambitsiooni selgeLt: digiTeenused peaksid olema ehitatud digitaalne-vaikimisi, kuid strateegia ise tunnistaS, et ligikaudu 10 % britI täiskasvanuteST ei oleKs võimelised neid kasutama abiTa, ja kohustaS osakondi pakkuma assisteeritud-digitaalsE toe — inimese-vahendatuD tee, telefoni, isiklikult, või vaheMeeste kaudu — osaNa teenuSeST, ei eraldi fallback'iNa, mis lisataKse hiljem. See kohustuS on nüüD [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 5, "kindlusta, et kõik saaVad kasutada teenust." Jätkuva väljaJäetuSe skaalat jälgib Lloyds Banking Groupi aastaNe UK Consumer Digital Index: 2024. aasta väljaanne leiuD, et ligikaudu 1,6 miljonit inimest Ühendkuningriigis jäävaD offline'i, ja see grupp skewib tugevalT vanusEGrupPi 70-79, neiLe, mis teenivaD allA £35 000, ja neiLe, mis on pensioneeritud või töötud — täpselt sedA populatsiooni, mis on kõige tõenäolisemalt sõltuV avalikuTeST teenusteST, mida ümber disainitakse. SamA raport leiuS, et ainult 48 % britI tööJõuST suuDaB lõpetada kõik 20 ülesanDet Essential Digital Skills-raamistikuS, mis tähendab, väljaJäetuS ei ole binaarne ühendatuS, see on spektrum oskusEst, kindlusEst, ja usaldusESt, mida lihtne "oMab lairiBa" mõõDik täielikult missiB.
 
 ## Arvutus
 
@@ -33,7 +33,7 @@ asendab.
 
 ## Läbitöötatud näide
 
-**Universal-Credit-stiiLinE rahVusLik toetusTeenus**: 2,5 miljonit taotlust/aastas, hinnatuD vajaDes assisteeritud-digitaalsE toe hinnanguliselt 10%-le taotlejateST Government Digital Strategy-planeerimiSE-eeldusE järGi.
+**Universal-Credit-stiiLinE rahVusLik toetusTeenus**: 2,5 miljonit taotlust/aastas, hinnatuD vajaDes assisteeritud-digitaalsE toe hinnanguliselt 10 %-le taotlejateST Government Digital Strategy-planeerimiSE-eeldusE järGi.
 
 ```
 VäljaJäetuD/assisteeritud-digitaalsuSE-kohort = 2 500 000 ×
@@ -69,7 +69,7 @@ AssisteeritUD digitaalsuS on disainitud kanal, mis tähendab, selleL on interfei
 ## Lõksud
 
 - **"DigitaalnE-vaikimisi" loeTuD "ainult-digitaalseKs".** TelefoniLiini või leti sulgemine, kord kui digitaalne-kasutuselevõtt ületab tärskli, kontrollimaTa, et allesJäänud kohort oMab genuinely kasutataVat alternatiivi.
-- **KaasatuSE mõõtmine binaarSe ühendatuSeGa.** "OMab lairiBa" või "oMab nutiTelefoni" on halB proksi võimeLe lõpetada spetsiifiline transaktsioon — Essential-Digital-Skills-lünk (ainult 48% britI tööJõuST lõpetab kõik 20 ülesanDet, Lloyds 2024 järGi) näitab oskuSed ja kindlus loevaD nii palju, kui ligiPääs.
+- **KaasatuSE mõõtmine binaarSe ühendatuSeGa.** "OMab lairiBa" või "oMab nutiTelefoni" on halB proksi võimeLe lõpetada spetsiifiline transaktsioon — Essential-Digital-Skills-lünk (ainult 48 % britI tööJõuST lõpetab kõik 20 ülesanDet, Lloyds 2024 järGi) näitab oskuSed ja kindlus loevaD nii palju, kui ligiPääs.
 - **AssisteeritUD digitaalsuSE kulu-arVestamine ümArdamisVeaNa.** SellE budjeteerimine väikseKs kontingenTsI-reaKs, ei korralikuKs kanaliKs oma [kulu-pr.-transaktsiooniGa](../kulu-transaktsiooni-kohta/), ja seejärel üleRaskumine, kui see on alaRahastatuD ja alaPersonaliga käiVitusel.
 - **UurimisE lätS ainult eduKateLe digitaalseTeLe lõpetajaTeLe.** RahuloLu- ja kasutaVuSE-uuring, mis käib täielikult teenuSe-sees, missiB inimesed, mis mitte kunagi jõudSid niiKaugelE, mis on täpselt populatsioon, mida digitaalne-kaasatuSE-töö on mõeldud kaitsmA.
 

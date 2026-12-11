@@ -28,7 +28,7 @@ Igal veerul peaks olema spetsiifilisEM kui eelmiseL: sisendid on see, mida kulut
 - Sisendid: 180 000 £ aastane eelArve, 4,0 FTE nõustajat, juhtumiHaldusSüsteem.
 - Tegevused: outreach-sessioonid, üks-ühele-võlaNõustamisE kohtumised.
 - Väljundid: 900 kohtumist tarnitud; 750 võla- ja toetusPlaani väljaStatuD.
-- Tulemused: klientidest, kes jõuavad 6-kuuLiSeNi jälgimiSeNi, 60% (450 750-st) raporteerivad vähendatud võlgA, keskmiselt 1200 £ vähenemine kliendi kohta — 540 000 £ agregeeritud võla-vähenemiNe.
+- Tulemused: klientidest, kes jõuavad 6-kuuLiSeNi jälgimiSeNi, 60 % (450 750-st) raporteerivad vähendatud võlgA, keskmiselt 1200 £ vähenemine kliendi kohta — 540 000 £ agregeeritud võla-vähenemiNe.
 - Mõju: mõõdetav langus kodutuSe-taotlusteS teenuse klienDiBaasiSt üle kahE aasta, vaid osaLiselt omistataV sellele teenuSeLe koos muudeGa interventsioonideGa (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)).
 
 **Heategevusorganisatsioon (toidupanga-suunamise-partnerlus)**:
@@ -36,7 +36,7 @@ Igal veerul peaks olema spetsiifilisEM kui eelmiseL: sisendid on see, mida kulut
 - Sisendid: 45 000 £, 1,5 FTE koordinaatorit, partnerluSLepingud 12 suunamisAmetiGa.
 - Tegevused: suunamise-triaazh, pakeTIde pakkimine ja levitAmine.
 - Väljundid: 5000 toiduPaketi levitatuD 1100 leibkonnaLe.
-- Tulemused: 68% uuritud leibkonDADeSt (748 1100-st) raporteerivad parandatuD toiduKindlustatuSe 4-nädalaseL jälgimisKõneL.
+- Tulemused: 68 % uuritud leibkonDADeSt (748 1100-st) raporteerivad parandatuD toiduKindlustatuSe 4-nädalaseL jälgimisKõneL.
 - Mõju: panus vähendatuD kohaliku-kriisiteenuse-nõudluSeSSE, tõendatuD ainult agregeeritud ala-statistikaS, mitte omistataV ainult sellele heategevusorganisatsioonile.
 
 ## Seos tarkvaraarendusega

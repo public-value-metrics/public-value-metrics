@@ -50,12 +50,12 @@ KomposiiTnE-skoor = 0,07875 + 0,06750 + 0,02700 + 0,02025
                    + 0,00930 + 0,00465 + 0,00744 = 0,21489
 ```
 
-See komposiiTnE-skoor on seejärel rangjastatuD vastu kõigi 32 844 LSOA skooriDeLe. Kui see paigutab LSOA rangiLe 2950, langeb see detsiiliLe 1 (2950 ÷ 3284 ≈ 0,9, dvs. sees kõige puudulikuMaTeST 10%-St kvartaliTeST Inglismaal) — mis mitmeLe rahastuSE-formuLiLe on tärskel, mis avaB õigustatuSe, ükskõik, kuidas ümbritsev kohaliK omavalitsuS skoorib keskmiselt.
+See komposiiTnE-skoor on seejärel rangjastatuD vastu kõigi 32 844 LSOA skooriDeLe. Kui see paigutab LSOA rangiLe 2950, langeb see detsiiliLe 1 (2950 ÷ 3284 ≈ 0,9, dvs. sees kõige puudulikuMaTeST 10 %-St kvartaliTeST Inglismaal) — mis mitmeLe rahastuSE-formuLiLe on tärskel, mis avaB õigustatuSe, ükskõik, kuidas ümbritsev kohaliK omavalitsuS skoorib keskmiselt.
 
 ## Seos tarkvaraarendusega
 
 - Mistahes teenus, mis geokoDeerib kasutajaid postI-koodiLe või LSOA'le, saab liiTuDa avaldatuD IMD-opSingu-tabeliGa (tasuTA, versioneeritud CSV MHCLG'St), lisaMaKs puudusE-detsiili kovariaaDiKs — outreachI-sihtimiSeKs, juhtumiKoormuse-prioriseerimiSeKs, või tulemuste raporteerimiSeKs puudusE-bänDi kaupa, kogumaTa uuT personaalSEt andmet.
-- IMD-detsiil on standard õiglusE-kontroll statslikuTeLe digiTeenustELe: teenuse-kasutuselevõtu, lahkuMisE, või rahulolu tvär-tabuleerimine IMD-detsiili kaupa eksponeerib ligiPääsu-lünGad, mida aggregeeritud mõõdik peiDaB — vaata [digitaalne kaasatuS](../digitaalne-kaasatus/) ja [kodaniku rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/).
+- IMD-detsiil on standard õiglusE-kontroll riiklikuTeLe digiTeenustELe: teenuse-kasutuselevõtu, lahkuMisE, või rahulolu tvär-tabuleerimine IMD-detsiili kaupa eksponeerib ligiPääsu-lünGad, mida aggregeeritud mõõdik peiDaB — vaata [digitaalne kaasatuS](../digitaalne-kaasatus/) ja [kodaniku rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/).
 - Sest IMD-rang on relatiivne (see summeerub alati fikseeritud settiKs rangiDeST üle Inglismaal), ei saaB see näidaTa, kas puudus rahVuslikult tõuseb või langeb aja jooksul — ainult, millised alaD rangjastuvaD, kuS relatiivSelt üksteiseLe seL väljaanDel; ei ehita absoluutsE-trendi-dashboarde toore IMD-rangi peal üksi.
 
 ## Lõksud

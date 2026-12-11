@@ -33,7 +33,7 @@ Mõlemad meetodid vajavad statistiLiselt usaldusVäärset kontrolli-setti — se
 
 ## Läbitöötatud näide
 
-**Riiklik valitsus**: Green Booki oma varjuHinD süsinikuLe metodoloogia tugineb osaLiselt hedoonikaLiseLe tõendiLe, kuid lihtSam illustratiivne juhtum on lennukiMürA. Hedoonikaline uuring, mis regresseerib majaMüügiHindu lennuRaja-piirkonnaS vastu distantsi-kaalutuD mürA-eksponeeringuLe, kontrolliDES suuruSe, vanuSe, ja kooliRajoonI eest, leiab, et igA 1 detsibelLiNe tõus keskmiSes mürA-eksponeeringuS on seotud 0,5%-liSe vähenemiSeGa majaHinnas. Tüüpilise 280 000 £ maja puhul mõjutatuD alal:
+**Riiklik valitsus**: Green Booki oma varjuHinD süsinikuLe metodoloogia tugineb osaLiselt hedoonikaLiseLe tõendiLe, kuid lihtSam illustratiivne juhtum on lennukiMürA. Hedoonikaline uuring, mis regresseerib majaMüügiHindu lennuRaja-piirkonnaS vastu distantsi-kaalutuD mürA-eksponeeringuLe, kontrolliDES suuruSe, vanuSe, ja kooliRajoonI eest, leiab, et igA 1 detsibelLiNe tõus keskmiSes mürA-eksponeeringuS on seotud 0,5 %-liSe vähenemiSeGa majaHinnas. Tüüpilise 280 000 £ maja puhul mõjutatuD alal:
 
 ```
 Implitsiitne hind detsibeli kohta = 280 000 £ × 0,5% =
@@ -57,7 +57,7 @@ See varjutab reservaaDi nulli-sissePääsu-tasu-tulu ja annab heategevusorganisa
 
 ## Seos tarkvaraarendusega
 
-Revealed preference-mõtlemine ilmub avaliku sektori tooteAnalüütikas sagedamini, kui praktikuD taipavad: kasutamisAndmed tasuta statslikuSt digiTeenuSeSt on ise revealed-preference-tõend väärtuSeSt (frekvents, sessiooniKestvus, ja — kõige rääkivaMAlt — korduv-versus-ühekordne kasutamisMuster saab analüüsida samal viisil, kui reisiKulu-mudel käsitleb visiidi-frekventsi distantsi vastu). Kus teenusel on genuine asendajad (paberKanal, telefoniLiiN), saab kodanikuDe kantuD "kulu" digiKanali kasutamiseKs selle asemel (aeg, andmed, seade) hinnata ja võrrelda kasutamiseGa, kajastaDES reisiKulu-loogikat otse. Vaata [digitaalne teenuseStandard](../digitaalne-teenusestandard/) ja [avatuD andmete väärtus](../avatud-andmete-väärtus/), mis seisab täpselt sellES väärtustamisProbleemiS kauba jaoks ilma otseSe turuHinnaTa.
+Revealed preference-mõtlemine ilmub avaliku sektori tooteAnalüütikas sagedamini, kui praktikuD taipavad: kasutamisAndmed tasuta riiklikuSt digiTeenuSeSt on ise revealed-preference-tõend väärtuSeSt (frekvents, sessiooniKestvus, ja — kõige rääkivaMAlt — korduv-versus-ühekordne kasutamisMuster saab analüüsida samal viisil, kui reisiKulu-mudel käsitleb visiidi-frekventsi distantsi vastu). Kus teenusel on genuine asendajad (paberKanal, telefoniLiiN), saab kodanikuDe kantuD "kulu" digiKanali kasutamiseKs selle asemel (aeg, andmed, seade) hinnata ja võrrelda kasutamiseGa, kajastaDES reisiKulu-loogikat otse. Vaata [digitaalne teenuseStandard](../digitaalne-teenusestandard/) ja [avatuD andmete väärtus](../avatud-andmete-väärtus/), mis seisab täpselt sellES väärtustamisProbleemiS kauba jaoks ilma otseSe turuHinnaTa.
 
 ## Lõksud
 

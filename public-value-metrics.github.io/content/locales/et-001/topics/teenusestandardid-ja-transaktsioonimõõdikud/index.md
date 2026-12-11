@@ -33,7 +33,7 @@ Ebaõnnestumise-nõudlusE-kulu = (1 − lõpetamiSe-määr) ×
 
 ## Läbitöötatud näide
 
-**Illustratiivne keskvalitsuse litsenSi-uuendamiSe-teenus**, 2 miljonit transaktsiooni/aastas, praegu 65% telefon (£3,00/transaktsioon) ja 35% digiTaalne (£0,30/transaktsioon), lõpetamiSe-määr 80%. RedisainimiNe vastu 14-punktI Service Standard tõstab digiTaalse kasutuselevõtu 60%-le ja lõpetamiSE 92%-le:
+**Illustratiivne keskvalitsuse litsenSi-uuendamiSe-teenus**, 2 miljonit transaktsiooni/aastas, praegu 65 % telefon (£3,00/transaktsioon) ja 35 % digiTaalne (£0,30/transaktsioon), lõpetamiSe-määr 80 %. RedisainimiNe vastu 14-punktI Service Standard tõstab digiTaalse kasutuselevõtu 60 %-le ja lõpetamiSE 92 %-le:
 
 ```
 KasutuseleVõtu-nihke sääst = 2 000 000 × 0,25 × (3,00 − 0,30)
@@ -52,7 +52,7 @@ Netto ebaõnnestumise-nõudluse-sääst = £420 000 − £288 000
 KoGu aastane sääst ≈ £1 350 000 + £132 000 = £1 482 000/aastas
 ```
 
-AritmeetikA teeb selgeSõnaliseKs, miks lõpetamiSe-määr ei ole sekundaarne mõõdik: ilma paranemiSeTa 80%-ST 92%-le, kasutuselevõtu-nihke sääst osaLiselt tagasi-saaKs ebaõnnestumise-nõudluSeST, mis rutib frustreeritud digiTaalseD kasutajad otse tagasi kuluKaLe telefoniKanaliLe.
+AritmeetikA teeb selgeSõnaliseKs, miks lõpetamiSe-määr ei ole sekundaarne mõõdik: ilma paranemiSeTa 80 %-ST 92 %-le, kasutuselevõtu-nihke sääst osaLiselt tagasi-saaKs ebaõnnestumise-nõudluSeST, mis rutib frustreeritud digiTaalseD kasutajad otse tagasi kuluKaLe telefoniKanaliLe.
 
 ## Seos tarkvaraarendusega
 

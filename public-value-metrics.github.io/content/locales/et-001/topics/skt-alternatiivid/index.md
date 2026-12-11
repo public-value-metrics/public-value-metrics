@@ -1,6 +1,6 @@
 # SKT alternatiivid
 
-SKT alternatiivid on mõõdikud, mis on ehitatud fikseeriMaKs, mida SisemajanDusE KoguToodang strukturaalSelt ignoreerib: tasuSTaMaTa hoolDusTöö, keskkonnaLinE ammendUmine, sissetulekujaotuS, ja kas kasv tegelikult parandab eluid. Kõige tuntuMad on Genuine Progress Indicator (GPI) ja Bhutan'i Gross National Happiness (GNH) Index; juhtumi võtmiSe sedA seriöösSelt teGi kõige mõjuKaMalt 2009. aasta Stiglitz-Sen-Fitoussi-komisjon. InseneriDeLe, mis ehitavaD statslikuD dashboardIt või KPI-süsteemE, on "millinE number loeB edeneMiSeKs" disaini-otsuS reaalseTeGa tagajärGedeGa selleLe, mida rahastatakse.
+SKT alternatiivid on mõõdikud, mis on ehitatud fikseeriMaKs, mida SisemajanDusE KoguToodang strukturaalSelt ignoreerib: tasuSTaMaTa hoolDusTöö, keskkonnaLinE ammendUmine, sissetulekujaotuS, ja kas kasv tegelikult parandab eluid. Kõige tuntuMad on Genuine Progress Indicator (GPI) ja Bhutan'i Gross National Happiness (GNH) Index; juhtumi võtmiSe sedA seriöösSelt teGi kõige mõjuKaMalt 2009. aasta Stiglitz-Sen-Fitoussi-komisjon. InseneriDeLe, mis ehitavaD riiklikuD dashboardIt või KPI-süsteemE, on "millinE number loeB edeneMiSeKs" disaini-otsuS reaalseTeGa tagajärGedeGa selleLe, mida rahastatakse.
 
 ## Miks see on oluline
 
@@ -33,7 +33,7 @@ GNH piisavuS-skoor, domeenI kohta:
 GPI = 50 + 12 − 3 − 4 − 6 = 49 ($ miljardid)
 ```
 
-Kui SKT kasvaS $50 miljardiST $55 miljardiLe sellel aastaL (+10%), kuid defensiivseD ja ammendumise-kulud kasvasiD kiireMini kui tarbimine, saaB GPI langeda, ka kui SKT tõuseb — "tärskel-hüpotees," millELe GPI-teadlaseD viitAvad kõrgE-sissetuleku-majanduSteLe alates roughLy 1970nenDateST, kui kasv jätkaS ronimiSt, samal ajal, kui GPI plateau'nuS.
+Kui SKT kasvaS $50 miljardiST $55 miljardiLe sellel aastaL (+10 %), kuid defensiivseD ja ammendumise-kulud kasvasiD kiireMini kui tarbimine, saaB GPI langeda, ka kui SKT tõuseb — "tärskel-hüpotees," millELe GPI-teadlaseD viitAvad kõrgE-sissetuleku-majanduSteLe alates roughLy 1970nenDateST, kui kasv jätkaS ronimiSt, samal ajal, kui GPI plateau'nuS.
 
 **Kodanik, GNH**: respondent klaarib piisavuS-tärskli 7-S 9 domeeniST (tervis, haridus, elamisStandardid, kogukonna-vitaalsuS, kultuuriline mitmekesisus, ekoloogiline mitmekesisus, aja-kasutus), kuid jääb pootA psühholoogiliseL heaoluL ja juhtimiseL. Sest 7 ≥ 6, loeTakse neid "õnnelikuKs" loenduSeS; indeks jälgib eraldi nende kahE puudujäägi sügavuSt, nii et napiS-läbinuD ei ole eristaMatu mugavalT-läbinuD'St.
 

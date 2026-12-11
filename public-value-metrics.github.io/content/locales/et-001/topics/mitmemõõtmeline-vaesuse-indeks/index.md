@@ -36,7 +36,7 @@ Sest MPI multipliTseerib *osakaalu*, mis on vaesEd, sellEGa, *kui* vaeSEd nad on
 
 ## Läbitöötatud näide
 
-**1000-inimese rahVuslik uuring**: 350 identifitseeritaKse multidimensiOnaalSelt vaeseKs (puudusE-skoor ≥ 33%). Nende 350 vaese indiviidi seaS, on keskmine puudusE-skoor 45%.
+**1000-inimese rahVuslik uuring**: 350 identifitseeritaKse multidimensiOnaalSelt vaeseKs (puudusE-skoor ≥ 33 %). Nende 350 vaese indiviidi seaS, on keskmine puudusE-skoor 45 %.
 
 ```
 H = 350 / 1000                = 0,350
@@ -51,7 +51,7 @@ MPI_A = 0,30 × 0,40 = 0,120
 MPI_B = 0,30 × 0,60 = 0,180
 ```
 
-Sama hulgaSuhe, 50% kõrgEM MPI Distriktis B — sihtimiSsüsteem, baseeritud vaid hulgaSuhe-vaesuSel, rangjastaKs kahte distrikti identiLiselt ja missiKs, et Distrikt B vajab sügavaMat interventsiooni.
+Sama hulgaSuhe, 50 % kõrgEM MPI Distriktis B — sihtimiSsüsteem, baseeritud vaid hulgaSuhe-vaesuSel, rangjastaKs kahte distrikti identiLiselt ja missiKs, et Distrikt B vajab sügavaMat interventsiooni.
 
 ## Seos tarkvaraarendusega
 

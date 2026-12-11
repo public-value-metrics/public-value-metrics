@@ -58,7 +58,7 @@ Asukoht C = 90(.30) + 50(.25) + 80(.25) + 60(.20)
           = 27+12,5+20+12 = 71,5
 ```
 
-Asukoht C rangjastub kõrgeiMalt. TundlikkuseKäivitus, mis nihutab kogukonnaMõju kaalu 25%-lt 35%-le (võtaDES 10 punkti kapitaliKuluSt), muudab Asukoha C summa 71,5 − 3 + 8 = 76,5 ja Asukoha B 68 − 6 + 7 = 69-ks — Asukoht C juhib ikka, nii et rangjastus on robustSe selle usutava kaalumis-erimeeleSuse ees, mis on täpselt kontroll, mida Green Book ootab raporteeritavaKs.
+Asukoht C rangjastub kõrgeiMalt. TundlikkuseKäivitus, mis nihutab kogukonnaMõju kaalu 25 %-lt 35 %-le (võtaDES 10 punkti kapitaliKuluSt), muudab Asukoha C summa 71,5 − 3 + 8 = 76,5 ja Asukoha B 68 − 6 + 7 = 69-ks — Asukoht C juhib ikka, nii et rangjastus on robustSe selle usutava kaalumis-erimeeleSuse ees, mis on täpselt kontroll, mida Green Book ootab raporteeritavaKs.
 
 **Heategevusorganisatsioon**: toetust-andev fond, mis valib võlanõustamise-teenuse, toidupanga-võrgustiku, ja finantsKirjaOskuse-programmi rahastamise vahel, kasutab MCDA, mitte SROI-d (vaata [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/)) täpselt sellepärast, et usaldusMehed on heas usus erimeeleL selle kohta, kas kriisiAbi või ennetus peaks kaaluma rohkem — MCDA laseb neil kokkuLeppida erimeeleSuse *kuju* (kaalu-vahemiku), mitte teeselda, et üks SROI-suhe seda lahendab.
 

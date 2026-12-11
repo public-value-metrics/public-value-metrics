@@ -63,7 +63,7 @@ See on, miks tööHõiveProgrammide hindamine kõrge-töötuSe alaDeL saab näid
 
 ## Seos tarkvaraarendusega
 
-VarjuHinnastamine puutub harva otse tarkvaraTarneGa kokku, kuid see on oluline, kui äriJuhtum väidab süsinikuList või sotsiaalset kasu IT-muutuSeSt — andmeKeskuSe konsolideerimine, mis väidab süsinikuSäästu, või paberiVaba-teenus, mis väidab välditud printimise- ja postage-süsinikku, peab kasutama praegust ametlikKu süsiniku-varjuHinda, mitte väljaMõeldud näitajat, ja peab rakendama korrektse aasta-aastaSe skeemi flat-määrA asemel, täpselt nagu iga muu Green Book hindamisE sisend. Vaata [omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/) ja [statslik cybersikkerheds-väärtus](../statsliku-sektori-küberturvalisuse-väärtus/), mis mõlemad vajavad sageli varjuHinda raske-monetiseerida sisendiLe (murdeRisk, seisaK) koos otse-kuluArVutatuD elementidega.
+VarjuHinnastamine puutub harva otse tarkvaraTarneGa kokku, kuid see on oluline, kui äriJuhtum väidab süsinikuList või sotsiaalset kasu IT-muutuSeSt — andmeKeskuSe konsolideerimine, mis väidab süsinikuSäästu, või paberiVaba-teenus, mis väidab välditud printimise- ja postage-süsinikku, peab kasutama praegust ametlikKu süsiniku-varjuHinda, mitte väljaMõeldud näitajat, ja peab rakendama korrektse aasta-aastaSe skeemi flat-määrA asemel, täpselt nagu iga muu Green Book hindamisE sisend. Vaata [omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/) ja [riiklik cybersikkerheds-väärtus](../statsliku-sektori-küberturvalisuse-väärtus/), mis mõlemad vajavad sageli varjuHinda raske-monetiseerida sisendiLe (murdeRisk, seisaK) koos otse-kuluArVutatuD elementidega.
 
 ## Lõksud
 

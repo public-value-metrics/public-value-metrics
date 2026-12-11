@@ -1,6 +1,6 @@
 # Avaliku väärtuse mõõdikud
 
-Põhjalik sissejuhatus avaliku väärtuse matemaatikasse, näidetesse, ja arutluskäiku, kirjutatud tarkvarainseneridele, kes ehitavad statslikele ja sotsiaalsektori organisatsioonidele üle maailma. Iga fail katab ühe mõõdiku või kontseptsiooni: definitsioon, miks see on oluline, meetod, läbitöötatud näide, seos tarkvaraarendusega, lõksud, ja allikad.
+Eesti lugejatele mõeldud põhjalik sissejuhatus avaliku väärtuse matemaatikasse, näidetesse, ja arutluskäiku, kirjutatud tarkvarainseneridele, kes ehitavad riiklikele ja sotsiaalsektori organisatsioonidele üle maailma. Iga fail katab ühe mõõdiku või kontseptsiooni: definitsioon, miks see on oluline, meetod, läbitöötatud näide, seos tarkvaraarendusega, lõksud, ja allikad.
 
 Uus siin? Alusta [avalik väärtus](locales/et-001/teemad/avalik-väärtus/), [value for money](locales/et-001/teemad/raha-eest-saadav-väärtus/), ja [muutuse teooria](locales/et-001/teemad/muutuse-teooria/) — kolm ideed, millele kõik muu ehitab.
 
@@ -9,13 +9,13 @@ Uus siin? Alusta [avalik väärtus](locales/et-001/teemad/avalik-väärtus/), [v
 - [Avalik väärtus](locales/en-gb-oxendict/topics/public-value/) — Mark Moore'i strateegiline kolmnurk: legitiimsus, missioon, ja operatiivne kapatsiteet avaliku väärtuse testina
 - [Raha eest saadav väärtus (VFM)](locales/en-gb-oxendict/topics/value-for-money/) — Majandus, efektiivsus, tulemuslikkus — ja vaieldav neljas E, õiglus
 - [Alternatiivkulu avalikes kulutustes](locales/en-gb-oxendict/topics/opportunity-cost-in-public-spending/) — Iga nael, mida osakond kulutab, on nael, mis ei kulutata järgmisele parimale programmile
-- [Sotsiaalne diskontomäär](locales/en-gb-oxendict/topics/social-discount-rate/) — Green Booki langev diskontomäär, ja miks 3,5% sai elavaks poliitiliseks küsimuseks
+- [Sotsiaalne diskontomäär](locales/en-gb-oxendict/topics/social-discount-rate/) — Green Booki langev diskontomäär, ja miks 3,5 % sai elavaks poliitiliseks küsimuseks
 - [Jaotuslik kaalumine](locales/en-gb-oxendict/topics/distributional-weighting/) — Miks nael loeb rohkem vaesele leibkonnale — ja kuidas Green Book seda hinnastab
 - [Täiendavus ja surnud kaal](locales/en-gb-oxendict/topics/additionality-and-deadweight/) — Oleks see juhtunud niikuinii? Küsimus, mis tühistab enamik mõjuväiteid
 - [Nihutamine ja omistamine](locales/en-gb-oxendict/topics/displacement-and-attribution/) — Kui teie võit on kellegi teise kadu, ja kui see ei ole täielikult teie väita
 - [Kontrafaktuaalne analüüs](locales/en-gb-oxendict/topics/counterfactual-analysis/) — Ei kontrafaktuaali, ei tõendit — interventsioonita maailma konstrueerimine
 
-## Statslik majanduslik hindamine
+## Riiklik majanduslik hindamine
 
 - [Green Book hinnang (viie-juhtumi mudel)](locales/en-gb-oxendict/topics/green-book-appraisal/) — HM Treasury viie-juhtumi mudel: strateegiline, majanduslik, kommertslik, finantsiline, ja juhtimislik juhtum
 - [Sotsiaalse kulu-kasu-analüüs (SCBA)](locales/en-gb-oxendict/topics/social-cost-benefit-analysis/) — Kõige monetiseerimine, sealhulgas see, mida turud mitte kunagi ei hinnastanud
@@ -37,7 +37,7 @@ Uus siin? Alusta [avalik väärtus](locales/et-001/teemad/avalik-väärtus/), [v
 - [Mõjuhindamise meetodid](locales/en-gb-oxendict/topics/impact-evaluation-methods/) — RCTd, erinevuste-erinevused, ja propensity-score-matching poliitikatele, mida ei saa laboratooriumis testida
 - [Mõjuhindamine versus protsessihindamine](locales/en-gb-oxendict/topics/impact-evaluation-vs-process-evaluation/) — Kas see töötas, versus kas see juhtus disainituna — kaks erinevat küsimust, kaks erinevat meetodit
 
-## Statslik jõudlus ja tarne mõõdikud
+## Riiklik jõudlus ja tarne mõõdikud
 
 - [Avaliku sektori KPId](locales/en-gb-oxendict/topics/public-sector-kpis/) — Indikaatorite valimine, mis jäävad ellu Goodharti seaduse järel
 - [Avaliku väärtuse scorecard](locales/en-gb-oxendict/topics/public-value-scorecard/) — Kaplan'i ja Norton'i balansseeritud scorecard'i kohandamine missioonile, mis ei ole profiit
@@ -67,7 +67,7 @@ Uus siin? Alusta [avalik väärtus](locales/et-001/teemad/avalik-väärtus/), [v
 - [Digitaalne kaasatus](locales/en-gb-oxendict/topics/digital-inclusion/) — Assisteeritud digitaalsus, digitaalne lõhe, ja kaotatud väärtus, kui "digitaalne-vaikimisi" välistab
 - [Valitsus kui platvorm (GaaP)](locales/en-gb-oxendict/topics/government-as-a-platform/) — Jagatud komponendid avaliku infrastruktuurina: GOV.UK Notify, Pay, ja taaskasutuse ekonoomika
 - [Avatud andmete väärtus](locales/en-gb-oxendict/topics/open-data-value/) — Andmete väärtustamine, millel ei ole hinda, McKinsey-hinnangutest kuni pr.-dataset-juhtumiuuringutEni
-- [Statsliku sektori küberturvalisuse väärtus](locales/en-gb-oxendict/topics/public-sector-cybersecurity-value/) — Riski-vähenemise hinnastamine kodaniku-andmetele, mida rikkumine eksponeeriks
+- [Riikliku sektori küberturvalisuse väärtus](locales/en-gb-oxendict/topics/public-sector-cybersecurity-value/) — Riski-vähenemise hinnastamine kodaniku-andmetele, mida rikkumine eksponeeriks
 - [AI valitsuse väärtuses](locales/en-gb-oxendict/topics/ai-in-government-value/) — AI-adoptsiooni hindamine avalikes teenustes samA value-for-money-bariGa, kui kõik muu
 
 ## Heaolu, õiglus, ja ühiskondlikud indikaatorid
@@ -85,9 +85,9 @@ Uus siin? Alusta [avalik väärtus](locales/et-001/teemad/avalik-väärtus/), [v
 
 - [Viivituse kulu avalikes programmides (CoD)](locales/en-gb-oxendict/topics/cost-of-delay-in-public-programmes/) — £/nädal või WELLBYd/nädal ei-tarnimisest — peakoNtroller-mõõdik, imporDitud tervishoiuEkonoomikast
 - [DORA mõõdikud avaliku väärtuse jaoks](locales/en-gb-oxendict/topics/dora-metrics-for-public-value/) — Tarne-jõudluse mõõdikud, tõlgitud avaliku-sektori-vastutuse-termineisse
-- [Flow-mõõdikud statslikus tarnes](locales/en-gb-oxendict/topics/flow-metrics-in-government-delivery/) — Little'i Seadus, WIP, ja flow-efektiivsus rakendatud juhtumitöö-jäRJekorrale sprindi-boardi asemel
+- [Flow-mõõdikud riiklikus tarnes](locales/en-gb-oxendict/topics/flow-metrics-in-government-delivery/) — Little'i Seadus, WIP, ja flow-efektiivsus rakendatud juhtumitöö-jäRJekorrale sprindi-boardi asemel
 - [Tehniline võlg kui avaliku väärtuse erosioon](locales/en-gb-oxendict/topics/technical-debt-as-public-value-erosion/) — PõhiOsa ja intress, ja legacy-avaliku-süsteemi krooniliseHaiguSE-ekonoomika
-- [Koguomandikulu (TCO) statslikus IT-s](locales/en-gb-oxendict/topics/total-cost-of-ownership-in-government-it/) — Hooldus on 50-80% arvest; naiivne-hankimis-hinna-viga avalikus IT-s
+- [Koguomandikulu (TCO) riiklikus IT-s](locales/en-gb-oxendict/topics/total-cost-of-ownership-in-government-it/) — Hooldus on 50-80 % arvest; naiivne-hankimis-hinna-viga avalikus IT-s
 - [Ehita versus osta valitsuses](locales/en-gb-oxendict/topics/build-vs-buy-in-government/) — Riski-kohandatud võrdlus viivituse-terminiGa prisSetud, sektorile, mis largely ostab
 - [Kasuteostus](locales/en-gb-oxendict/topics/benefits-realization/) — Auditeerimine, et äriJuhtumi prognoositud kasud tegelikult maandusid, pärast go-live'i
 - [AI-produktiivsus avalikus sektoris](locales/en-gb-oxendict/topics/ai-productivity-in-the-public-sector/) — Mida AI-arendaja-produktiivsuse evidensiBaas implitseerib avaliku-sektori-inseneriMeeskondadele

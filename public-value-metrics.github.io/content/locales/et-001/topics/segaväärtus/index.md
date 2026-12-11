@@ -34,10 +34,10 @@ Praktikas approksimeerivad organisatsioonid sega scorecardiGA: nimetatuD indikaa
 
 Impact-investor valib kahe £500 000-laenU vahel:
 
-- **LaeN A**: sotsiaalseLe ettevõtteLe, mis käitab tööKoolitusE-kafee ex-kurjategijaTeLe, 2%-liSe intressiGa (alla 6%-liseST turuMäärAst ekvivalentse-riski-laenamiseLe), eeldatavasti paigutaDeS 40 inimest/aastas püsivaSSE töösse.
-- **LaeN B**: turuMäärA-laen 6%-GA konventsionaalseLe jaekaubanduSe-ärile ilma angevA sotsiaalse või keskkonnaLiKu eesmärGi.
+- **LaeN A**: sotsiaalseLe ettevõtteLe, mis käitab tööKoolitusE-kafee ex-kurjategijaTeLe, 2 %-liSe intressiGa (alla 6 %-liseST turuMäärAst ekvivalentse-riski-laenamiseLe), eeldatavasti paigutaDeS 40 inimest/aastas püsivaSSE töösse.
+- **LaeN B**: turuMäärA-laen 6 %-GA konventsionaalseLe jaekaubanduSe-ärile ilma angevA sotsiaalse või keskkonnaLiKu eesmärGi.
 
-Puhtalt finantsiline läts eelistab B-d (6% > 2%). SegaVäärtuse läts küsib investoriLt mõlemALe anGma kõik kolm joonT:
+Puhtalt finantsiline läts eelistab B-d (6 % > 2 %). SegaVäärtuse läts küsib investoriLt mõlemALe anGma kõik kolm joonT:
 
 | | MajanDusLik (aastane) | Sotsiaalne (aastane) | KeskkonnaLinE |
 |---|---|---|---|

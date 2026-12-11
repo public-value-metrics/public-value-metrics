@@ -56,7 +56,7 @@ Protsess:         personali-vakANtSi-määr 14%, keskmine
                  lagi: 25)
 ```
 
-Isoleeritult loeTuNa näevad missiooni- ja ressursside-haldajalikKuSe-numbrid välja nagu lihtne eduLugu: eelArve all ja üle tulemuSe-eesmärgi. Koos protsessi-reaGa loeTuNa näitab 14%-liNe vakAnTSi-määr vastu 25-liSeLe juhtumikoormuse-lagiLe, et head tulemust ostetakse, hoides personali-tasemed ohtlikule lähedal — hoiatus, mida missiooni-number üksi mitte kunagi ei paljastaks, ja täpselt see ebaõnnestumisMuster, mida üksik-perspektiivi-KPI (vaata [avaliku sektori KPId](../avaliku-sektori-kpid/)) kutsub esile.
+Isoleeritult loeTuNa näevad missiooni- ja ressursside-haldajalikKuSe-numbrid välja nagu lihtne eduLugu: eelArve all ja üle tulemuSe-eesmärgi. Koos protsessi-reaGa loeTuNa näitab 14 %-liNe vakAnTSi-määr vastu 25-liSeLe juhtumikoormuse-lagiLe, et head tulemust ostetakse, hoides personali-tasemed ohtlikule lähedal — hoiatus, mida missiooni-number üksi mitte kunagi ei paljastaks, ja täpselt see ebaõnnestumisMuster, mida üksik-perspektiivi-KPI (vaata [avaliku sektori KPId](../avaliku-sektori-kpid/)) kutsub esile.
 
 ## Seos tarkvaraarendusega
 

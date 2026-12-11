@@ -33,7 +33,7 @@ Valiku-eksperimendi variant on üldiselt eelistatud praeguses Ühendkuningriigi 
 
 ## Läbitöötatud näide
 
-**Riiklik valitsus**: Defra tellib kontingentse-hindamise uuringu, et hinnastada jõe veeKvaliteedi-parandamisE programmi. Referendum-formaadi uuring 2000 leibkonnaST leiab, 62% maksaksid 40 £/aastas hüpoteetilisE veeArve-lisandi kaudu, ja hinnatud nõudluSKõver annab keskmise maksmisValmiduSe 28 £/aastas leibkonna kohta.
+**Riiklik valitsus**: Defra tellib kontingentse-hindamise uuringu, et hinnastada jõe veeKvaliteedi-parandamisE programmi. Referendum-formaadi uuring 2000 leibkonnaST leiab, 62 % maksaksid 40 £/aastas hüpoteetilisE veeArve-lisandi kaudu, ja hinnatud nõudluSKõver annab keskmise maksmisValmiduSe 28 £/aastas leibkonna kohta.
 
 ```
 Keskmine WTP = 28 £/leibkond/aastas

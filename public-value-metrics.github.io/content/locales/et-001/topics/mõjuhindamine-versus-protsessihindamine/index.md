@@ -40,9 +40,9 @@ Kombineeritud diagnoos:
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (lapseVanemlikKuSe programm)**: mõjuHindamine, kasutaDES erinevuste-erinevused, leiab +2-protsendipunkti muutuSe lapse-heaolu-mõõdikuS — ei statistiLiselt oluline. ProtsessiHindamine, käivitatuD koos selleGa, leiab, et programm jõudis ainult 210-le 500 sihitud perekonnaST (42% ulatus), ja neist, ainult 95 lõpetasid eelSpetsifitseeritud fideliteeDi-tärskli 75%+ osaletuD sessioonidest — 19% algsest planeeritud ulatuSest. Järeldus: nõrK mõjuTulemus on konsistentne implementatsiooni-ebaõnnestumiSeGa, mitte tõenD, et programm-mudel ei töötA; sobiv vastus on parandada suunamiSteE, mis põhjustaS 58%-liSe languSe, mitte programmDisaini loobumine.
+**Kohalik omavalitsus (lapseVanemlikKuSe programm)**: mõjuHindamine, kasutaDES erinevuste-erinevused, leiab +2-protsendipunkti muutuSe lapse-heaolu-mõõdikuS — ei statistiLiselt oluline. ProtsessiHindamine, käivitatuD koos selleGa, leiab, et programm jõudis ainult 210-le 500 sihitud perekonnaST (42 % ulatus), ja neist, ainult 95 lõpetasid eelSpetsifitseeritud fideliteeDi-tärskli 75 %+ osaletuD sessioonidest — 19 % algsest planeeritud ulatuSest. Järeldus: nõrK mõjuTulemus on konsistentne implementatsiooni-ebaõnnestumiSeGa, mitte tõenD, et programm-mudel ei töötA; sobiv vastus on parandada suunamiSteE, mis põhjustaS 58 %-liSe languSe, mitte programmDisaini loobumine.
 
-**Heategevusorganisatsioon (digiKirjaOskuSe programm)**: mõjuHindamine leiab tugevA efekti (+18 protsendipunkti digiKindlustuse-skooril), ja parallelne protsessiHindamine kinnitab 92% fideliteeDi planeeritud õppekavaLe üle kõigE 12 tarne-asukoha. Kombineeritult saab rahastaja programmi skaleerida usaldusEgA, sest efekt on näidatud, et see hoiab konsistentSelt, mitte olleS üheST ebaTavaliSelt heaST asukohaST toode.
+**Heategevusorganisatsioon (digiKirjaOskuSe programm)**: mõjuHindamine leiab tugevA efekti (+18 protsendipunkti digiKindlustuse-skooril), ja parallelne protsessiHindamine kinnitab 92 % fideliteeDi planeeritud õppekavaLe üle kõigE 12 tarne-asukoha. Kombineeritult saab rahastaja programmi skaleerida usaldusEgA, sest efekt on näidatud, et see hoiab konsistentSelt, mitte olleS üheST ebaTavaliSelt heaST asukohaST toode.
 
 ## Seos tarkvaraarendusega
 

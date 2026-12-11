@@ -35,7 +35,7 @@ lepinguLisE-personali-arvu-vöönDi kaotamine)
 
 ## Läbitöötatud näide
 
-**MaaKonna sinise-märgi-uuendamiSe-teenus**: 60 000 uuendust/aastas, varem 100% telefon/paber £6,40 transaktsiooni kohta. Uus digiTaalne teenus käivitub ja jõuaB 65% digiTaalsE kasutuselevõtuNi üheS aastaS, £0,30 digiTaalsE transaktsiooni kohta.
+**MaaKonna sinise-märgi-uuendamiSe-teenus**: 60 000 uuendust/aastas, varem 100 % telefon/paber £6,40 transaktsiooni kohta. Uus digiTaalne teenus käivitub ja jõuaB 65 % digiTaalsE kasutuselevõtuNi üheS aastaS, £0,30 digiTaalsE transaktsiooni kohta.
 
 ```
 Naiivne (brutto) sääsTU-arvutus:
@@ -71,7 +71,7 @@ InseneriLektsioon on, et kanalivahetuSE säästud realiseeritaKse *operatiivsete
 
 - **1:1-kanali-substitutSiooni eeldamine.** DigiTaalsE kasutuselevõtu modelleerimine otseSe lahutuSeNa telefoni-/leti-volümeniST, ignoreeriDes varjU-nõudlust ja ebaõnnestumisE-nõudluSe-lekke, mida kohaliKu-valitsuSE-kanalivahetuSE-uuring dokumenteerib.
 - **BruttoSäästuDe bookimine enne deKommissioneerimist.** SäästU loenDamine äriJuhtumis aastaL, millal kasutuselevõtt tõuseb, ei aastaL (kui üldSe), millal vana kanali kapatsiteet tegelikult kärbitaKse.
-- **Personali-kulude astme-funktsiooni-loomuSE ignoreerimine.** 20%-liNe volümeni-langus konverteerub harva 20%-liSeKs kulu-languSeKs, sest kontaktiKesKused ja letid on personaliga täidetuD diskreeTseS vöönDiS, ei kontinuaalSelt.
+- **Personali-kulude astme-funktsiooni-loomuSE ignoreerimine.** 20 %-liNe volümeni-langus konverteerub harva 20 %-liSeKs kulu-languSeKs, sest kontaktiKesKused ja letid on personaliga täidetuD diskreeTseS vöönDiS, ei kontinuaalSelt.
 - **VarjU-nõudluSe käsitlemine raiskamiSeNa.** Uus kontakt varem-väljaJäetuD või varem-heiDutatuD kasutajaTeST on reaalne kasv [avalikuS väärtuSeS](../avalik-väärtus/), ei modelleerimise-viga — see peaks olema raporteeritud ligiPääsu-tulemuSeNa, ei netteeritud noise'iKs.
 
 ## Allikad

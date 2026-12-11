@@ -48,7 +48,7 @@ järgmise äriJuhtumi optimismi-bias-korrektsioon tõstetuD
 10%-St 25%-le, baseeruDes selle juhtumi prognoosi-veaL.
 ```
 
-70% realiseerimiSe-määr ei ole ebaõnnestumine — see on teadmine, mis laseb järgmist prognoosi kalibreerida paremiNi. MõõtmaTa juhtum oleKs väitnuD 100% igavesti, ja finans-meeskonDal ei oleKs olnuD aluSt selle challengiMiSeKs.
+70 % realiseerimiSe-määr ei ole ebaõnnestumine — see on teadmine, mis laseb järgmist prognoosi kalibreerida paremiNi. MõõtmaTa juhtum oleKs väitnuD 100 % igavesti, ja finans-meeskonDal ei oleKs olnuD aluSt selle challengiMiSeKs.
 
 ## Seos tarkvaraarendusega
 

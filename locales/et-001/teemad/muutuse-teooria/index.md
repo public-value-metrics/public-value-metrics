@@ -37,7 +37,7 @@ See struktuur annab sisendi otse [mõjuHindamisMeetoditeSSE](../mõjuhindamise-m
   Indikaator: taotluSe-täpsuSe määr, võrreldaDES enne/pärast riista kasutuselevõttu.
 - Tegevused: juhtumitöötaja-triaazh, digitaalne toetusKalkulaator, võlgA-läbiRääkimine.
 
-Pilootkohordis 120 leibkonnaST pidaS toetusKalkulaatori eeldus 102 leibkonnaLe (85%), kes liikusid edasi korrektseLe taotlemiSeLe, tõendatuD järgneva protsessiHindamisEgA — andeS programmTeamiLe tõenduSt selle spetsiifilisE lüli kohta, mitte ühte otsa-otsaNi väidet kodutuSe ennetamisEst.
+Pilootkohordis 120 leibkonnaST pidaS toetusKalkulaatori eeldus 102 leibkonnaLe (85 %), kes liikusid edasi korrektseLe taotlemiSeLe, tõendatuD järgneva protsessiHindamisEgA — andeS programmTeamiLe tõenduSt selle spetsiifilisE lüli kohta, mitte ühte otsa-otsaNi väidet kodutuSe ennetamisEst.
 
 **Heategevusorganisatsioon (noorteMentorlus)**: pikaAjalinE tulemus on vähendatud kooliVäljaheitmine. TagasiKaardistatuD eelDusEd: parandatud emotsionaalne reguLatsioon → usaldusVäärne üks-ühele-suhE mentoriGa → konsistentne nädalaNe kontakt üle kahE trimestri. Teooria teeb selgeSõnaliseKs, et "konsistentse nädalaSe kontakti" eelDuSe misSimine (ütleme, mentoriTe voolavuSe pärast) prognoosib, et tulemus ei järgne, mis on testitav, falsifitseeritav väide, mitte lootus.
 

@@ -1,10 +1,10 @@
 # Tehniline võlg kui avaliku väärtuse erosioon
 
-TehniLine võlg on Ward Cunningham'i 1992. aasta metafoor implitseeritud tuleviku-kuluLe oportuunistlikuTeST minevikU-koodimisE-otsusteST: **põhiOsa** (võlgUD paranDuS-töö) ja **intress** (jooksev lohistus, millE see avaldab tarnele). Legacy-statslikuS IT-ejendis makstakse see intress otse avaliKuST väärtuSeST — aeglaseM statutoorse-muudatuSe-tarne, kõrgeMad ebaõnnestumisE-määrad kodanikuLe-vendaTuD teenustes, ja kahanev basseiN inimesi, kes saaVaD süsteemi üldSe ohutult puutuDA.
+TehniLine võlg on Ward Cunningham'i 1992. aasta metafoor implitseeritud tuleviku-kuluLe oportuunistlikuTeST minevikU-koodimisE-otsusteST: **põhiOsa** (võlgUD paranDuS-töö) ja **intress** (jooksev lohistus, millE see avaldab tarnele). Legacy-riiklikuS IT-ejendis makstakse see intress otse avaliKuST väärtuSeST — aeglaseM statutoorse-muudatuSe-tarne, kõrgeMad ebaõnnestumisE-määrad kodanikuLe-vendaTuD teenustes, ja kahanev basseiN inimesi, kes saaVaD süsteemi üldSe ohutult puutuDA.
 
 ## Miks see on oluline
 
-Legacy mainframe- ja COBOL-ajastU-süsteemid üle Ühendkuningriigi statslike osakondadE — HMRC ja DWP kõige tsiteeritumAte seas — kannaVaD hästi-dokumenteeritud ja eskaleeruVa riski, millE National Audit Office on flageerinud korDuvalt, sealhulgas oma raportis *Digital Transformation in Government* (<https://www.nao.org.uk/>): vananeVaD platVormid, mis on kuluKaD muuTA, üha raskeMaD turvaTA, ja sõltuVaD spetsialist-tööJõuST, mis pensioneerub kiireMini, kui sedA asendatakse. Erinevalt privaatseKtori-backLogiST, istuB see võlg otse kodanike ja nende statutoorseTE õigustE vahel — ühiKustoetuSe-arvutuSE-motoR, mida ei saaB ohutult muuTA, on poliitika-tarne-piirang, ei lihtsalt insenerI-ebameeldivuS. 2013. aasta Universal-Credit-IT-programmi restardi, mil National Audit Office leiuS, et originaalne ehitus ei tarniKs value-for-money'd ja substantsiaalne osA software-aktivaST tuliS maHaKanDaDa, on canoniline näide uPrisSetud tehniliseST võlaST, mis jõuab kätte live, ministri-nähtaVaLe avalikuLe programmiLe.
+Legacy mainframe- ja COBOL-ajastU-süsteemid üle Ühendkuningriigi riiklike osakondadE — HMRC ja DWP kõige tsiteeritumAte seas — kannaVaD hästi-dokumenteeritud ja eskaleeruVa riski, millE National Audit Office on flageerinud korDuvalt, sealhulgas oma raportis *Digital Transformation in Government* (<https://www.nao.org.uk/>): vananeVaD platVormid, mis on kuluKaD muuTA, üha raskeMaD turvaTA, ja sõltuVaD spetsialist-tööJõuST, mis pensioneerub kiireMini, kui sedA asendatakse. Erinevalt privaatseKtori-backLogiST, istuB see võlg otse kodanike ja nende statutoorseTE õigustE vahel — ühiKustoetuSe-arvutuSE-motoR, mida ei saaB ohutult muuTA, on poliitika-tarne-piirang, ei lihtsalt insenerI-ebameeldivuS. 2013. aasta Universal-Credit-IT-programmi restardi, mil National Audit Office leiuS, et originaalne ehitus ei tarniKs value-for-money'd ja substantsiaalne osA software-aktivaST tuliS maHaKanDaDa, on canoniline näide uPrisSetud tehniliseST võlaST, mis jõuab kätte live, ministri-nähtaVaLe avalikuLe programmiLe.
 
 ## Arvutus
 
@@ -41,7 +41,7 @@ PõhiOsa ≈ 250 000 × £2,85 ≈ £712 500
 TDR ≈ 16% (hinnang C)
 ```
 
-Mõõdetud intress: osakond säilitab kolm spetsialist-kontraktoRit 40%-liSeGa päevaMäära-preemiuMiGa standardSeTE seenioR-insenerI-määraDe üle, sest majaSisesEd oskused on attriteeruNuD — ekstrA £180 000/aastas kuuE-persoNi-meeskonnaL. Süsteem põhjustab ka neli major-töötlemiSe-katkestust/aastas, kumbki suspendeeriDes otsuseid roughLy 5000 taotlejaLe ja redirecteeriDes nad kontaktiKesKusESSE roughLy £25/kõne juures:
+Mõõdetud intress: osakond säilitab kolm spetsialist-kontraktoRit 40 %-liSeGa päevaMäära-preemiuMiGa standardSeTE seenioR-insenerI-määraDe üle, sest majaSisesEd oskused on attriteeruNuD — ekstrA £180 000/aastas kuuE-persoNi-meeskonnaL. Süsteem põhjustab ka neli major-töötlemiSe-katkestust/aastas, kumbki suspendeeriDes otsuseid roughLy 5000 taotlejaLe ja redirecteeriDes nad kontaktiKesKusESSE roughLy £25/kõne juures:
 
 ```
 Intress ≈ £180 000 (oskusteGa-preemium)
@@ -50,7 +50,7 @@ Intress ≈ £180 000 (oskusteGa-preemium)
         ≈ £680 000/aastas
 ```
 
-HalveiMa-sooritajaTe-moodulite sihitud paranDuS maksab £1 200 000 ja on modelleeritud kärpiMaKs intressi 70%-GA:
+HalveiMa-sooritajaTe-moodulite sihitud paranDuS maksab £1 200 000 ja on modelleeritud kärpiMaKs intressi 70 %-GA:
 
 ```
 Intressi vähenemine = 0,70 × 680 000 = £476 000/aastas

@@ -38,7 +38,7 @@ NetoRahulolu = (1650/2400 × 100) − (250/2400 × 100)
              = +58,3 netoRahulolu
 ```
 
-See näeb isoleeritult tugEv välja. Kuid uuring näidatakse ainult kasutajaTeLe, kes *edukalt* lõpetavad transaktsiooni — teaDaolev mõõtmise-bias (vaata lõksud allPool). SelleGa paarIStaDES lõpetamiSe-määra-mõõdikuGa [teenuseStandarditEst ja transaktsiooni-mõõdikuTeST](../teenusestandardid-ja-transaktsioonimõõdikud/) näitab, et lõpetamine on ainult 71%, mis tähendab:
+See näeb isoleeritult tugEv välja. Kuid uuring näidatakse ainult kasutajaTeLe, kes *edukalt* lõpetavad transaktsiooni — teaDaolev mõõtmise-bias (vaata lõksud allPool). SelleGa paarIStaDES lõpetamiSe-määra-mõõdikuGa [teenuseStandarditEst ja transaktsiooni-mõõdikuTeST](../teenusestandardid-ja-transaktsioonimõõdikud/) näitab, et lõpetamine on ainult 71 %, mis tähendab:
 
 ```
 Tõeline populatsiooni-rahulolu on mõõtmaTA 29%-le, kes
@@ -47,7 +47,7 @@ kohort, sest hülgamine on ise tugEv negatiivne signaal,
 mida uuring mitte kunagi ei fikseeri.
 ```
 
-**RiikliK-tasandi illustratsioon (OECD-stiiL-usaldus-seeria struktuur)**: rahvusLik valitsuse-usaldus raporteeritud 42%-Ga Aastal 1, langedes 34%-le Aastal 2 (kriisi-aasta) ja taastudes 39%-le Aastal 3 — trajektoor tüüpiline šokiLe-ja-osalisELe-taastumiSeLe mustriL, mida OECD dokumenteerib üle liikmesRiikide pärast suuri kriise.
+**RiikliK-tasandi illustratsioon (OECD-stiiL-usaldus-seeria struktuur)**: rahvusLik valitsuse-usaldus raporteeritud 42 %-Ga Aastal 1, langedes 34 %-le Aastal 2 (kriisi-aasta) ja taastudes 39 %-le Aastal 3 — trajektoor tüüpiline šokiLe-ja-osalisELe-taastumiSeLe mustriL, mida OECD dokumenteerib üle liikmesRiikide pärast suuri kriise.
 
 ## Seos tarkvaraarendusega
 

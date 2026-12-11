@@ -36,7 +36,7 @@ Võrdle vastu [ühikukulu andmebaaSe](../ühikukulu-andmebaasid/) (nt sektorI-sp
 - Jagatud pakeTid: 30 000
 - Kulu pakeTi kohta (väljundi-mõõdik): £450 000 / 30 000 = **£15**
 
-HeategevusOrganisatsioon käitab ka kuue-kuu-järel-kontrolli-uuringut leibkonDade sampliGa, leideS, et 35% leibkonDadest, mis saiD kolm või rohkem pakeTit, raporteerivad, et ei vaja enam erakorralist toidu-abi, ja skoorivad üle toiduKindlustatuSe-tärskli standardsel toiduKindlustatuSe-uuringu-modulil. 1800 leibkonnast, kes saavad kolm-pluss pakeTi selle aasta, saavutab 630 selle tulemuSe.
+HeategevusOrganisatsioon käitab ka kuue-kuu-järel-kontrolli-uuringut leibkonDade sampliGa, leideS, et 35 % leibkonDadest, mis saiD kolm või rohkem pakeTit, raporteerivad, et ei vaja enam erakorralist toidu-abi, ja skoorivad üle toiduKindlustatuSe-tärskli standardsel toiduKindlustatuSe-uuringu-modulil. 1800 leibkonnast, kes saavad kolm-pluss pakeTi selle aasta, saavutab 630 selle tulemuSe.
 
 ```
 Kulu tulemuse kohta = £450 000 / 630 = £714 leibkonna kohta,

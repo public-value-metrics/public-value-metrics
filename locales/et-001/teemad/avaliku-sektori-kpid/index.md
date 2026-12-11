@@ -38,14 +38,14 @@ Juhtiva-vs-mahaJääva jaotus:
 
 ## Läbitöötatud näide
 
-**Kiirabi-trust**: trust raporteerib Category-A (eluOhtlik) vastuSE-aja-KPI-d "75% kõnedest vastatuD 8 minuti jooksul." ÜheS kvartaliS tuleb 6000 Category-A-kõnet; 4500 täidetakse 8 minuti jooksul, andeS 75,0% — ilmSelt eesmärgiL.
+**Kiirabi-trust**: trust raporteerib Category-A (eluOhtlik) vastuSE-aja-KPI-d "75 % kõnedest vastatuD 8 minuti jooksul." ÜheS kvartaliS tuleb 6000 Category-A-kõnet; 4500 täidetakse 8 minuti jooksul, andeS 75,0 % — ilmSelt eesmärgiL.
 
 ```
 PealKirjaKPI = 4500 / 6000 × 100 = 75,0%  (vastab 75%-
 tärsklile)
 ```
 
-Kuid Goodharti-audit lisab vastu-mõõdiku: keskmine vastuSAeg aeglaseiMale 10%-le kõnedeST.
+Kuid Goodharti-audit lisab vastu-mõõdiku: keskmine vastuSAeg aeglaseiMale 10 %-le kõnedeST.
 
 ```
 AeglaseiMa detsiili keskmine vastuSAeg = 34 minutit (tõuSnud

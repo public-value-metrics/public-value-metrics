@@ -35,13 +35,13 @@ SurnudKaal, omistamine, ja nihutamine on kaetud [täiendavuse ja surnud kaalu](.
 **Kohaliku omavalitsuse tööHõiveProgramm**: aastane sisendKulu 250 000 £. KuuSKümmend osalejat liiguvad püsivaSSE tööHõiveSSE; finantsProksi tulemuSeLe (heaoluTõuS, vähendatud toetusSõltuvus, ja maksuTulu kombineeritud) on 8500 £ isiku kohta esimeseL aastaL — vaata [ühikukulu andmebaasid](../ühikukulu-andmebaasid/), kust sellised proksid tulevad.
 
 - BrutoTulemusE väärtus: 60 × 8500 £ = 510 000 £
-- Miinus surnudKaal (40% oleks tõenäoliselt leidnud tööd ilma programmita): 510 000 £ × 0,60 = 306 000 £
-- Miinus omistamine (30% allesJäänud muutuSeSt on muude asutuSte toetuSe tõttu): 306 000 £ × 0,70 = 214 200 £
-- Aasta 2 tulemus 30% languSeGa: 214 200 £ × 0,70 = 149 940 £, diskonteeritud 3,5%/aastaS (vaata [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/)): 149 940 £ ÷ 1,035 = 144 870 £
+- Miinus surnudKaal (40 % oleks tõenäoliselt leidnud tööd ilma programmita): 510 000 £ × 0,60 = 306 000 £
+- Miinus omistamine (30 % allesJäänud muutuSeSt on muude asutuSte toetuSe tõttu): 306 000 £ × 0,70 = 214 200 £
+- Aasta 2 tulemus 30 % languSeGa: 214 200 £ × 0,70 = 149 940 £, diskonteeritud 3,5 %/aastaS (vaata [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/)): 149 940 £ ÷ 1,035 = 144 870 £
 - Mõju koguTänapäeva-väärtus: 214 200 £ + 144 870 £ = 359 070 £
 - **SROI suhe: 359 070 £ ÷ 250 000 £ = 1,44**, raporteeritud kui "1,44 £ sotsiaalset väärtust iga investeeritud 1 £ eest"
 
-**Heategevusorganisatsioon**: 60 000 £ sõprusTeenus vähendab üksindust 80 vanemaLe inimeseLe, väärtustatud proksiGa 1100 £/isik/aastas. BrutoVäärtus 88 000 £; pärast 35% surnudKaalu ja 15% omistamist, netoMõju on 88 000 £ × 0,65 × 0,85 = 48 620 £, SROI suhe 0,81 — alla breakeven, mis on seaduspärane ja kasulik tulemus, mitte ebaõnnestumine kirja panna.
+**Heategevusorganisatsioon**: 60 000 £ sõprusTeenus vähendab üksindust 80 vanemaLe inimeseLe, väärtustatud proksiGa 1100 £/isik/aastas. BrutoVäärtus 88 000 £; pärast 35 % surnudKaalu ja 15 % omistamist, netoMõju on 88 000 £ × 0,65 × 0,85 = 48 620 £, SROI suhe 0,81 — alla breakeven, mis on seaduspärane ja kasulik tulemus, mitte ebaõnnestumine kirja panna.
 
 ## Seos tarkvaraarendusega
 

@@ -66,7 +66,7 @@ InseneriDeLe loeB Standard arhitektuuri- ja tarne-checkListiNa lige palju, kui p
 
 - **HindamiSe käsitlemine lancEeriMiSe-päeva-compliance-checkbox'iNa.** Meeskonnad, mis esimest korDa loevaD 14 punkti nädal enne nende betA-hindamist, ebaõnnestuvaD ettenähtAvalt; Standard on mõeldud kujundaMa otsuseid discoveryST edasI, ei auditeerima neid retroSpektiivselt.
 - **Prototüübi hindamine, ei teenuSe.** Osav demo saab läbida läbivaate, mille live, assisteeritud-digiTaalseLt-inklusiiVNe, incidentI-halDaTud versioon teenusEST ebaõnnestuKs — hindajaD on mõeldud selle lünka sondeeriMa, kuid iseSertifitseeritud minor-teenused jätaVad selle sageli vaheLe.
-- **Puudub uuesti-hindamine enne skaleerimiSt.** Teenus, hinnatud 5%-liSE-kasutuselevõtuGa, ei jää automaatSelt vastavaKs 100%-l — koormuS, ebaõnnestumisE-nõudlus, ja ääre-juhtumi-kasutajaD kõik muutuvaD.
+- **Puudub uuesti-hindamine enne skaleerimiSt.** Teenus, hinnatud 5 %-liSE-kasutuselevõtuGa, ei jää automaatSelt vastavaKs 100 %-l — koormuS, ebaõnnestumisE-nõudlus, ja ääre-juhtumi-kasutajaD kõik muutuvaD.
 - **Service Standardi segiAjamine disainiSüsteemiGa.** GOV.UK Design System-komponendid tasakaalustavad mõned punktid (konsistentsus, ligiPääsetavuS), kuid Standard katab ka meeskonna-struktuuri, agiilSe-praktikA, ja andmeEetikA — hästi-stiilitud teenus saab ikkagi ebaõnnestuda punktidel 2, 6, või 9.
 
 ## Allikad

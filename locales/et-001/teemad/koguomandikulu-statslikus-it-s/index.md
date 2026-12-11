@@ -1,6 +1,6 @@
-# Koguomandikulu (TCO) statslikus IT-s
+# Koguomandikulu (TCO) riiklikus IT-s
 
-KoGuOmandiKulu on süsteemI täiS elutsükli-kulu — anskaFimine pluss igA aasta sellE käitamiSeST — diskonteeritud ühiseLe kuupäevaLe. StatslikuS IT-s on üksiK kõige usaldusVäärseM prognoosimiSE-viga variantiDe või tarnijate võrdlemine ainult anskaFimisE-hinnaL, kui operatSioonid ja hooLdus tüüpiliselt arVestavaD vahemikKu poolest kuni neli-viieNdiKuNi elutsükli-arve koguST.
+KoGuOmandiKulu on süsteemI täiS elutsükli-kulu — anskaFimine pluss igA aasta sellE käitamiSeST — diskonteeritud ühiseLe kuupäevaLe. RiiklikuS IT-s on üksiK kõige usaldusVäärseM prognoosimiSE-viga variantiDe või tarnijate võrdlemine ainult anskaFimisE-hinnaL, kui operatSioonid ja hooLdus tüüpiliselt arVestavaD vahemikKu poolest kuni neli-viieNdiKuNi elutsükli-arve koguST.
 
 ## Miks see on oluline
 
@@ -25,7 +25,7 @@ Vaata [sotsiaalne diskontomäär](../sotsiaalne-diskontomäär/) sellE jaoks, mi
 
 ## Läbitöötatud näide
 
-Osakond võrdleb kaht juhtumiHalDuSe-süsteemi 5-aastaseL horisondiL Green Booki 3,5%-liseL diskontomäärAl.
+Osakond võrdleb kaht juhtumiHalDuSe-süsteemi 5-aastaseL horisondiL Green Booki 3,5 %-liseL diskontomäärAl.
 
 ```
 Süsteem A: capex £3 500 000, opex £250 000/aastas
@@ -44,7 +44,7 @@ TCO_B = 1 800 000 + 650 000 × 4,515 = 1 800 000 + 2 934 750
       = £4 734 750
 ```
 
-TCO pöörab naiivsE otsuSE: Süsteem B on marginaalSelt kuluKaM üle viiE aasta, kord kui operatiivNe kulu on diskonteeritud ja summeeritud, sest selle opex-osaKaal elu-kuluST on 62% (2 934 750 / 4 734 750) vastu Süsteem A'le 24% — konkreeTne näide "hooLdus on majoriteet arvest"-fundiST, täielikult peidetuD piletiHindade võrdlemiSeST.
+TCO pöörab naiivsE otsuSE: Süsteem B on marginaalSelt kuluKaM üle viiE aasta, kord kui operatiivNe kulu on diskonteeritud ja summeeritud, sest selle opex-osaKaal elu-kuluST on 62 % (2 934 750 / 4 734 750) vastu Süsteem A'le 24 % — konkreeTne näide "hooLdus on majoriteet arvest"-fundiST, täielikult peidetuD piletiHindade võrdlemiSeST.
 
 ## Seos tarkvaraarendusega
 
@@ -54,7 +54,7 @@ TCO on numbEr, mis peaKs distsiplineeriMa igA [ehita-versus-ostA](../ehita-versu
 
 - **Capex-ainult-võrdlus.** Üksik levinuM hankimis-viga — tarnija-nimekirjaHindade võrdlemine ühEta sobitatud operatiivSe-kulu-prognoosiTa igaLe variandile.
 - **Exit- ja migratsioonI-kulude väljaJätmine.** Lepingu-lõpu-andme-ekstraktsioon, re-platVormimine, ja tarnija-lock-in-trahvid on reaalseD TCO-ridaD, mis harva ilmuvaD originaalseS äriJuhtumis.
-- **TurvalisuSE ja compliance-kulu väljaJätmine.** Patch-kadents, akrediteerimiSE-uuendamine, ja audiTi-kulu skaleeruvaD süsteemI vanuSEGa ja kompleksSuseGa — vaata [statslik küberturvalisuse väärtus](../statsliku-sektori-küberturvalisuse-väärtus/) — ja jäetakse rutiinselt väljA opex-prognoosiST.
+- **TurvalisuSE ja compliance-kulu väljaJätmine.** Patch-kadents, akrediteerimiSE-uuendamine, ja audiTi-kulu skaleeruvaD süsteemI vanuSEGa ja kompleksSuseGa — vaata [riiklik küberturvalisuse väärtus](../statsliku-sektori-küberturvalisuse-väärtus/) — ja jäetakse rutiinselt väljA opex-prognoosiST.
 - **DiskonteerimaTa võrdlus üle variantiDe erinevateGa kulu-profiiliDeGa.** Capex-raskE variandi võrdlemine opex-raskeGa ühEta diskonteerimiSeTa süstemaatiLiselt favoriseerib variandi, mis juhtuslikult viivitab rohkem kulu hilisemateLe aastateLe.
 
 ## Allikad

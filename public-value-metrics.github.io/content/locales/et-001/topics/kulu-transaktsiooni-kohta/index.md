@@ -1,6 +1,6 @@
 # Kulu transaktsiooni kohta
 
-Kulu transaktsiooni kohta on pealKirjaLinE ühikuEkonoomikA-mõõdik statslikuLe digiTeenuseLe: koGu kulu kanali tarnimiSeKs, jagatuD lõpetatud transaktsioonide arvuGa. See oli flagship-figuur vanAl GOV.UK Performance Platform'il, ja see on numbEr, mis rahastaS dekaadi "digitaalne-vaikimisi"-investeeringut — mis on täpselt, miks see on ka mõõdik, mida kõige sagedamini manipuleeritaKse.
+Kulu transaktsiooni kohta on pealKirjaLinE ühikuEkonoomikA-mõõdik riiklikuLe digiTeenuseLe: koGu kulu kanali tarnimiSeKs, jagatuD lõpetatud transaktsioonide arvuGa. See oli flagship-figuur vanAl GOV.UK Performance Platform'il, ja see on numbEr, mis rahastaS dekaadi "digitaalne-vaikimisi"-investeeringut — mis on täpselt, miks see on ka mõõdik, mida kõige sagedamini manipuleeritaKse.
 
 ## Miks see on oluline
 

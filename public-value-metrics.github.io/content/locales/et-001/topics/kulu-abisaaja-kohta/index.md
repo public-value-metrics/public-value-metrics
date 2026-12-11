@@ -44,7 +44,7 @@ Võrdle kahte mõõdikut kõrvuTi:
 
 Rahastaja, mis näeb ainult £250, võib jõuDa järeldusEle, et see on kõrgEsti efektiivne heategevusorganisatsioon. Rahastaja, mis näeb mõlemat numbrit, saab küsida kasulikuMa küsimuse: on lünk ulatuSe (1800) ja tulemuSe (630) vahel andmeKoguMiSe-lünk, disaini-lünk, või aus peegeldus sellEst, kui raske on toiduKindlustatuS saavutaDA toidu-abiGa üksi?
 
-**TööKoolitusE heategevusorganisatsioon, illustratiivne**: kulu abiSaaja kohta (registreeritud) = £2000; kulu tulemuse kohta (püsiV tööHõive 6 kuuGa) = £11 000, sest ainult 18% registreerituTeST lõpetab programmi ja leiab püsiva töö. Kahe numbri lahkneMine faktoriL viis on levinud igaL puol, kus lõpetamiSe- või kestvuSe-määrad on madalaD — tööKoolitusE heategevusorganisatsioon ja toiduPank on struktuuriLiselt identiliseD siin.
+**TööKoolitusE heategevusorganisatsioon, illustratiivne**: kulu abiSaaja kohta (registreeritud) = £2000; kulu tulemuse kohta (püsiV tööHõive 6 kuuGa) = £11 000, sest ainult 18 % registreerituTeST lõpetab programmi ja leiab püsiva töö. Kahe numbri lahkneMine faktoriL viis on levinud igaL puol, kus lõpetamiSe- või kestvuSe-määrad on madalaD — tööKoolitusE heategevusorganisatsioon ja toiduPank on struktuuriLiselt identiliseD siin.
 
 ## Seos tarkvaraarendusega
 

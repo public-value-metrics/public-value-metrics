@@ -49,14 +49,14 @@ NetoTäiendavad töökohad (regionaalne tasand) = 200 − 60 − 30
 
 Aus pealKiri sõltub geograafilisest skaalaSt, mida rahastaja hoolib — Treasury äriJuhtum, mida hinnatakse riiklikul või regionaalsel tasandil, peaks kasutama 110, mitte linnaosa-tasandi 140, ja kindlasti mitte raw 200.
 
-**Mitme-ameti kodutuseTeenus**: kolm partnerOrganisatsiooni (linnavalitsus, elamispinnaheategevusorganisatsioon, ja tervishoiuAmet) tarnivad ühiselt tänaValMagamiSE vähendamisE teenust. TänaValMagamiNe alas langes 30 inimese võrra üle aasta. Iga organisatsiooni individuaalne aastaRaport väidab "me vähendasime tänaValMagamist 30 võrra" — kokku liidetuna väidavad kolm raportit 90 abistatud inimest, kolm korda tegelikust vähenemisest. PanuseAnalüüs, mis annab igale partnerile osa (ütleme, 40% linnavalitsus, 35% heategevusorganisatsioon, 25% tervishoiuAmet, põhineNa dokumenteeritud rollil ja sõltumatul hinnangul), raporteeriks vastavalt 12, 10,5, ja 7,5, liitudes korrektselt vaadeldud 30-ni.
+**Mitme-ameti kodutuseTeenus**: kolm partnerOrganisatsiooni (linnavalitsus, elamispinnaheategevusorganisatsioon, ja tervishoiuAmet) tarnivad ühiselt tänaValMagamiSE vähendamisE teenust. TänaValMagamiNe alas langes 30 inimese võrra üle aasta. Iga organisatsiooni individuaalne aastaRaport väidab "me vähendasime tänaValMagamist 30 võrra" — kokku liidetuna väidavad kolm raportit 90 abistatud inimest, kolm korda tegelikust vähenemisest. PanuseAnalüüs, mis annab igale partnerile osa (ütleme, 40 % linnavalitsus, 35 % heategevusorganisatsioon, 25 % tervishoiuAmet, põhineNa dokumenteeritud rollil ja sõltumatul hinnangul), raporteeriks vastavalt 12, 10,5, ja 7,5, liitudes korrektselt vaadeldud 30-ni.
 
 ## Seos tarkvaraarendusega
 
 Nihutamine ja omistamine kujundavad, kuidas mõjuJälgimise- ja tulemusteRaporteerimisSüsteemid peaksid olema disainitud mitme-asukoha või mitme-partneri tarne jaoks:
 
 - GeograafiLine ja organisatsioonILine ulatus peaksid olema selgeSõnalised, esmaKlassi väljad igas mõjuDashboardis — näitaja, mis on raporteeritud "linnaosa jaoks" ja sama näitaja raporteeritud "regiooni jaoks" on erinevad numbrid, ja süsteem, mis need segab, toodab numbreid, mida ei saa portfelli-tasandil ühildada.
-- Kus mitu partnerit tarnivad ühiselt, peaks tulemusteSüsteem registreerima panuseOsad (või vähemalt märgistama ühise omistamise), mitte lubama igal partneri raporteerimisMoodulil sõltumatult väita 100% jagatud tulemusest — muidu portfelli-tasandi koKkuVõtted ülehindavad koguMõju, mõnikord tõsiselt.
+- Kus mitu partnerit tarnivad ühiselt, peaks tulemusteSüsteem registreerima panuseOsad (või vähemalt märgistama ühise omistamise), mitte lubama igal partneri raporteerimisMoodulil sõltumatult väita 100 % jagatud tulemusest — muidu portfelli-tasandi koKkuVõtted ülehindavad koguMõju, mõnikord tõsiselt.
 - See ühendub [sotsiaalse tulu investeeringult](../sotsiaalne-tulu-investeeringult/) ja [grAndi tulemusteRaporteerimisega](../grandi-tulemuste-raporteerimine/): SROI või IRIS+ arvutus, mis ignoreerib nihutamist või üleOmistab jagatud tulemusi, toodab inflatsioonitud suhtarve, mis ei läbi auditit või replikatsiooni.
 
 ## Lõksud

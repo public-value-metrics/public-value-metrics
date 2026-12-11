@@ -4,7 +4,7 @@ Väljund on tegevuse otseNe, loendatAv toode — see eksisteerib hetKeL, mil tar
 
 ## Miks see on oluline
 
-HM Treasury Magenta Book ja rahastajad nagu National Lottery Community Fund nõuavad mõlemad tulemus-raporteerimist spetsiifiLiselt sellepärast, et väljundid on, mida programmid raporteerivad vaikimisi: need on odavaD loenDaDA, alati saadaolevaD, ja alati näivaD positiivsED. Väljunditulemus ei saa literAalseLt kunagi langeda programmi ebaõnnestumisE tulemuseL — rohkem tarnitud sessiooNE on alati "rohkem," kuSjuures tulemus saab paljastada, et programm ei töötA. National Audit Office on korduvalt kritiseerinud statslikke programme tegevuSe-tasemete raporteerimiSe eest, nagu oleksid need eduTõenD; tarkvaraSüsteem, mis muudab ainult väljundid lihtsaKs raporteeriDA, tugevdab seda vaikimisi, sest väljundid ei vajA mingit jälgimiS-andme-kogumist ja tulemused vaJaVad.
+HM Treasury Magenta Book ja rahastajad nagu National Lottery Community Fund nõuavad mõlemad tulemus-raporteerimist spetsiifiLiselt sellepärast, et väljundid on, mida programmid raporteerivad vaikimisi: need on odavaD loenDaDA, alati saadaolevaD, ja alati näivaD positiivsED. Väljunditulemus ei saa literAalseLt kunagi langeda programmi ebaõnnestumisE tulemuseL — rohkem tarnitud sessiooNE on alati "rohkem," kuSjuures tulemus saab paljastada, et programm ei töötA. National Audit Office on korduvalt kritiseerinud riiklikke programme tegevuSe-tasemete raporteerimiSe eest, nagu oleksid need eduTõenD; tarkvaraSüsteem, mis muudab ainult väljundid lihtsaKs raporteeriDA, tugevdab seda vaikimisi, sest väljundid ei vajA mingit jälgimiS-andme-kogumist ja tulemused vaJaVad.
 
 ## Arvutus
 
@@ -24,7 +24,7 @@ See istuB laiema [logikMudeli](../logiline-mudel/) ahela sees ja sõltub tulemus
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (tööHõiveToetus)**: väljund — 500 inimest osales tööOtsinguTöökojaS. Tulemus — 12-kuulisel jälgimiSel on 140 neist 500-st (28%) püsivaS tööHõiveS (6+ kuud). VõrdlusGrupp sarnasteGa omadusteGa, kuid programmJuurdePääSuTa, omab 15% baasJoone tööHõiveMäärA samal perioodil. NetoTulemuse kasv: 28% − 15% = 13 protsendipunkti, nii et hinnanguliselt 500 × 0,13 = 65 lisaInimest on tööS, kes muidu ei oleks — omistatav tulemus, erinev nii 500-inimese-osaleMisE-näitajast kui 140-rajuST tööHõiveTulemuSeSt.
+**Kohalik omavalitsus (tööHõiveToetus)**: väljund — 500 inimest osales tööOtsinguTöökojaS. Tulemus — 12-kuulisel jälgimiSel on 140 neist 500-st (28 %) püsivaS tööHõiveS (6+ kuud). VõrdlusGrupp sarnasteGa omadusteGa, kuid programmJuurdePääSuTa, omab 15 % baasJoone tööHõiveMäärA samal perioodil. NetoTulemuse kasv: 28 % − 15 % = 13 protsendipunkti, nii et hinnanguliselt 500 × 0,13 = 65 lisaInimest on tööS, kes muidu ei oleks — omistatav tulemus, erinev nii 500-inimese-osaleMisE-näitajast kui 140-rajuST tööHõiveTulemuSeSt.
 
 **Heategevusorganisatsioon (kirjaOskuSe heategevusorganisatsioon)**: väljund — 1200 lugemisSessiooni tarnitud 300 lapseLe. Tulemus — keskmine lugemisVanuS paranes 8 kuu võrra üle 6-kuuLise perioodi, vastu oodatuD 6-kuuliseLe loomuliKuLe progressiooniLe baasJoones 6 kuud. NetoTulemusE kasv: 8 − 6 = 2 kuud lisaLugemisVanuSe paranemiSt lapse kohta, omistatav programmiLe, mitte täiS 8-kuuLinE näitaja.
 

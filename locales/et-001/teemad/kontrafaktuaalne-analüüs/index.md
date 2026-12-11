@@ -4,7 +4,7 @@ Kontrafaktuaal on hinnang selle kohta, mis oleks juhtunud interventsiooni puudum
 
 ## Miks see on oluline
 
-"Kuritegevus langes 15% aastal pärast programmi sisseViimist" ei ole tõend, et programm töötas, kui sa ei tea, mis oleks kuritegevusega juhtunud ilma selleta — kuritegevus võis langeda 20% niikuinii seoseta majanduslike või demograafiliste trendide tõttu, mis tähendab, et programm tegelikult tegi asjad halvemaks kontrafaktuaali suhtes, hoolimata raw numbri paranemisest. See on üks levinum analüütiline viga avaliku sektori ja sotsiaalsektori mõjuVäidetes: enne/pärast võrdluse eksitav käsitlemine põhjuslikkuse tõendina. Magenta Book on selgeSõnaline, et mõjuHindamine eksisteerib kontrafaktuaalse küsimuse vastamiseks — "mis erinevuse see interventsioon tegi?" — ja selle vastamine nõuab hindamist, mitte ainult kirjeldamist, maailmast, mis ei juhtunud.
+"Kuritegevus langes 15 % aastal pärast programmi sisseViimist" ei ole tõend, et programm töötas, kui sa ei tea, mis oleks kuritegevusega juhtunud ilma selleta — kuritegevus võis langeda 20 % niikuinii seoseta majanduslike või demograafiliste trendide tõttu, mis tähendab, et programm tegelikult tegi asjad halvemaks kontrafaktuaali suhtes, hoolimata raw numbri paranemisest. See on üks levinum analüütiline viga avaliku sektori ja sotsiaalsektori mõjuVäidetes: enne/pärast võrdluse eksitav käsitlemine põhjuslikkuse tõendina. Magenta Book on selgeSõnaline, et mõjuHindamine eksisteerib kontrafaktuaalse küsimuse vastamiseks — "mis erinevuse see interventsioon tegi?" — ja selle vastamine nõuab hindamist, mitte ainult kirjeldamist, maailmast, mis ei juhtunud.
 
 Erinevad meetodid konstrueerivad kontrafaktuaali erineva usalduseAstmega, ja valitsuse hindamisJuhend rangjastab need vastavalt. JuhuslikustatuD KontrollituD Katsed (RCT-d), kus indiviidid või alad on juhuslikult määratud interventsiooni saama või mitte, toodavad tugevaimA kontrafaktuaali, sest juhuslikustamine kindlustab, et ravi- ja kontrollGrupid erinevad, keskmiselt, ainult interventsiooni saamise osas. Cabinet Office ja What Works Network on propageerinud RCT-sid üle Ühendkuningriigi avaliku poliitika alates 2012. aasta "Test, Learn, Adapt" raportist Behavioural Insights Team'ilt, täpselt sellepärast, et nõrgemad disainid on tundlikud segavaTeguriteLe — vaadeldud erinevus võib peegeldada, kes otsustas osaleda, mitte programmi efekti. Kus juhuslikustamine on ebaPraktiline või ebaEetiline (nagu see sageli on statutoorse õigustatuSE programmide puhul, või kogu-populatsiooni poliitikaMuutuste puhul), sätestab Magenta Book selgeSõnalise hierarhia nõrgematest, kuid ikkagi kasulikuST alternatiividest: sobitatud võrdlusGrupid, erinevuste-erinevuste (difference-in-differences) disainid, regressiooni-katkevus (regression discontinuity) sobivuSPiiride ümber, ja, viimase abinõuna, lihtne enne/pärast võrdlus — selgeLt märgistatud nõrgimA tõendiVormiNa, kalduv segama programmi efekti kõige muu efektiGa, mis muutus samal ajal.
 
@@ -33,9 +33,9 @@ See eemaldab mistahes trendi, mis on mõlemale grupile ühine (nt riiklik majand
 
 ## Läbitöötatud näide
 
-**TööHõiveProgramm, enne/pärast (nõrk disain)**: tööToetusSkeem raporteerib, et osaleja tööHõive tõusis 40%-lt 55%-le üle aasta — naiivne järeldus "+15 protsendipunkti programmi tõttu."
+**TööHõiveProgramm, enne/pärast (nõrk disain)**: tööToetusSkeem raporteerib, et osaleja tööHõive tõusis 40 %-lt 55 %-le üle aasta — naiivne järeldus "+15 protsendipunkti programmi tõttu."
 
-**Sama programm, erinevuste-erinevused (tugevam disain)**: sobitatud võrdlusGrupp sarnasest mitte-osalejatest, võetud samaSt kohalikuSt tööTuruSt, näitab tööHõivet tõusvaNa 38%-lt 47%-le samal aastal (riiklik majanduse taastumine oli käimas).
+**Sama programm, erinevuste-erinevused (tugevam disain)**: sobitatud võrdlusGrupp sarnasest mitte-osalejatest, võetud samaSt kohalikuSt tööTuruSt, näitab tööHõivet tõusvaNa 38 %-lt 47 %-le samal aastal (riiklik majanduse taastumine oli käimas).
 
 ```
 Ravitud grupi muutus:  55% − 40% = +15 protsendipunkti
