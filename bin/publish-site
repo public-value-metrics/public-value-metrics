@@ -1,0 +1,38 @@
+#!/bin/sh
+# Publish public-value-metrics.github.io/ (as committed in HEAD) to the site repository,
+# as one commit on top of its main. Never force-pushes.
+#
+# Usage: sh bin/publish-site [remote-or-url]   (default: github-pages)
+# Needs full history. Run by .github/workflows/publish-site.yml, or by hand.
+set -eu
+
+remote="${1:-github-pages}"
+dir=public-value-metrics.github.io
+cd "$(git rev-parse --show-toplevel)"
+
+git fetch -q "$remote" main
+parent=$(git rev-parse FETCH_HEAD)
+live=$(git rev-parse "$parent^{tree}")
+new=$(git rev-parse "HEAD:$dir")
+
+if [ "$live" = "$new" ]; then
+    echo "Site repository is already up to date."
+    exit 0
+fi
+
+# Refuse to overwrite content that was never in this repository's site folder.
+found=
+for c in $(git log --format=%H HEAD -- "$dir"); do
+    if [ "$(git rev-parse -q --verify "$c:$dir" || true)" = "$live" ]; then
+        found=$c
+        break
+    fi
+done
+if [ -z "$found" ]; then
+    echo >&2 "Error: the site repository has changes this repository lacks; resolve by hand."
+    exit 1
+fi
+
+commit=$(git commit-tree "$new" -p "$parent" -m "Publish site")
+echo "Publishing $commit"
+git push "$remote" "$commit:refs/heads/main"
