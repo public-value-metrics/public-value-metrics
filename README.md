@@ -94,7 +94,7 @@ New here? Start with [public value](locales/en-gb-oxendict/topics/public-value/)
 
 ## Locales
 
-This book is maintained in 140 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
+This book is maintained in 142 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
 
 - `en-gb-oxendict` — English (Great Britain, Oxford spelling) — the canonical locale this README links into
 - `en-001` — English (World)
@@ -229,7 +229,9 @@ This book is maintained in 140 locales, tracked across directories with a [`.loc
 - `ta-001` — தமிழ் (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `ta-in` — தமிழ் (India) — content-identical to `ta-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `te-001` — తెలుగు (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `te-in` — తెలుగు (India) — content-identical to `te-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `tl-001` — Filipino (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `tl-ph` — Filipino (Pilipinas) — content-identical to `tl-001`; this book has no Philippines-specific subject matter; AI-assisted, pending native review
 - `wuu-001` — 吴语 (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `yue-001` — yue-001 (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `zh-th` — 简体中文 (泰国) — sibling-copy draft of `zh-cn` with codes and URLs rewritten; AI-assisted, pending native review

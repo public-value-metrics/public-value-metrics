@@ -128,6 +128,7 @@ export const LOCALE_LABELS = {
 	'ta-001': 'தமிழ்',
 	'ta-in': 'தமிழ் - இந்தியா',
 	'te-001': 'తెలుగు',
+	'te-in': 'తెలుగు - భారతదేశం',
 	'wuu-001': '吴语',
 	'cs-cz': 'Čeština - Česko',
 	'da-dk': 'Dansk - Danmark',

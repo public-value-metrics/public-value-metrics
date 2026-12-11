@@ -3316,6 +3316,7 @@ const TRANSLATIONS = {
 	'ta-001': ta,
 	'ta-in': ta,
 	'te-001': te,
+	'te-in': te,
 	'wuu-001': wuu,
 	'cs-cz': cs,
 	'da-dk': da,
