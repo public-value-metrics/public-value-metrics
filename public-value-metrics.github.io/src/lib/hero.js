@@ -556,6 +556,10 @@ export const HERO = {
  "pcm-ng": {
   "tagline": "Public value maths, examples and reasoning for software engineers.",
   "translations": "Translations: "
+ },
+ "ta-in": {
+  "tagline": "மென்பொருள் பொறியாளர்களுக்கான பொது மதிப்புக் கணிதம், எடுத்துக்காட்டுகள், நியாயப்படுத்தல்.",
+  "translations": "மொழிபெயர்ப்புகள்: "
  }
 };
 
@@ -682,6 +686,7 @@ export const ENDONYMS = {
  "sl-001": "Slovenščina",
  "sl-si": "Slovenščina (Slovenija)",
  "ta-001": "தமிழ்",
+ "ta-in": "தமிழ் (இந்தியா)",
  "te-001": "తెలుగు",
  "wuu-001": "吴语",
  "cs-cz": "Čeština (Česko)",
