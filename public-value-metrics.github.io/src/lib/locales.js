@@ -112,6 +112,7 @@ export const LOCALE_LABELS = {
 	'lv-001': 'Latviešu',
 	'lv-lv': 'Latviešu - Latvija',
 	'mr-001': 'मराठी',
+	'mr-in': 'मराठी - भारत',
 	'ms-001': 'Bahasa Melayu',
 	'mt-001': 'Malti',
 	'mt-mt': 'Malti - Malta',

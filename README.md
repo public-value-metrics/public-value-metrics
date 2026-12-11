@@ -94,7 +94,7 @@ New here? Start with [public value](locales/en-gb-oxendict/topics/public-value/)
 
 ## Locales
 
-This book is maintained in 137 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
+This book is maintained in 138 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
 
 - `en-gb-oxendict` — English (Great Britain, Oxford spelling) — the canonical locale this README links into
 - `en-001` — English (World)
@@ -208,6 +208,7 @@ This book is maintained in 137 locales, tracked across directories with a [`.loc
 - `lv-001` — Latviešu (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `lv-lv` — Latviešu (Latvija) — regional adaptation of `lv-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `mr-001` — मराठी (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `mr-in` — मराठी (India) — content-identical to `mr-001`; this book has no India-specific subject matter; AI-assisted, pending native review
 - `ms-001` — Bahasa Melayu (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `mt-001` — Malti (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `mt-mt` — Malti (Malta) — regional adaptation of `mt-001` (light regional edits; same peer ids); AI-assisted, pending native review

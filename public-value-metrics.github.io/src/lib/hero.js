@@ -548,6 +548,10 @@ export const HERO = {
  "kn-in": {
   "tagline": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರ್‌ಗಳಿಗಾಗಿ ಸಾರ್ವಜನಿಕ ಮೌಲ್ಯದ ಗಣಿತ, ಉದಾಹರಣೆಗಳು ಮತ್ತು ತರ್ಕ.",
   "translations": "ಅನುವಾದಗಳು: "
+ },
+ "mr-in": {
+  "tagline": "सॉफ्टवेअर अभियंत्यांसाठी सार्वजनिक मूल्याचे गणित, उदाहरणे आणि तर्क.",
+  "translations": "भाषांतरे: "
  }
 };
 
@@ -660,6 +664,7 @@ export const ENDONYMS = {
  "lv-001": "Latviešu",
  "lv-lv": "Latviešu (Latvija)",
  "mr-001": "मराठी",
+ "mr-in": "मराठी (भारत)",
  "ms-001": "Bahasa Melayu",
  "mt-001": "Malti",
  "mt-mt": "Malti (Malta)",

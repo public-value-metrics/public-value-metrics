@@ -3300,6 +3300,7 @@ const TRANSLATIONS = {
 	'lv-001': lv,
 	'lv-lv': lv,
 	'mr-001': mr,
+	'mr-in': mr,
 	'ms-001': ms,
 	'mt-001': mt,
 	'mt-mt': mt,
