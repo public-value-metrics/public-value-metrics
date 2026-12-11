@@ -120,6 +120,7 @@ export const LOCALE_LABELS = {
 	'nb-no': 'Norsk bokmål - Norge',
 	'pa-001': 'ਪੰਜਾਬੀ',
 	'pcm-001': 'Naijá',
+	'pcm-ng': 'Naijá - Naijiria',
 	'sk-001': 'Slovenčina',
 	'sk-sk': 'Slovenčina - Slovensko',
 	'sl-001': 'Slovenščina',

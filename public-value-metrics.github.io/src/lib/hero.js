@@ -552,6 +552,10 @@ export const HERO = {
  "mr-in": {
   "tagline": "सॉफ्टवेअर अभियंत्यांसाठी सार्वजनिक मूल्याचे गणित, उदाहरणे आणि तर्क.",
   "translations": "भाषांतरे: "
+ },
+ "pcm-ng": {
+  "tagline": "Public value maths, examples and reasoning for software engineers.",
+  "translations": "Translations: "
  }
 };
 
@@ -672,6 +676,7 @@ export const ENDONYMS = {
  "nb-no": "Norsk bokmål (Norge)",
  "pa-001": "ਪੰਜਾਬੀ",
  "pcm-001": "Naijá",
+ "pcm-ng": "Naijá (Naijiria)",
  "sk-001": "Slovenčina",
  "sk-sk": "Slovenčina (Slovensko)",
  "sl-001": "Slovenščina",

@@ -3308,6 +3308,7 @@ const TRANSLATIONS = {
 	'nb-no': nb,
 	'pa-001': pa,
 	'pcm-001': pcm,
+	'pcm-ng': pcm,
 	'sk-001': sk,
 	'sk-sk': sk,
 	'sl-001': sl,
