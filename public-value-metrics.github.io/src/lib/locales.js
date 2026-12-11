@@ -130,6 +130,7 @@ export const LOCALE_LABELS = {
 	'te-001': 'తెలుగు',
 	'te-in': 'తెలుగు - భారతదేశం',
 	'wuu-001': '吴语',
+	'wuu-cn': '吴语 - 中国',
 	'tl-001': 'Filipino',
 	'tl-ph': 'Filipino - Pilipinas',
 	'yue-001': '粵語',

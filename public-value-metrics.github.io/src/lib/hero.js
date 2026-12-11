@@ -568,6 +568,10 @@ export const HERO = {
  "tl-ph": {
   "tagline": "Matematika, mga halimbawa, at pangangatwiran ng public value para sa mga software engineer.",
   "translations": "Mga salin: "
+ },
+ "wuu-cn": {
+  "tagline": "为软件工程师准备个公共价值数学、例子搭推理。",
+  "translations": "翻译: "
  }
 };
 
@@ -698,6 +702,7 @@ export const ENDONYMS = {
  "te-001": "తెలుగు",
  "te-in": "తెలుగు (భారతదేశం)",
  "wuu-001": "吴语",
+ "wuu-cn": "吴语 (中国)",
  "cs-cz": "Čeština (Česko)",
  "da-dk": "Dansk (Danmark)",
  "el-cy": "Ελληνικά (Κύπρος)",
