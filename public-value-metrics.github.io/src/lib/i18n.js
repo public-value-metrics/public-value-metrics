@@ -3288,6 +3288,7 @@ const TRANSLATIONS = {
 	'km-001': km,
 	'km-kh': km,
 	'kn-001': kn,
+	'kn-in': kn,
 	'kw-001': kw,
 	'kw-gb': kw,
 	'lb-001': lb,

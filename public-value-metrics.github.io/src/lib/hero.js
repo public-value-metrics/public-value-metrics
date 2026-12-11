@@ -544,6 +544,10 @@ export const HERO = {
  "ha-ng": {
   "tagline": "Lissafi, misalai da hujjoji kan ƙimar jama'a ga injiniyoyin manhaja.",
   "translations": "Fassarori: "
+ },
+ "kn-in": {
+  "tagline": "ಸಾಫ್ಟ್‌ವೇರ್ ಎಂಜಿನಿಯರ್‌ಗಳಿಗಾಗಿ ಸಾರ್ವಜನಿಕ ಮೌಲ್ಯದ ಗಣಿತ, ಉದಾಹರಣೆಗಳು ಮತ್ತು ತರ್ಕ.",
+  "translations": "ಅನುವಾದಗಳು: "
  }
 };
 
@@ -644,6 +648,7 @@ export const ENDONYMS = {
  "km-001": "ភាសាខ្មែរ",
  "km-kh": "ភាសាខ្មែរ (កម្ពុជា)",
  "kn-001": "ಕನ್ನಡ",
+ "kn-in": "ಕನ್ನಡ (ಭಾರತ)",
  "kw-001": "Kernewek",
  "kw-gb": "Kernewek (Rywvaneth Unys)",
  "lb-001": "Lëtzebuergesch",

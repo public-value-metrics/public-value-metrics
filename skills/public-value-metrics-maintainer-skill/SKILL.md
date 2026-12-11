@@ -6,7 +6,7 @@ description: Maintain this repository — add or edit a topic file under locales
 # Maintaining public-value-metrics
 
 This repo's reference docs live under `locales/<locale>/<topics dir>/<slug>/`, one directory per
-topic, for each of 136 locale directories (the list is in `README.md`'s "Locales" section; `spec/locale/index.md`
+topic, for each of 137 locale directories (the list is in `README.md`'s "Locales" section; `spec/locale/index.md`
 records the decisions behind it; the lists below name the original core set, and later batches added many
 more regional and language variants such as `fr-ca`, `pt-br`, `zh-tw`, `sco-001`):
 

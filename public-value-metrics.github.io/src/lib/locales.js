@@ -100,6 +100,7 @@ export const LOCALE_LABELS = {
 	'km-001': 'ភាសាខ្មែរ',
 	'km-kh': 'ភាសាខ្មែរ - កម្ពុជា',
 	'kn-001': 'ಕನ್ನಡ',
+	'kn-in': 'ಕನ್ನಡ - ಭಾರತ',
 	'kw-001': 'Kernewek',
 	'kw-gb': 'Kernewek - Rywvaneth Unys',
 	'lb-001': 'Lëtzebuergesch',
