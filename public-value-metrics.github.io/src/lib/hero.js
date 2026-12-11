@@ -564,6 +564,10 @@ export const HERO = {
  "te-in": {
   "tagline": "సాఫ్ట్‌వేర్ ఇంజనీర్ల కోసం ప్రజా విలువ గణితం, ఉదాహరణలు, తర్కం.",
   "translations": "అనువాదాలు: "
+ },
+ "tl-ph": {
+  "tagline": "Matematika, mga halimbawa, at pangangatwiran ng public value para sa mga software engineer.",
+  "translations": "Mga salin: "
  }
 };
 
@@ -707,6 +711,7 @@ export const ENDONYMS = {
  "ro-ro": "Română (România)",
  "en-ie": "English (Ireland)",
  "tl-001": "Filipino",
+ "tl-ph": "Filipino (Pilipinas)",
  "sco-001": "Scots",
  "sco-gb": "Scots (Unitit Kinrick)",
  "yue-001": "粵語"

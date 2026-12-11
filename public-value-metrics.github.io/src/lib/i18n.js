@@ -3330,6 +3330,7 @@ const TRANSLATIONS = {
 	'pl-pl': pl,
 	'ro-ro': ro,
 	'tl-001': tl,
+	'tl-ph': tl,
 	'sco-001': sco,
 	'sco-gb': sco,
 	'yue-001': yue
