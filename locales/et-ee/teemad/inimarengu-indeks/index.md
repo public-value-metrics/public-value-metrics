@@ -4,7 +4,7 @@ HDI on ÜRO peamine alternatiiv riikide järjestamisele ainult sissetuleku järg
 
 ## Miks see on oluline
 
-Enne HDI-d mõõdeti „arengut“ peaaegu täielikult rahvamajanduse koguprodukti järgi elaniku kohta, mis ei ütle midagi selle kohta, kas kasv jõuab tavaliste inimeste tervise või hariduseni. Seni võimekuse lähenemine (capability approach) raamis arengu ümber tegelike vabaduste laienemiseks, ja ul Haq muutis selle avaldatavaks indeksiks, mille järgi UNDP sai järjestada iga riigi, sundides valitsusi, kes rikastusid ainult sissetuleku kaudu, kuid jätsid tervise või koolihariduse unarusse, silmitsi seisma halvema kohaga, kui nende SKP viitas (Pärsia lahe naftariigid ja mõned kaevandusmajandused on tavapärased näited). HDI kolmeosaline struktuur on ka [mitmemõõtmelise vaesusindeksi](../mitmemõõtmeline-vaesuse-indeks/) otsene metodoloogiline eellane: mõlemad keelduvad laskmast ühel mõõtmel teise puudujääki tagasi osta, kasutades aritmeetilise asemel geomeetrilist keskmist. UNDP avaldab iga väljaande kohta täielikud tehnilised märkused ja alusandmed (<https://hdr.undp.org/data-center/human-development-index>), mis on kanooniline allikas kõigile, kes indeksile tuginevad, selle asemel et seda uuesti tuletada.
+Enne HDI-d mõõdeti „arengut“ peaaegu täielikult rahvamajanduse koguprodukti järgi elaniku kohta, mis ei ütle midagi selle kohta, kas kasv jõuab tavaliste inimeste tervise või hariduseni. Seni võimekuse lähenemine (capability approach) raamis arengu ümber tegelike vabaduste laienemiseks, ja ul Haq muutis selle avaldatavaks indeksiks, mille järgi UNDP sai järjestada iga riigi, sundides valitsusi, kes rikastusid ainult sissetuleku kaudu, kuid jätsid tervise või koolihariduse unarusse, silmitsi seisma halvema kohaga, kui nende SKP viitas (Pärsia lahe naftariigid ja mõned kaevandusmajandused on tavapärased näited). HDI kolmeosaline struktuur on ka [mitmemõõtmelise vaesusindeksi](../mitmemõõtmeline-vaesusindeks/) otsene metodoloogiline eellane: mõlemad keelduvad laskmast ühel mõõtmel teise puudujääki tagasi osta, kasutades aritmeetilise asemel geomeetrilist keskmist. UNDP avaldab iga väljaande kohta täielikud tehnilised märkused ja alusandmed (<https://hdr.undp.org/data-center/human-development-index>), mis on kanooniline allikas kõigile, kes indeksile tuginevad, selle asemel et seda uuesti tuletada.
 
 ## Arvutus
 
@@ -45,13 +45,13 @@ HDI 0,713 kuulub UNDP „kõrge inimarengu“ vahemikku (0,700–0,799); „väg
 
 - Geomeetrilise keskmise mustrit saab otse taaskasutada iga liitteenuse või tootehinde puhul, kus te ei taha, et üks tugev mõõde kataks kriitiliselt nõrga — näiteks avaliku digiteenuse ligipääsetavuse, jõudluse ja töökindluse hinnete korrutuslik ühendamine kaalutud keskmise asemel, nii et kiire, kuid ligipääsmatu teenus ei saaks hinnet „hea“.
 - HDI sissetuleku logaritmiline teisendus (lisanaela kahanev piirväärtus) on sama loogika, mis on hindamises aluseks [jaotuslikule kaalumisele](../jaotuslik-kaalumine/): lisa $1000 tähendab vaesele leibkonnale palju rohkem kui rikkale, ja mõlema lineaarne käsitlemine hinnastab mõju valesti.
-- Iga töölaud, mis raporteerib ühte segatud „digitaalse kaasatuse“ või „kodanike tulemuste“ hinnet, peaks dokumenteerima oma koondamisvalemi sama selgesõnaliselt nagu UNDP tehnilised märkused — vt [avaliku sektori KPI-d](../avaliku-sektori-kpid/) ja [avaliku väärtuse tulemuskaart](../avaliku-väärtuse-scorecard/).
+- Iga töölaud, mis raporteerib ühte segatud „digitaalse kaasatuse“ või „kodanike tulemuste“ hinnet, peaks dokumenteerima oma koondamisvalemi sama selgesõnaliselt nagu UNDP tehnilised märkused — vt [avaliku sektori KPI-d](../avaliku-sektori-kpi-d/) ja [avaliku väärtuse tulemuskaart](../avaliku-väärtuse-tulemuskaart/).
 
 ## Lõksud
 
 - **Keskmistamine geomeetrilise keskmise asemel** — aritmeetiline keskmine laseb kõrgel sissetulekul kehva tervise või hariduse täielikult varjata; kogu 2010. aasta metoodikamuudatuse mõte oli see asendamine peatada.
 - **HDI võrdlemine aastast aastasse, nagu oleks see inflatsiooniga korrigeeritud SKP** — UNDP muudab indeksi alust perioodiliselt (uued miinimum- ja maksimumpiirid, muudetud koolihariduse ülempiirid), nii et koha muutus võib peegeldada metoodika uuendust, mitte tegelikku nihet; kontrollige alati, millisest inimarengu aruande väljaandest arv pärineb.
-- **HDI käsitlemine vaesuse mõõdikuna** — see on riigi keskmine ega ütle midagi riigisisese jaotuse kohta; selleks kasutage [mitmemõõtmelist vaesusindeksit](../mitmemõõtmeline-vaesuse-indeks/) või UNDP eraldi ebavõrdsusega korrigeeritud HDI-d.
+- **HDI käsitlemine vaesuse mõõdikuna** — see on riigi keskmine ega ütle midagi riigisisese jaotuse kohta; selleks kasutage [mitmemõõtmelist vaesusindeksit](../mitmemõõtmeline-vaesusindeks/) või UNDP eraldi ebavõrdsusega korrigeeritud HDI-d.
 
 ## Allikad
 

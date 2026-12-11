@@ -50,7 +50,7 @@ Seejärel järjestatakse see koondskoor kõigi 32 844 LSOA skooride suhtes. Kui 
 ## Seos tarkvaraarendusega
 
 - Iga teenus, mis geokodeerib kasutajad postiindeksi või LSOA tasemele, saab ühendada avaldatud IMD otsingutabeli (MHCLG tasuta, versioonitud CSV) ja lisada puuduse detsiili kovariaadina — teavitustöö sihtimiseks, menetluskoormuse prioritiseerimiseks või tulemuste raporteerimiseks puuduse vahemike kaupa, kogumata uusi isikuandmeid.
-- IMD detsiil on avalike digiteenuste standardne võrdsuse kontroll: teenuse kasutuselevõtu, väljalangevuse või rahulolu ristisjaotus IMD detsiili järgi toob esile ligipääsulüngad, mida koondmõõdik peidab — vt [digitaalne kaasatus](../digitaalne-kaasatus/) ja [kodanike rahulolu mõõdikud](../kodaniku-rahulolu-mõõdikud/).
+- IMD detsiil on avalike digiteenuste standardne võrdsuse kontroll: teenuse kasutuselevõtu, väljalangevuse või rahulolu ristisjaotus IMD detsiili järgi toob esile ligipääsulüngad, mida koondmõõdik peidab — vt [digitaalne kaasatus](../digitaalne-kaasatus/) ja [kodanike rahulolu mõõdikud](../kodanike-rahulolu-mõõdikud/).
 - Kuna IMD järjestus on suhteline (see jagab alati Inglismaa peale fikseeritud järjekohtade hulga), ei saa see näidata, kas puudus riigis ajas suureneb või väheneb — ainult seda, kus piirkonnad selles väljaandes üksteise suhtes paiknevad; ärge ehitage absoluutse trendi töölaudu ainult toore IMD järjestuse peale.
 
 ## Lõksud

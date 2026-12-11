@@ -21,7 +21,7 @@ Kaasatusega korrigeeritud väärtus:
              rühmadele, kes kaotavad ligipääsu või saavad halvemat teenust)
 
 Abistatud digi ei ole nurjumise jääkkulu — see on kavandatud
-kanal oma [kulu tehingu kohta](../kulu-transaktsiooni-kohta/) näitajaga,
+kanal oma [kulu tehingu kohta](../kulu-tehingu-kohta/) näitajaga,
 tavaliselt tehingu kohta palju kallim kui digitaalne iseteenindus,
 kuid enamasti siiski odavam kui pärandkanal, mida see osaliselt asendab.
 ```
@@ -52,13 +52,13 @@ kriisiteenuste nõudluseks, mis langeb hoopis teisele eelarvele.
 
 ## Seos tarkvaraarendusega
 
-Abistatud digi on kavandatud kanal, mis tähendab, et sellel on liidesed, teenustaseme kokkulepped ja mõõtevahendid nagu igal teisel: telefonipõhine menetlejatööriist, vahendajaportaal Citizens Advice'i või kohaliku omavalitsuse jaoks või kohapealse kioski töövoog. Selle käsitlemine järelmõttena — telefoninumber väikeses kirjas, mitte kanal, mida kaalutakse alates avastusetapist — on kõige levinum viis, kuidas teenused hindamisel [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 5. punktis läbi kukuvad. Digitaalne kaasatus on võrdsuse lääts kõigi teiste selle rühma teemade jaoks: see piirab, kui agressiivselt saab [kanalivahetuse säästud](../kanalivahetuse-säästud/) realiseerida, see on rida, mis tuleb ausalt arvestada [kulus tehingu kohta](../kulu-transaktsiooni-kohta/), ja see on [jaotusliku kaalumise](../jaotuslik-kaalumine/) otsene rakendus digiteenuste kontekstis — sääst, mis langeb ebaproportsionaalselt inimestele, kes on juba digitaalselt ja majanduslikult tõrjutud, tuleks kaaluda madalamaks, mitte käsitleda samaväärsena säästuga, mis jaguneb ühtlaselt kogu elanikkonna peale.
+Abistatud digi on kavandatud kanal, mis tähendab, et sellel on liidesed, teenustaseme kokkulepped ja mõõtevahendid nagu igal teisel: telefonipõhine menetlejatööriist, vahendajaportaal Citizens Advice'i või kohaliku omavalitsuse jaoks või kohapealse kioski töövoog. Selle käsitlemine järelmõttena — telefoninumber väikeses kirjas, mitte kanal, mida kaalutakse alates avastusetapist — on kõige levinum viis, kuidas teenused hindamisel [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 5. punktis läbi kukuvad. Digitaalne kaasatus on võrdsuse lääts kõigi teiste selle rühma teemade jaoks: see piirab, kui agressiivselt saab [kanalivahetuse säästud](../kanalivahetuse-säästud/) realiseerida, see on rida, mis tuleb ausalt arvestada [kulus tehingu kohta](../kulu-tehingu-kohta/), ja see on [jaotusliku kaalumise](../jaotuslik-kaalumine/) otsene rakendus digiteenuste kontekstis — sääst, mis langeb ebaproportsionaalselt inimestele, kes on juba digitaalselt ja majanduslikult tõrjutud, tuleks kaaluda madalamaks, mitte käsitleda samaväärsena säästuga, mis jaguneb ühtlaselt kogu elanikkonna peale.
 
 ## Lõksud
 
 - **„Vaikimisi digitaalne“ loetakse „ainult digitaalseks“**: telefoniliini või leti sulgemine, kui digitaalne kasutus ületab läve, ilma kontrollimata, kas ülejäänud rühmal on tõeliselt kasutatav alternatiiv.
 - **Kaasatuse mõõtmine kahendse ühenduvusega**: „lairibaühendus on olemas“ või „omab nutitelefoni“ on halb asendusnäitaja konkreetse tehingu lõpetamise võimele — Essential Digital Skillsi lünk (Lloydsi 2024. aasta andmetel täidab kõik 20 ülesannet ainult 48 % Ühendkuningriigi tööjõust) näitab, et oskused ja enesekindlus on sama olulised kui ligipääs.
-- **Abistatud digi kalkuleerimine ümardusveana**: selle eelarvestamine väikese reservireana, mitte korraliku kanalina, millel on oma [kulu tehingu kohta](../kulu-transaktsiooni-kohta/), ja seejärel üllatus, kui see on käivitamisel alarahastatud ja alakomplekteeritud.
+- **Abistatud digi kalkuleerimine ümardusveana**: selle eelarvestamine väikese reservireana, mitte korraliku kanalina, millel on oma [kulu tehingu kohta](../kulu-tehingu-kohta/), ja seejärel üllatus, kui see on käivitamisel alarahastatud ja alakomplekteeritud.
 - **Ainult edukate digitaalsete lõpetajate küsitlemine**: täielikult teenuse sees tehtav rahulolu- ja kasutatavusuuring jätab välja inimesed, kes nii kaugele ei jõudnudki — just selle rühma, keda digitaalse kaasatuse töö peab kaitsma.
 
 ## Allikad

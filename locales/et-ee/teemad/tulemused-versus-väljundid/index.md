@@ -17,7 +17,7 @@ Tulemuse test:  kas see nõuab tähenduslikuks olemiseks enne-pärast- või koos
 Kui number võib olla tõene nii, et keegi ei saa mingit kasu, on see väljund.
 ```
 
-See asub laiema [loogikamudeli](../logiline-mudel/) ahela sees ja sõltub [muutuse teoorias](../muutuse-teooria/) määratletud tulemusseostest; tulemuse rahaks teisendamine kasutab teema [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodeid.
+See asub laiema [loogikamudeli](../loogikamudel/) ahela sees ja sõltub [muutuse teoorias](../muutuse-teooria/) määratletud tulemusseostest; tulemuse rahaks teisendamine kasutab teema [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodeid.
 
 ## Läbitöötatud näide
 
@@ -27,7 +27,7 @@ See asub laiema [loogikamudeli](../logiline-mudel/) ahela sees ja sõltub [muutu
 
 ## Seos tarkvaraarendusega
 
-Sündmuste logid ja tehingusüsteemid mõõdavad väljundeid peaaegu automaatselt — lehevaatamised, sessioonid, suletud piletid, broneeritud kohtumised —, sest need tekivad süsteemi oma töö tegemisel. Tulemused nõuavad andmemudelit, mis kogub sama isiku kohta andmeid hilisemal ajahetkel võrreldes lähtetaseme või võrdlusrühmaga, ja see tuleb teadlikult sisse disainida: järelküsitlused, lingitud halduskirjed või võrdlusrühm. Aruandlustööriist, mis toetab ainult esimest, suunab organisatsiooni vaikselt ainult väljundite aruandluse poole, ükskõik mida rahastaja küsis. Vt [loogikamudel](../logiline-mudel/) selle kohta, kus tulemused vastutusahelas asuvad, [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle eristuse ühikukulu mõõdikuks muutmise kohta ja [avaliku sektori KPI-d](../avaliku-sektori-kpid/) mõõdikute valiku laiema mustri kohta.
+Sündmuste logid ja tehingusüsteemid mõõdavad väljundeid peaaegu automaatselt — lehevaatamised, sessioonid, suletud piletid, broneeritud kohtumised —, sest need tekivad süsteemi oma töö tegemisel. Tulemused nõuavad andmemudelit, mis kogub sama isiku kohta andmeid hilisemal ajahetkel võrreldes lähtetaseme või võrdlusrühmaga, ja see tuleb teadlikult sisse disainida: järelküsitlused, lingitud halduskirjed või võrdlusrühm. Aruandlustööriist, mis toetab ainult esimest, suunab organisatsiooni vaikselt ainult väljundite aruandluse poole, ükskõik mida rahastaja küsis. Vt [loogikamudel](../loogikamudel/) selle kohta, kus tulemused vastutusahelas asuvad, [kulu tulemuse kohta](../kulu-tulemuse-kohta/) selle eristuse ühikukulu mõõdikuks muutmise kohta ja [avaliku sektori KPI-d](../avaliku-sektori-kpi-d/) mõõdikute valiku laiema mustri kohta.
 
 ## Lõksud
 

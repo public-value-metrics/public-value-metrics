@@ -25,7 +25,7 @@ Peamised sisendid:
     kui sekkumine laieneb kõige kergemini kättesaadavast sihtrühmast kaugemale)
 ```
 
-Vt [efektiivse altruismi kulutõhusus](../efektiivse-altruismi-kuluefektiivsus/) selle kohta, kuidas GiveWell küsimust „ruum lisarahastuseks“ praktikas rakendab, ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) üldise meetodi kohta.
+Vt [efektiivse altruismi kulutõhusus](../efektiivse-altruismi-kulutõhusus/) selle kohta, kuidas GiveWell küsimust „ruum lisarahastuseks“ praktikas rakendab, ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) üldise meetodi kohta.
 
 ## Läbitöötatud näide
 

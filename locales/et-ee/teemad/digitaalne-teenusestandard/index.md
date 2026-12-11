@@ -26,7 +26,7 @@ Läbikukkumise kulu ≈ parandamiseks vajaliku järgmise sprinditsükli kulu
                      mille tarnimiseks teenust rahastati
 ```
 
-10. punkt („määratlege, milline näeb välja edu, ja avaldage tulemusandmed“) toidab [kulu tehingu kohta](../kulu-transaktsiooni-kohta/) ja [teenusestandardite ja tehingumõõdikute](../teenusestandardid-ja-transaktsioonimõõdikud/) näitajaid — standard nõuab mõõtmist, mitte ainult teenust.
+10. punkt („määratlege, milline näeb välja edu, ja avaldage tulemusandmed“) toidab [kulu tehingu kohta](../kulu-tehingu-kohta/) ja [teenusestandardite ja tehingumõõdikute](../teenusestandardid-ja-tehingumõõdikud/) näitajaid — standard nõuab mõõtmist, mitte ainult teenust.
 
 ## Läbitöötatud näide
 
@@ -51,7 +51,7 @@ Arvutuse mõte ei ole täpsus — vaid see, et läbikukkunud hindamisel on päri
 
 ## Seos tarkvaraarendusega
 
-Inseneride jaoks on standard niisama palju arhitektuuri ja tarne kontrollnimekiri kui poliitikadokument: 11. punkt („valige õiged tööriistad ja tehnoloogia“) ja 12. punkt („tehke uus lähtekood avatuks“) on otsesed inseneriotsused, ja 14. punkt („käitage usaldusväärset teenust“) nõuab samu teenustaseme eesmärke (SLO) ja intsidendiprotsesse, mida vajab iga tootmissüsteem. See on selle teemarühma katusraamistik — [kulu tehingu kohta](../kulu-transaktsiooni-kohta/) ja [kanalivahetuse säästud](../kanalivahetuse-säästud/) on see, mida standard püüab rahaliselt kaitsta, [digitaalne kaasatus](../digitaalne-kaasatus/) on see, mille tagamiseks 5. punkt olemas on, ja [valitsus kui platvorm](../valitsus-kui-platvorm/) komponendid (GOV.UK Notify, Pay, One Login) täidavad 13. punkti („kasutage avatud standardeid, ühiseid komponente ja mustreid ning panustage neisse“) suuresti vaikimisi. Vt ka [ehitada või osta valitsuses](../ehita-versus-osta-valitsuses/) selle kohta, kuidas „õigete tööriistade“ punkt hankeotsustes välja paistab.
+Inseneride jaoks on standard niisama palju arhitektuuri ja tarne kontrollnimekiri kui poliitikadokument: 11. punkt („valige õiged tööriistad ja tehnoloogia“) ja 12. punkt („tehke uus lähtekood avatuks“) on otsesed inseneriotsused, ja 14. punkt („käitage usaldusväärset teenust“) nõuab samu teenustaseme eesmärke (SLO) ja intsidendiprotsesse, mida vajab iga tootmissüsteem. See on selle teemarühma katusraamistik — [kulu tehingu kohta](../kulu-tehingu-kohta/) ja [kanalivahetuse säästud](../kanalivahetuse-säästud/) on see, mida standard püüab rahaliselt kaitsta, [digitaalne kaasatus](../digitaalne-kaasatus/) on see, mille tagamiseks 5. punkt olemas on, ja [valitsus kui platvorm](../valitsus-kui-platvorm/) komponendid (GOV.UK Notify, Pay, One Login) täidavad 13. punkti („kasutage avatud standardeid, ühiseid komponente ja mustreid ning panustage neisse“) suuresti vaikimisi. Vt ka [ehitada või osta valitsuses](../ehitada-või-osta-valitsuses/) selle kohta, kuidas „õigete tööriistade“ punkt hankeotsustes välja paistab.
 
 ## Lõksud
 

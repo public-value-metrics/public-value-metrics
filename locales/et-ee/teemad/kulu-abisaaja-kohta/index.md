@@ -44,7 +44,7 @@ Rahastaja, kes näeb ainult £250, võib järeldada, et tegemist on väga tõhus
 
 ## Seos tarkvaraarendusega
 
-Kulu abisaaja kohta on mittetulundustarkvara vaikemõõdik, sest see tuleb abisaaja kirjest välja ilma lisatööta: looge juhtum, logige teenus, loendage read. Süsteemi ehitamine, mis toetab ka kulu tulemuse kohta, tähendab teise esmaklassilise olemi teadlikku lisamist — tulemussündmus, dateeritud ja määratletud teenuse osutamisest sõltumatult — ning kiusatusele vastupanu, et lasta „juhtum suletud“ seista „tulemus saavutatud“ asemel. Toetuste halduse või CRM-platvormi ulatuse määramisel küsige, kumba kahest mõõdikust iga töölaud tegelikult näitab, ja märgistage see vastavalt; nende kokkusulatamine ühte „mõju“ paani on tarkvara tasandil üks levinumaid allpool kirjeldatud lõksude põhjusi. Vt [ühikukulude andmebaasid](../ühikukulu-andmebaasid/) kumbagi mõõdiku võrdlemiseks, kui see on õigesti märgistatud.
+Kulu abisaaja kohta on mittetulundustarkvara vaikemõõdik, sest see tuleb abisaaja kirjest välja ilma lisatööta: looge juhtum, logige teenus, loendage read. Süsteemi ehitamine, mis toetab ka kulu tulemuse kohta, tähendab teise esmaklassilise olemi teadlikku lisamist — tulemussündmus, dateeritud ja määratletud teenuse osutamisest sõltumatult — ning kiusatusele vastupanu, et lasta „juhtum suletud“ seista „tulemus saavutatud“ asemel. Toetuste halduse või CRM-platvormi ulatuse määramisel küsige, kumba kahest mõõdikust iga töölaud tegelikult näitab, ja märgistage see vastavalt; nende kokkusulatamine ühte „mõju“ paani on tarkvara tasandil üks levinumaid allpool kirjeldatud lõksude põhjusi. Vt [ühikukulude andmebaasid](../ühikukulude-andmebaasid/) kumbagi mõõdiku võrdlemiseks, kui see on õigesti märgistatud.
 
 ## Lõksud
 

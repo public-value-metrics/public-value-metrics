@@ -20,7 +20,7 @@ Avalike programmide puhul liidetavad kasuvood:
                                heaolu täiendavad juhised, 2019. aasta hindades)
 ```
 
-Kodanikele suunatud teenuste puhul väljendage tulemus nii heaolus kui ka rahas — vt alusühiku kohta [heaoluga kohandatud eluaastad](../heaolu-kohandatud-eluaastad/) ja selle kohta, mida hilinenud nael oleks muidu võinud rahastada, [alternatiivkulu avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/).
+Kodanikele suunatud teenuste puhul väljendage tulemus nii heaolus kui ka rahas — vt alusühiku kohta [heaoluga kohandatud eluaastad](../heaoluga-korrigeeritud-eluaastad/) ja selle kohta, mida hilinenud nael oleks muidu võinud rahastada, [alternatiivkulu avalikes kulutustes](../alternatiivkulu-avalikes-kulutustes/).
 
 ## Läbitöötatud näide
 
@@ -45,11 +45,11 @@ CoD_raha = 20,8 × £13 000 ≈ £270 000 heaoluväärtust nädalas
 
 ## Seos tarkvaraarendusega
 
-CoD teeb [DORA mõõdikud](../dora-mõõdikud-avaliku-väärtuse-jaoks/) ja [voomõõdikud](../flow-mõõdikud-statslikus-tarnes/) rahaliselt loetavaks: torustiku läbimise aeg × CoD on raha (või heaolu), mis põleb järjekordades enne, kui see kodanikuni jõuab. Konkreetselt:
+CoD teeb [DORA mõõdikud](../dora-mõõdikud-avaliku-väärtuse-jaoks/) ja [voomõõdikud](../voomõõdikud-valitsuse-tarnes/) rahaliselt loetavaks: torustiku läbimise aeg × CoD on raha (või heaolu), mis põleb järjekordades enne, kui see kodanikuni jõuab. Konkreetselt:
 
 - **Prioritiseerimine**: järjestage tööjärjekord CoD ÷ kestuse järgi, mitte huvirühma staatuse järgi — tarkvaraarenduse vaste Green Booki nõudele hinnata variante väärtuse, mitte küsija järgi.
-- **Hanked**: 12–18-kuulisel raamlepingu hanketsüklil on CoD; selle hinnastamine muudab kiirendatud teede kiireloomulisuse argumenti ja toidab otse [ehitada või osta](../ehita-versus-osta-valitsuses/) otsuseid, kus väärtuseni jõudmise aeg on otsustegur.
-- **Kasu argument**: iga heakskiidul esitatud CoD-arv peaks uuesti ilmuma [kasu realiseerimisel](../kasuteostus/) — kui viivituse kulu oli päris, peaks kiirendatud kasu olema pärast käivitamist mõõdetav.
+- **Hanked**: 12–18-kuulisel raamlepingu hanketsüklil on CoD; selle hinnastamine muudab kiirendatud teede kiireloomulisuse argumenti ja toidab otse [ehitada või osta](../ehitada-või-osta-valitsuses/) otsuseid, kus väärtuseni jõudmise aeg on otsustegur.
+- **Kasu argument**: iga heakskiidul esitatud CoD-arv peaks uuesti ilmuma [kasu realiseerimisel](../kasu-realiseerimine/) — kui viivituse kulu oli päris, peaks kiirendatud kasu olema pärast käivitamist mõõdetav.
 
 ## Lõksud
 

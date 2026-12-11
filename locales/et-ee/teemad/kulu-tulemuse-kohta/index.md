@@ -8,7 +8,7 @@ Toidupank võib sama aasta raamatupidamisest esitada kaks väga erinevat numbrit
 
 Ühendkuningriigi kolmas sektor on kaks aastakümmet ehitanud taristut, et seda eristust peale sundida. New Philanthropy Capitali heategevuse tulemuslikkuse „nelja samba lähenemine“ palub organisatsioonidel selgesõnaliselt nimetada oma tulemused enne väljundeid, ja Inspiring Impact — rahastajate toetatud Ühendkuningriigi mõju mõõtmise koostöövõrgustik — avaldab tulemuste maatriksi (Outcomes Matrix), mille täitmist nõuavad nüüd paljud toetustaotlused. Trussell Trusti iga-aastane uuringuprogramm „State of Hunger“, mida tehakse koos Heriot-Watti ülikooliga, on olemas just seepärast, et pakkide arv üksi ei ütle midagi selle kohta, kas inimesed pääsevad toiduga kindlustamatusest.
 
-Kulu tulemuse kohta tähendab midagi alles siis, kui kontrafaktuaal on fikseeritud: „niikuinii“ saavutatud tulemus ei ole tulemus, mille programm ostis. Vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) ja [väljatõrjumine ja omistamine](../nihutamine-ja-omistamine/).
+Kulu tulemuse kohta tähendab midagi alles siis, kui kontrafaktuaal on fikseeritud: „niikuinii“ saavutatud tulemus ei ole tulemus, mille programm ostis. Vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/) ja [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/).
 
 ## Arvutus
 
@@ -22,7 +22,7 @@ kus:
                         mitte „sai toidupaki“)
 ```
 
-Võrrelge [ühikukulude andmebaasidega](../ühikukulu-andmebaasid/) (nt sektoripõhised ühikukulude võrdlusalused), et otsustada, kas antud kulu tulemuse kohta on võrreldavate sekkumiste suhtes hea, keskmine või kehv.
+Võrrelge [ühikukulude andmebaasidega](../ühikukulude-andmebaasid/) (nt sektoripõhised ühikukulude võrdlusalused), et otsustada, kas antud kulu tulemuse kohta on võrreldavate sekkumiste suhtes hea, keskmine või kehv.
 
 ## Läbitöötatud näide
 
@@ -42,7 +42,7 @@ Just £714, mitte £15, on number, mida peaks kasutama rahastaja, kes võrdleb s
 
 ## Seos tarkvaraarendusega
 
-Enamik juhtumihaldussüsteeme on ehitatud väljundite logimiseks, sest väljundid on see, mis toimub tehingu sees (pakk antakse üle, vorm esitatakse). Tulemused toimuvad tavaliselt hiljem, sageli väljaspool süsteemi tavapärast andmekogumise akent, ja nõuavad teadlikku disainiotsust: ehitage järelkontrolli mehhanism (küsitluse käivitaja, taaskontakti töövoog, andmete linkimine) esmaklassilise funktsioonina, mitte aastaaruande jaoks külge poldatud järelmõttena. Sektori toetuste halduse või juhtumihalduse platvorme ehitavad insenerid peaksid käsitlema küsimust „mis on tulemussündmus ja kuidas me seda näeme“ nõuete küsimusena, mis esitatakse enne andmemudeli fikseerimist — tulemusvälja tagantjärele lisamine on palju raskem kui väljundiloenduri lisamine. Vt [tulemused versus väljundid](../tulemused-versus-väljundid/) ja [loogikamudel](../logiline-mudel/) selle kohta, kuidas seda nõuete vestlust üles ehitada, ning [kulu abisaaja kohta](../kulu-abisaaja-kohta/) kiirema ja toorema mõõdiku kohta, mille poole meeskonnad sirutuvad, kui tulemuste jälgimist pole veel ehitatud.
+Enamik juhtumihaldussüsteeme on ehitatud väljundite logimiseks, sest väljundid on see, mis toimub tehingu sees (pakk antakse üle, vorm esitatakse). Tulemused toimuvad tavaliselt hiljem, sageli väljaspool süsteemi tavapärast andmekogumise akent, ja nõuavad teadlikku disainiotsust: ehitage järelkontrolli mehhanism (küsitluse käivitaja, taaskontakti töövoog, andmete linkimine) esmaklassilise funktsioonina, mitte aastaaruande jaoks külge poldatud järelmõttena. Sektori toetuste halduse või juhtumihalduse platvorme ehitavad insenerid peaksid käsitlema küsimust „mis on tulemussündmus ja kuidas me seda näeme“ nõuete küsimusena, mis esitatakse enne andmemudeli fikseerimist — tulemusvälja tagantjärele lisamine on palju raskem kui väljundiloenduri lisamine. Vt [tulemused versus väljundid](../tulemused-versus-väljundid/) ja [loogikamudel](../loogikamudel/) selle kohta, kuidas seda nõuete vestlust üles ehitada, ning [kulu abisaaja kohta](../kulu-abisaaja-kohta/) kiirema ja toorema mõõdiku kohta, mille poole meeskonnad sirutuvad, kui tulemuste jälgimist pole veel ehitatud.
 
 ## Lõksud
 

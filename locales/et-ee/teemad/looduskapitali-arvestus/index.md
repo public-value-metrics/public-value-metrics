@@ -22,11 +22,11 @@ kus:
   T = ajahorisont, mille jooksul vara eeldatavasti teenust pakub
 ```
 
-See on identne nüüdispuhasväärtuse struktuur, mida kasutatakse toodetud kapitali väärtustamiseks või mis tahes avaliku investeeringu hindamiseks [Green Booki hindamise](../green-book-hinnang/) alusel — looduskapitali arvestuse panus on usaldusväärsete füüsiliste koguste ja ühikuväärtuste pakkumine teenustele, mis olid varem hinnastatud nulliga.
+See on identne nüüdispuhasväärtuse struktuur, mida kasutatakse toodetud kapitali väärtustamiseks või mis tahes avaliku investeeringu hindamiseks [Green Booki hindamise](../green-booki-hindamine/) alusel — looduskapitali arvestuse panus on usaldusväärsete füüsiliste koguste ja ühikuväärtuste pakkumine teenustele, mis olid varem hinnastatud nulliga.
 
 ## Läbitöötatud näide
 
-**Linnamets, puhkeväärtus**: 50-hektarisel metsal on hinnanguliselt 80 000 puhkekülastust aastas, igaüks väärtusega £3 külastuse kohta (reisikulu või väljendatud eelistuse meetodil — vt [ilmnenud eelistuse hindamine](../revealed-preference-hindamine/) ja [väljendatud eelistuse hindamine](../stated-preference-hindamine/)). Mets pakub seda teenust eeldatavasti 50 aastat, hinnatuna 3,5 % diskontomääraga.
+**Linnamets, puhkeväärtus**: 50-hektarisel metsal on hinnanguliselt 80 000 puhkekülastust aastas, igaüks väärtusega £3 külastuse kohta (reisikulu või väljendatud eelistuse meetodil — vt [ilmnenud eelistuse hindamine](../ilmnenud-eelistuse-hindamine/) ja [väljendatud eelistuse hindamine](../väljendatud-eelistuse-hindamine/)). Mets pakub seda teenust eeldatavasti 50 aastat, hinnatuna 3,5 % diskontomääraga.
 
 ```
 Aastane puhkeväärtus = 80 000 × £3 = £240 000 aastas
@@ -51,9 +51,9 @@ See on enne üleujutuste leevendamise, elurikkuse või õhukvaliteedi teenuste l
 
 ## Seos tarkvaraarendusega
 
-- Kohalike omavalitsuste ja ametite keskkonna- ja varahaldussüsteemid (pargid, maanteed, veekogud) saavad lisada oma füüsilise vararegistri kõrvale looduskapitali registri, kasutades sama teenusevoog-korda-ühikuväärtus mustrit nagu iga teine organisatsiooni peetav [ühikukulude andmebaas](../ühikukulu-andmebaasid/).
-- Kuna looduskapitali NPV on diskontomäära suhtes tundlik (vt näite annuiteetkordajat), peaks iga seda arvutav tööriist näitama määra ja horisonti nähtavate sisenditena, mitte neid matma — sama läbipaistvuse põhimõte, mida käsitleb teema [põlvkondadevaheline õiglus ja jätkusuutlik diskonteerimine](../põlvkondadevaheline-õiglus-ja-jätkusuutlikkuse-diskonteerimine/).
-- Looduskapitali arvepidamine on üha sagedamini nõutav sisend [Green Booki hindamise](../green-book-hinnang/) äriloogika keskkonnamõju osades; äriloogika tööriistu ehitav tarnemeeskond peaks käsitlema ONS-i arvepidamist ja ENCA ühikuväärtusi integreeritavate võrdlusandmetena, mitte millegi sellisena, mida hindajad iga kord nullist ümber arvutavad.
+- Kohalike omavalitsuste ja ametite keskkonna- ja varahaldussüsteemid (pargid, maanteed, veekogud) saavad lisada oma füüsilise vararegistri kõrvale looduskapitali registri, kasutades sama teenusevoog-korda-ühikuväärtus mustrit nagu iga teine organisatsiooni peetav [ühikukulude andmebaas](../ühikukulude-andmebaasid/).
+- Kuna looduskapitali NPV on diskontomäära suhtes tundlik (vt näite annuiteetkordajat), peaks iga seda arvutav tööriist näitama määra ja horisonti nähtavate sisenditena, mitte neid matma — sama läbipaistvuse põhimõte, mida käsitleb teema [põlvkondadevaheline õiglus ja jätkusuutlik diskonteerimine](../põlvkondadevaheline-õiglus-ja-jätkusuutlik-diskonteerimine/).
+- Looduskapitali arvepidamine on üha sagedamini nõutav sisend [Green Booki hindamise](../green-booki-hindamine/) äriloogika keskkonnamõju osades; äriloogika tööriistu ehitav tarnemeeskond peaks käsitlema ONS-i arvepidamist ja ENCA ühikuväärtusi integreeritavate võrdlusandmetena, mitte millegi sellisena, mida hindajad iga kord nullist ümber arvutavad.
 
 ## Lõksud
 

@@ -52,7 +52,7 @@ Kontrafaktuaalne mõtlemine peaks kujundama seda, kuidas valitsuse ja sotsiaalse
 - Ehitage võrdlusrühma andmete kogumine süsteemi algusest peale sisse — salvestades, kes olid abikõlblikud, kuid ei liitunud, või sobitatud mitteosalejate rühma —, selle asemel et lisada see tagantjärele, kui programm on juba toimunud ja olemas on ainult enne-pärast-andmed.
 - Kui randomiseerimine on teostatav (järkjärguline juurutamine, digiteenus, mis lülitatakse mõnele kasutajale sisse enne teisi), seadistage süsteem säilitama juhuslikku määramist päringuga loetava väljana; järkjärguline juurutamine hävitab oma hindamisväärtuse kogemata, kui määramise järjekorda ei logita.
 - See on [mõjuhindamise meetodite](../mõjuhindamise-meetodid/) alusmeetod ja see eristab neid teemast [mõjuhindamine versus protsessihindamine](../mõjuhindamine-versus-protsessihindamine/), mille viimane küsib, kas programm viidi ellu kavandatud viisil, mitte seda, kas see põhjustas mõju.
-- [Täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ning [väljatõrjumine ja omistamine](../nihutamine-ja-omistamine/) on mõlemad oma olemuselt kontrafaktuaalsed küsimused — surnud kaal on „milline oleks see konkreetne tulemus olnud ilma sekkumiseta“, rakendatuna korrektsiooni, mitte täieliku hindamisdisaini tasandil.
+- [Täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ning [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/) on mõlemad oma olemuselt kontrafaktuaalsed küsimused — surnud kaal on „milline oleks see konkreetne tulemus olnud ilma sekkumiseta“, rakendatuna korrektsiooni, mitte täieliku hindamisdisaini tasandil.
 
 ## Lõksud
 

@@ -66,7 +66,7 @@ Täiendavus ja surnud kaal puudutavad otseselt kõiki, kes ehitavad avalikule v�
 
 - **Brutotulemuste esitamine nii, nagu oleksid need kõik täiendavad.** See on toetuste ja programmide aruandluses kõige levinum mõju mõõtmise viga; enne pealkirjanumbri avaldamist küsige alati: „Kas see oleks juhtunud niikuinii?“
 - **Eeldus, et üks surnud kaalu protsent kehtib kõikjal.** Surnud kaal erineb sektoriti, sihtrühmiti ja kohalike majandusolude järgi väga palju. Kasutage võrdlusrühma või sektoripõhiseid tõendeid, mitte mõne sootuks teise hindamise arvu.
-- **Surnud kaalu ja väljatõrjumise segiajamine.** Surnud kaal puudutab samade osalejate kontrafaktuaalseid tulemusi; väljatõrjumine puudutab mõju teistele inimestele või kohtadele — vt [väljatõrjumine ja omistamine](../nihutamine-ja-omistamine/). Nende kokkusulatamine viib korrektsiooni topeltarvestuse või alaarvestuseni.
+- **Surnud kaalu ja väljatõrjumise segiajamine.** Surnud kaal puudutab samade osalejate kontrafaktuaalseid tulemusi; väljatõrjumine puudutab mõju teistele inimestele või kohtadele — vt [väljatõrjumine ja omistamine](../väljatõrjumine-ja-omistamine/). Nende kokkusulatamine viib korrektsiooni topeltarvestuse või alaarvestuseni.
 - **Osalejate endi hinnang surnud kaalule.** Kui küsida abisaajatelt „Kas see oleks juhtunud ka ilma meie abita?“, tulevad surnud kaalu hinnangud süstemaatiliselt madalad (osalejad kipuvad tunnustama programmi); sõltumatu võrdlusrühm on palju usaldusväärsem.
 
 ## Allikad

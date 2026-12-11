@@ -16,7 +16,7 @@ A valimise alternatiivkulu = parima loobutud alternatiivi B väärtus
 A avalik netoväärtus = väärtus(A) − väärtus(B), mitte väärtus(A) − 0
 ```
 
-Universaalset valemit ei ole, sest loobutud alternatiiv sõltub kontekstist, kuid distsipliin üldistub: tuvastage sama eelarverea realistlik järgmine parim kasutus (mitte idealiseeritud „mitte midagi teha“), väärtustage see samal alusel (võimaluse korral rahaliselt, [sotsiaalse kulu-tulu analüüsi](../sotsiaalse-kulu-kasu-analüüs/) järgi) ja lahutage.
+Universaalset valemit ei ole, sest loobutud alternatiiv sõltub kontekstist, kuid distsipliin üldistub: tuvastage sama eelarverea realistlik järgmine parim kasutus (mitte idealiseeritud „mitte midagi teha“), väärtustage see samal alusel (võimaluse korral rahaliselt, [sotsiaalse kulu-tulu analüüsi](../sotsiaalne-kulu-tulu-analüüs/) järgi) ja lahutage.
 
 ## Läbitöötatud näide
 
@@ -34,7 +34,7 @@ Naiivne äriloogika A jaoks võrdleb £7,2 miljonit kasu £5 miljoni kuluga ja r
 Inseneride võimekus avalikus asutuses on ise piiratud eelarve — sprindi maht, mitte naelad — ja sama distsipliin kehtib otse:
 
 - Nimetage alati võrdlusalus: funktsiooni äriloogika peaks ütlema, mida sama meeskonna nädalad veel tarnida võiksid, mitte ainult selle enda tulu.
-- Käsitlege lauset „meil on vaba inseneri võimekust“ alternatiivkulu analüüsi alguse, mitte lõpuna — vabal võimekusel on ikkagi parim alternatiivne kasutus, isegi kui see kasutus on tehnilise võla tasumine (vt [tehniline võlg kui avaliku väärtuse kulumine](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/)).
+- Käsitlege lauset „meil on vaba inseneri võimekust“ alternatiivkulu analüüsi alguse, mitte lõpuna — vabal võimekusel on ikkagi parim alternatiivne kasutus, isegi kui see kasutus on tehnilise võla tasumine (vt [tehniline võlg kui avaliku väärtuse kulumine](../tehniline-võlg-kui-avaliku-väärtuse-kulumine/)).
 - Siduge see otse teemaga [raha eest saadav väärtus](../raha-eest-saadav-väärtus/): VFM-i „säästlikkuse“ test on ilma ausa alternatiivkulu võrdlusaluseta mõttetu; ja teemaga [viivituse kulu avalikes programmides](../viivituse-kulu-avalikes-programmides/), mis hinnastab sama loobutud alternatiivi loogika ajamõõdet.
 
 ## Lõksud
