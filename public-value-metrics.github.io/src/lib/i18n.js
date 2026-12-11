@@ -3267,6 +3267,8 @@ const TRANSLATIONS = {
 	'bg-001': bg,
 	'bg-bg': bg,
 	'bh-001': bh,
+	'bho-001': bh,
+	'bho-in': bh,
 	'eu-001': eu,
 	'eu-es': eu,
 	'fa-001': fa,

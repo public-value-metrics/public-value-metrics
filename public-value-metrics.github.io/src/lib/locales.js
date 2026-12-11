@@ -79,6 +79,8 @@ export const LOCALE_LABELS = {
 	'bg-001': 'Български',
 	'bg-bg': 'Български - България',
 	'bh-001': 'भोजपुरी',
+	'bho-001': 'भोजपुरी',
+	'bho-in': 'भोजपुरी - भारत',
 	'eu-001': 'Euskara',
 	'eu-es': 'Euskara - Espainia',
 	'fa-001': 'فارسی',

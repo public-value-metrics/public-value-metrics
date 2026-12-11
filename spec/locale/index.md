@@ -10,6 +10,11 @@ The canonical locale is `en-gb-oxendict`. Derived English locales: `en-gb`, `en-
 speaker); the full list with names is the "Locales" section of `README.md`, and the 15 locales of
 `spec/locales-for-global-sharing-with-svelte/locales.tsv` are all present.
 
+## Bhojpuri codes
+
+`bho-001` and `bho-in` use Bhojpuri's own ISO 639-3 code. Their text is copied from `bh-001`
+(the older code, which names the Bihari group), which stays published.
+
 ## Locale directory names
 
 Every directory under `locales/` is named `<language>-<region>`: a lower-case ISO 639 language code,

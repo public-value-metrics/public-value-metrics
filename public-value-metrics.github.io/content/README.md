@@ -94,7 +94,7 @@ New here? Start with [public value](locales/en-gb-oxendict/topics/public-value/)
 
 ## Locales
 
-This book is maintained in 131 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
+This book is maintained in 133 locales, tracked across directories with a [`.locale-peer-id`](https://github.com/SixArm/locale-help) file so translations of the same topic can be found regardless of slug spelling. The English locales (`en-gb-oxendict`, `en-gb`, `en-001`, `en-us`) use the `topics/` directory and English slugs; every other locale translates the `topics/` directory name and each topic's slug into its own language and script (for example `locales/cs-001/témata/veřejná-hodnota/`):
 
 - `en-gb-oxendict` — English (Great Britain, Oxford spelling) — the canonical locale this README links into
 - `en-001` — English (World)
@@ -163,6 +163,8 @@ This book is maintained in 131 locales, tracked across directories with a [`.loc
 - `bg-001` — Български (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
 - `bg-bg` — Български (България) — regional adaptation of `bg-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `bh-001` — भोजपुरी (World) — AI-translated from `en-gb-oxendict`, pending review by a fluent speaker
+- `bho-001` — भोजपुरी (World) — Bhojpuri under its ISO 639-3 code; content-identical to `bh-001`; AI-assisted, pending native review
+- `bho-in` — भोजपुरी (भारत) — content-identical to `bho-001`; AI-assisted, pending native review
 - `cs-cz` — Čeština (Česko) — regional adaptation of `cs-001` (light regional edits; same peer ids); AI-assisted, pending native review
 - `cy-ar` — Cymraeg (Ariannin) — sibling-copy draft of `cy-gb` with codes and URLs rewritten; AI-assisted, pending native review
 - `da-dk` — Dansk (Danmark) — regional adaptation of `da-001` (light regional edits; same peer ids); AI-assisted, pending native review

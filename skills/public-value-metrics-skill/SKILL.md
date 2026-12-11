@@ -5,7 +5,7 @@ description: Answer public value questions and build value-for-money arguments (
 
 # Public value metrics — applying this repo
 
-This is a content repo (64 Markdown topics, 131 locale directories), not software: nothing to install.
+This is a content repo (64 Markdown topics, 133 locale directories), not software: nothing to install.
 Read files directly, or browse the published site (SvelteKit, `public-value-metrics.github.io/`).
 The maintainer-side skill is `public-value-metrics-maintainer-skill`; this one is for using the book.
 
