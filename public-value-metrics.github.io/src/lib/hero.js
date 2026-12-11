@@ -572,6 +572,10 @@ export const HERO = {
  "wuu-cn": {
   "tagline": "为软件工程师准备个公共价值数学、例子搭推理。",
   "translations": "翻译: "
+ },
+ "yue-hk": {
+  "tagline": "專為軟件工程師而設嘅公共價值數學、例子同推理。",
+  "translations": "翻譯："
  }
 };
 
@@ -719,5 +723,6 @@ export const ENDONYMS = {
  "tl-ph": "Filipino (Pilipinas)",
  "sco-001": "Scots",
  "sco-gb": "Scots (Unitit Kinrick)",
- "yue-001": "粵語"
+ "yue-001": "粵語",
+ "yue-hk": "粵語 (香港)"
 };

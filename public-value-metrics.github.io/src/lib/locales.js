@@ -134,6 +134,7 @@ export const LOCALE_LABELS = {
 	'tl-001': 'Filipino',
 	'tl-ph': 'Filipino - Pilipinas',
 	'yue-001': '粵語',
+	'yue-hk': '粵語 - 香港',
 	'cs-cz': 'Čeština - Česko',
 	'da-dk': 'Dansk - Danmark',
 	'el-cy': 'Ελληνικά - Κύπρος',

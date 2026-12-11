@@ -3334,7 +3334,8 @@ const TRANSLATIONS = {
 	'tl-ph': tl,
 	'sco-001': sco,
 	'sco-gb': sco,
-	'yue-001': yue
+	'yue-001': yue,
+	'yue-hk': yue,
 };
 
 /** This locale's UI strings, falling back to English for any missing key. */
