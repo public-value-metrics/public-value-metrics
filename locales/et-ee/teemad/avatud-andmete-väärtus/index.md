@@ -1,80 +1,71 @@
-# Avatud andmete väärtus
+# Avaandmete väärtus
 
-AvatuD andmete väärtus on probleem hindaMaKs, mida valitsuse ja avalik andmestik on väärT, kui selleL ei ole hinda: see ei ole müüdud, nii et ei ole mingit tulu-ridA, kuid sellE avaldamine (ilmaStikuRegistrid, transPordi-ajaKavad, postI-koodiPiirid, firmaRegistrid) demonstratiivSelt genereerib majanDusLikKu ja sotsiaalsEt aktiivsust allaVoolu. SellE hästi väärtuStamine on oluline, sest "see on tasuTA avaldaDa" ja "see on väärtuSetu" on mõlemad valeD, ja tarkvaraInsener, mis otsustaB, kas avada API või dataset, vajab paremaT argumenTi, kui kumbki neST.
+Avaandmete väärtus on probleem hinnata, kui palju valitsuse ja avalikud andmed on väärt, kui neil puudub hind: neid ei müüda, nii et puudub tulurida, kuid nende avaldamine (ilmavaatlused, ühistranspordi sõiduplaanid, postiindeksite piirid, äriregistrid) tekitab tõendatavalt hilisemat majandus- ja sotsiaalset tegevust. Selle hea väärtustamine on oluline, sest nii „avaldamine on tasuta“ kui ka „see on väärtusetu“ on valed, ja tarkvarainsener, kes otsustab, kas avada API või andmestik, vajab paremat argumenti kui kumbki neist.
 
 ## Miks see on oluline
 
-Kõige-tsiteeritumAlt-top-down-hinnang tuleb McKinsey Global Institute'i 2013. aasta raportiST "Open data: Unlocking innovation and performance with liquid information," mis pani avatuD andmeTE potentsiaalsE aastasE väärtuSe üle seitsmE domeenI — haridus, transPort, tarbijaToodeteD, elektriSus, nafta ja gaaS, tervishoid, ja tarbijaFinants — $3 triljoniLt $5 triljoniLe aastaS globAalSelt, läbi mehhanismideST sealhulgas suurenenud transparentsuS, nõudluSe ja pakkuMise tõhuSam sobitamine, ja uuTE toodeteD ja teenustE võimaldamine, ehitatud andmeTE peal. See figuur on stsenaariuMi-hinnang, ei mõõdetuD tulemuS, ja see tsiteeritaKse rutiinselt valeSti, kui oleKs see tulu, mida valitsus saaKs otse fikseerida, samal ajal, kui väärtus largely akkumuleerub kolmandaTeLe osapoolteLe — ettevõtteTeLe, teadlasteLe, kodanikuTeLe — mis andmeid kasutavaD, mis on täpselt pointI selleGa, mida avada, ei müüa. Ühendkuningriigi Open Data Institute, kaasAsutatuD Sir Tim Berners-Lee'i ja Sir Nigel Shadbolt'i poolt 2012, on sellest ajaST ehitanud kogumi granulaarSemaiST, bottom-up-juhtumiUuringuTeST — sektor sektori järGi, dataset dataseti järGi — mis on palju kasulikuMaD rigile äriJuhtumiLe, kui McKinsey-pealKirja-numbEr, sest need näitavaD väärtuSE-loomisE mehhanismi, ei ainult selle aggregeeritud suurust.
+Enim tsiteeritud ülalt-alla hinnang pärineb McKinsey Global Institute'i 2013. aasta aruandest „Open data: Unlocking innovation and performance with liquid information“, mis hindas avaandmete potentsiaalseks aastaseks väärtuseks seitsmes valdkonnas — haridus, transport, tarbekaubad, elekter, nafta ja gaas, tervishoid ning tarbijarahandus — globaalselt $3–5 triljonit aastas, selliste mehhanismide kaudu nagu suurem läbipaistvus, pakkumise ja nõudluse tõhusam sobitamine ning andmetele ehitatud uute toodete ja teenuste võimaldamine. See arv on stsenaariumihinnang, mitte mõõdetud tulemus, ja seda tsiteeritakse rutiinselt valesti, nagu oleks see tulu, mida valitsus saaks otse kätte saada, kuigi väärtus koguneb peamiselt andmeid kasutavatele kolmandatele osapooltele — ettevõtetele, teadlastele, kodanikele —, mis ongi andmete avamise, mitte müümise mõte. Ühendkuningriigi Open Data Institute, mille asutasid 2012. aastal Sir Tim Berners-Lee ja Sir Nigel Shadbolt, on sestpeale koostanud hulga detailsemaid, alt-üles juhtumiuuringuid — sektori ja andmestiku kaupa —, mis on päris äriloogika jaoks palju kasulikumad kui McKinsey pealkirjanumber, sest need näitavad väärtuse loomise mehhanismi, mitte ainult selle koondsuurust.
 
 ## Arvutus
 
-AvatuD andmeteL ei ole turuHinda, nii et väärtuStamise-meetodid substitueerivad üheKs; kolm lähenemist korDuvaD, ja mitte ükS ei ole piisav üksi:
+Avaandmetel puudub turuhind, nii et väärtustamismeetodid asendavad seda; korduvad kolm lähenemist, millest ükski ei piisa üksi:
 
 ```
-1. VälditUD-kulu-/aseNdamiSKulu-meetod:
-   väärtus ≈ mida kasutajad oleKsid maksnuD, et toota või
-   litsentseerida ekvivalentNe andmestik iseeneST — alumine
-   piir, ignoreerib väärtust, mis on looduD kasutusteST,
-   mida originaalne tootja mitte kunagi ei ennustanuD
+1. Välditud kulu / asenduskulu meetod:
+   väärtus ≈ see, mida kasutajad oleksid maksnud samaväärsete andmete
+   ise tootmise või litsentsimise eest — alampiir, eirab väärtust,
+   mille loovad kasutusviisid, mida algne tootja ei osanud oodata
 
-2. TuruAnaloogiA-/allaVoolu-aktiivsuSe-meetod:
-   väärtus ≈ tulu või säästud, mis on genereeritud
-   ettevõtteTe/teenusteST, mis on ehitatud andmeTE peal
-   (nt satNav-rakendused ehitatud avatuD kaardiStuSe- ja
-   liikluSe-andmeTe peal) — fikseerib reaalSe majanDusLiku
-   aktiivsuse, kuid on raske omistada rigilT andmeTe-
-   avaldamiSeLe iseeneST (vaata täiendavus-ja-surnud-kaal)
+2. Turuanaloogi / hilisema tegevuse meetod:
+   väärtus ≈ andmetele ehitatud ettevõtete/teenuste teenitud tulu või
+   sääst (nt avatud kaardi- ja liiklusandmetele ehitatud navigatsiooni-
+   rakendused) — tabab päris majandustegevust, kuid seda on raske
+   puhtalt omistada andmete avaldamisele endale (vt additionality-and-deadweight)
 
-3. KontingentSe/stated-preference-meetod:
-   väärtus ≈ mida kasutajad ütlevad, et maksaKsiD, või aeg,
-   mida see ütlevad sääsTab neid — vaata stated-preference-
-   hindamine generiLise meetodi ja selle kallutatuSte jaoks
+3. Tingimusliku / väljendatud eelistuse meetod:
+   väärtus ≈ see, mida kasutajad ütlevad, et maksaksid, või aeg, mida
+   see nende sõnul säästab — vt stated-preference-valuation üldise
+   meetodi ja selle kallutatuste kohta
 
-Mitte ükS neST ei toodA figuuri nii puhast kui turuHind;
-kaitstaVad avatuD-andmete-äriJuhtumid trianguleerivaD üle
-kahE või rohkema, ja on selgeSõnalised selle kohta, millinE
-mehhanism teeb tööd.
+Ükski neist ei anna nii puhast arvu kui turuhind; usaldusväärsed
+avaandmete äriloogikad trianguleerivad kahe või enama vahel ja
+ütlevad selgelt, milline mehhanism tööd teeb.
 ```
 
 ## Läbitöötatud näide
 
-**IllustratiivnE rahVusLik kardiStuSe-/aadressi-andmestiku-avaldamine** (metodoloogia ODI-stiiL-juhtumiUuringuTe järGi, figuUrid illustratiivseD skaalaLe, mida sellised uuringud tüüpiliselt leiavaD):
+**Illustratiivne riiklike kaardi-/aadressiandmete avaldamine** (metoodika ODI-stiilis juhtumiuuringute järgi, arvud illustreerivad suurusjärku, mida sellised uuringud tavaliselt leiavad):
 
 ```
-VälditUD-kulu-hinnang:
-  Ettevõtted, mis muidu litsentseeriKsiD ekvivalentsE aadressi-
-  sobitamiSe-andmestiku kommertsLiKult, hinnanguliseL
-  keskmiseL litsentsI-kuluL £4000/aastas, üle hinnanguliseL
-  15 000 VKE'L, mis nüüD kasutab tasuTA avatuD andmestikKu
-  = 15 000 × £4000 = £60 000 000/aastas üksi vÄlditud
-  litsentseerimiSE-kuluS
+Välditud kulu hinnang:
+  Ettevõtted, kes litsentsiksid muidu samaväärseid aadressisobitusandmeid
+  kommertslikult, hinnangulise keskmise litsentsikuluga £4000 aastas,
+  hinnanguliselt 15 000 VKE peale, kes kasutavad nüüd tasuta avaandmestikku
+  = 15 000 × £4000 = £60 000 000 aastas ainuüksi välditud litsentsikulu
 
-AllaVoolu-aktiivsuSe-hinnang (spekulatiivseM, vajab
-kontrafaktuaali):
-  Uued tarne-ruuTimiSe- ja logistikaToOded, mis on ehitatud
-  avatuD andmeTe peal, mis ei eksisteeriKs, või oleKsid
-  materiaalSelt halvemaD, selleTa — vajab võrdlust vastu
-  kontrafaktuaaliLe, kus andmed jäävaD suletuD või
-  kommertsLiKult litsentseeritud (kontrafaktuaalne-analüüs),
-  sest osa sellest aktiivsuseST juhtuKs niikuinii tasuLiseL
-  andmeL kõrgeMA hinnaGa, mis on surnud kaal "väärtus looduD
-  avamiseSt"-mõtteS
+Hilisema tegevuse hinnang (spekulatiivsem, vajab kontrafaktuaali):
+  Uued kättetoimetamise marsruutimise ja logistikatooted, mis on ehitatud
+  avaandmetele ja mida ilma nendeta ei oleks või mis oleksid oluliselt
+  halvemad — nõuab võrdlust kontrafaktuaaliga, kus andmed jäävad suletuks
+  või kommertslikult litsentsituks (counterfactual-analysis), sest osa
+  sellest tegevusest toimuks niikuinii tasulistel andmetel kõrgema hinnaga,
+  mis on „avamisega loodud väärtuse“ mõttes surnud kaal
 
-KaitstAv äriJuhtum raporteerib väldituD-kulu-figuuri kindlaKs
-alumiSeKs piiriKs, ja käsitleb allaVoolu-aktiivsuSe-figuuri
-ülemisE-piiri-stsenaariumiNa, ei faktiNa.
+Kaitstav äriloogika raporteerib välditud kulu arvu kindla alampiirina
+ja käsitleb hilisema tegevuse arvu ülempiiri stsenaariumina, mitte
+faktina.
 ```
 
 ## Seos tarkvaraarendusega
 
-InseneriDeLe on praktiline avatuD-andmete-väärtuSe-küsimuS tavaliselt kitSAm, kui rahVusLikuD pealKirja-figuurid: avaD see spetsiifiline API või dataset (selle asemel, et hoida sedA partneriLepingu taga) suurendaB taaskasutuSt piisavalt, õigustaMaKs jooksvat kulu selle dokumenteerimiSeKs, versioneerimiSeKs, ja toeTamiSeKs avalikKu interfeiSiNa? See hooLdusE-kulu on reaalne ja on vaste [valitsus-kui-platVormi](../valitsus-kui-platvorm/) ehita-üks-korD-taaskasuta-sageli-ekonoomikaLe — kaks teemat on lähedased nõbUd, üks jagatuD koodiST ja infrastruktuuriST, teine jagatuD andmeteST. Mistahes avatuD-andmete-väärtuSe-väide peaks olema kontrollitud vastu [täiendavuse ja surnud kaalu](../täiendavus-ja-surnud-kaal/), enne kui see läheb äriJuhtumiSSE: aktiivsuS, mis oleKs juhtunud niikuinii, kommertsLiKult litsentseeritud andmeL, ei ole väärtus, millE *avamine* lõiS.
+Inseneride jaoks on praktiline avaandmete väärtuse küsimus tavaliselt kitsam kui riiklikud pealkirjanumbrid: kas selle konkreetse API või andmestiku avamine (selle asemel, et hoida seda partnerluslepingu taga) suurendab taaskasutust piisavalt, et õigustada selle avaliku liidesena dokumenteerimise, versioonimise ja toetamise jooksvat kulu? See hoolduskulu on päris ja on vaste [valitsus kui platvorm](../valitsus-kui-platvorm/) teema „ehita üks kord, taaskasuta sageli“ ökonoomikale — need kaks teemat on lähedased sugulased, üks jagatud koodi ja taristu, teine jagatud andmete kohta. Iga avaandmete väärtuse väidet tuleks enne äriloogikasse panemist kontrollida teema [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) järgi: tegevus, mis oleks toimunud niikuinii kommertslikult litsentsitud andmetel, ei ole väärtus, mille lõi *avamine*.
 
 ## Lõksud
 
-- **McKinsey-$3-5-triljoni-figuuri tsiteerimine britI-spetsiifiliseKs või sellE dataseti osaKs.** See on globAalne, seitsmE-sektori-stsenaariumI-hinnang 2013-St — selle kasutamine täpseKs multiplikaatoriKs üksikuLe rahVusLikuLe dataseTile misRepresenteerib, mis number on.
-- **Puudub kontrafaktuaal.** Krediidi nõuDmine kõigi allaVoolu-majanDusLiku-aktiivsuSe jaoks, mis on ehitatud avatuD andmeTe peal, küsimaTa, kui palju sellest oleKs juhtunud niikuinii tasuLiSel või litsentseeritud andmeL kõrgeMA hinnaGa (vaata [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)).
-- **ProduktSiooni-kulu segiAjamine looDud väärtuSeGa.** Dataset, mis oli kuluKaS kogudA, ei ole automaatSelt väärtuSliK avaldaDa, ja odav üks ei ole automaatSelt madalA-väärtuSeGa — väärtus järgib allaVoolu-kasutuSt, ei üleVoolu-kulu.
-- **"AvatuD"-oleku jooksvA hooLdusE-kulu ignoreerimine.** Ühekordse CSV-eksTrakti avaldamine ei ole sama kohustuS, kui dokumenteeritud, versioneeritud, toeTatuD avatuD API käiTamine; viimaSe alaRahastamine pärast lancEeriMiS-teadeTt on levinud ebaõnnestumisMuster.
+- **McKinsey $3–5 triljoni arvu tsiteerimine Ühendkuningriigi-spetsiifilisena või selle andmestiku osana**: see on 2013. aasta globaalne seitsme sektori stsenaariumihinnang — selle kasutamine täpse kordajana ühe riikliku andmestiku jaoks esitab arvu olemust valesti.
+- **Kontrafaktuaali puudumine**: au võtmine kogu avaandmetele ehitatud hilisema majandustegevuse eest, küsimata, kui suur osa sellest oleks toimunud niikuinii tasulistel või litsentsitud andmetel kõrgema hinnaga (vt [täiendavus ja surnud kaal](../täiendavus-ja-surnud-kaal/) ja [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)).
+- **Tootmiskulu ja loodud väärtuse segiajamine**: andmestik, mille kogumine oli kallis, ei ole avaldamiseks automaatselt väärtuslik, ja odav ei ole automaatselt madala väärtusega — väärtus järgib hilisemat kasutust, mitte varasemat kulu.
+- **„Avatuse“ jooksva hoolduskulu eiramine**: ühekordse CSV-väljavõtte avaldamine ei ole sama kohustus kui dokumenteeritud, versioonitud ja toetatud avatud API käitamine — viimase alarahastamine pärast käivitamisteadet on levinud ebaõnnestumise viis.
 
 ## Allikad
 

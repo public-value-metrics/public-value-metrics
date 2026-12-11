@@ -1,84 +1,74 @@
-# Multikriteeriumi otsuste analüüs (MCDA)
+# Mitmekriteeriumiline otsuseanalüüs (MCDA)
 
-MCDA skoorib ja kaalub variante vastu mitmele distinktSeLe, kaalutuD kriteeriumiLe korraga, tootaDES rangjastatud võrdluse sundimata iga kriteeriumi ühte raha- või naturaalühikuLiseSSE skaalasSE. See on hindamisMeetod otsuste jaoks, kus olulised tulemused tõepoolest ei saa redutseeruda ühte numbriKs.
+MCDA hindab ja kaalub variante korraga mitme eraldi, kaalutud kriteeriumi alusel, andes järjestatud võrdluse, ilma et iga kriteerium tuleks suruda ühele rahalisele või loomuliku ühiku skaalale. See on hindamismeetod otsuste jaoks, kus olulisi tulemusi ei saa tõesti üheks numbriks taandada.
 
 ## Miks see on oluline
 
-Green Book selgeSõnaliselt sanktsioneerib MCDA (selle Box 2 juhtumiUuring-lisA ja Lisa A käsitlevad seda mõlemad otse) hindamisteL, kus kasud on "tõepoolest mõõtmatuD" — kus kõige konverteerimine rahaKs [sotsiaalse kulu-kasu-analüüsi](../sotsiaalse-kulu-kasu-analüüs/) kaudu, või ühte tulemuSeKs [kuluefektiivsuse-analüüsi](../kuluefektiivsuse-analüüs-valitsuses/) kaudu, misRepreseteeriks otsust, selle selgitamiSe asemel (<https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>). Uue vangla asukohaValik, näiteks, kaalub kapitaliKulu kogukonnaMõju, transPordiÜhendatuSE, keskkonnaEfektI, ja personaliLe-värbatavuSE vastu — kriteeriumid, mis ei jaga ühist ühikut ja kus ühise ühiku (tüüpiliselt raha) sundimine salakAubaks väärtusHinnanguga suhtelisest olulisuseSt, ütleme, keskkonnaMõju versus kulu, riietatud objektiivse aritmeetikaNa.
+Green Book lubab MCDA-d selgesõnaliselt (seda käsitlevad otse nii selle 2. kasti juhtumiuuringute lisa kui ka lisa A) hindamistes, kus kasud on „tõeliselt võrreldamatud“ — kus kõige teisendamine rahaks [sotsiaalse kulu-tulu analüüsi](../sotsiaalse-kulu-kasu-analüüs/) kaudu või üheks tulemuseks [kulutõhususe analüüsi](../kuluefektiivsuse-analüüs-valitsuses/) kaudu esitaks otsuse pigem valesti, kui teeks selle selgemaks (<https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>). Näiteks uue vangla asukoha valik kaalub kapitalikulu kogukonnamõju, transpordiühenduste, keskkonnamõju ja töötajate värvatavuse vastu — kriteeriumid, millel puudub ühine ühik ja kus ühise ühiku (tavaliselt raha) pealesurumine smuugeldaks sisse väärtusotsuse näiteks keskkonnamõju ja kulu suhtelise tähtsuse kohta, riietatuna objektiivseks aritmeetikaks.
 
-MCDA ausus on ka selle peamine vulnerabilitet: sest kaalud määratakse selle poolt, kes hindamist juhib (või paneeliGa), on meetod seaduspärane vaid niivõrd, kuivõrd kaalumisProtsess. Green Booki juhend on selgeSõnaline, et kriteeriumid ja kaalud peavad olema kokkuLepitud ja avaldatud *enne* variantide skoorimist, täpselt selleKs, et vältida retsensenti, kes töötab tagasi eelistatuD variandiLt kaaludeNi, mis selle õigustaVad.
+MCDA ausus on ühtlasi selle peamine nõrkus: kuna kaalud määrab see, kes hindamist läbi viib (või komisjon), on meetod ainult nii legitiimne kui kaalumisprotsess. Green Booki juhised ütlevad selgesõnaliselt, et kriteeriumid ja kaalud tuleb kokku leppida ja avaldada *enne* variantide hindamist, just selleks, et vältida hindaja tagurpidi töötamist eelistatud variandist kaaludeni, mis seda õigustavad.
 
 ## Arvutus
 
 ```
-Igale variandiLe i ja kriteeriumiLe j:
-  Skoor_ij   = variandi sooritus selle kriteeriumi vastu
-               (sageli 0-100 või 1-10, tõendiTest, eksperdi-
-               hinnanguSt, või sidusgrupi-skoorimiSeSt)
-  Kaal_j     = kriteeriumi j suhteline olulisus, kaalud
-               liituvad 1-ks (või 100-ks)
+Iga variandi i ja kriteeriumi j jaoks:
+  Skoor_ij   = variandi tulemuslikkus selle kriteeriumi järgi (sageli 0–100
+               või 1–10, tõenditest, ekspertarvamusest või huvirühmade hindamisest)
+  Kaal_j     = kriteeriumi j suhteline tähtsus, kaalude summa on 1 (või 100)
 
-Variandi i kaalutud skoor = Σ_j (Skoor_ij × Kaal_j)
+Variandi i kaalutud skoor = Σ_j (skoor_ij × kaal_j)
 
-Protseduur:
-1. Lepi kriteeriumiSte sett ja kaalud kokku ENNE mistahes
-   variandi skoorimist (swing-kaalumine või paariviiSiLine
-   võrdlus, nt AHP, on levinud elitsitatsiooniMeetodid).
-2. Skoori iga variant iga kriteeriumi vastu ühiseL skaalaL,
-   tõendiSt, kus võimalik.
-3. Arvuta kaalutud summad; rangjasta variandid.
-4. TundlikkuseTesti kaalud: püsib rangjastus usutava
-   erimeeleSuse ees selle kohta, kui palju iga kriteerium
-   peaks loema?
+Kord:
+1. Leppige kriteeriumide kogum ja kaalud kokku ENNE ühegi variandi hindamist
+   (levinud väljaselgitamise meetodid on kõikumiskaalumine (swing weighting)
+   või paarikaupa võrdlus, nt AHP).
+2. Hinnake iga varianti iga kriteeriumi järgi ühisel skaalal, võimaluse
+   korral tõendite põhjal.
+3. Arvutage kaalutud summad; järjestage variandid.
+4. Testige kaalude tundlikkust: kas järjestus peab vastu usutavale
+   lahkarvamusele selle kohta, kui palju iga kriteerium peaks loeme?
 ```
 
-MCDA ei tooda kaitstavat absoluutset väärtust nii, kui SCBA neto-tänapäeva-väärtus — see toodab ainult rangjastuse, mis on tingimuSlik kokkuLepituD kaalude suhtes. See on omadus, kui otsus on tõepoolest mõõtmatute kaupade vahetamiseSt, ja vastutus, kui kasutatakse raskeMa monetiseerimiSe-töö vältimiSeKs, kus monetiseerimine oli tegelikult võimalik.
+MCDA ei anna kaitstavat absoluutväärtust, nagu annab sotsiaalse kulu-tulu analüüsi nüüdispuhasväärtus — see annab ainult kokkulepitud kaaludest sõltuva järjestuse. See on eelis, kui otsus puudutab tõesti võrreldamatute hüvede vahel valimist, ja puudus, kui seda kasutatakse rahalise väärtustamise raskema töö vältimiseks seal, kus rahaline väärtustamine oli tegelikult võimalik.
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus**: linnavalitsus, mis valib asukohta uuele leibkonnaJäätmete ümberTöötlemisKeskuseLe, skoorib kolm asukohta vastu neljale kriteeriumiLe, kaalutuNa tvär-osakondliku paneeli poolt enne mistahes asukoha-külastust:
+**Kohalik omavalitsus**: uue olmejäätmete ringlussevõtukeskuse asukohta valiv nõukogu hindab kolme kohta nelja kriteeriumi järgi, mille kaalud määras osakondadeülene komisjon enne ühtegi kohakülastust:
 
 ```
-Kriteeriumid (kaal):     Kapitaliu kulu (30%)  Transport-
-                         ühendatus (25%)
-                         KogukonnaMõju (25%)  KeskkonnaMõju
-                         (20%)
+Kriteeriumid (kaal):       Kapitalikulu (30 %)  Transpordiühendus (25 %)
+                           Kogukonnamõju (25 %)  Keskkonnamõju (20 %)
 
-Asukohta skoorid (0-100, kõrgem = parem):
-Asukoht A: kulu 80, ühendus 60, kogukond 40, keskkond 70
-Asukoht B: kulu 60, ühendus 90, kogukond 70, keskkond 50
-Asukoht C: kulu 90, ühendus 50, kogukond 80, keskkond 60
+Kohtade skoorid (0–100, suurem = parem):
+Koht A: kulu 80, ühendus 60, kogukond 40, keskkond 70
+Koht B: kulu 60, ühendus 90, kogukond 70, keskkond 50
+Koht C: kulu 90, ühendus 50, kogukond 80, keskkond 60
 
 Kaalutud summad:
-Asukoht A = 80(.30) + 60(.25) + 40(.25) + 70(.20)
-          = 24+15+10+14 = 63
-Asukoht B = 60(.30) + 90(.25) + 70(.25) + 50(.20)
-          = 18+22,5+17,5+10 = 68
-Asukoht C = 90(.30) + 50(.25) + 80(.25) + 60(.20)
-          = 27+12,5+20+12 = 71,5
+Koht A = 80(0,30) + 60(0,25) + 40(0,25) + 70(0,20) = 24 + 15 + 10 + 14 = 63
+Koht B = 60(0,30) + 90(0,25) + 70(0,25) + 50(0,20) = 18 + 22,5 + 17,5 + 10 = 68
+Koht C = 90(0,30) + 50(0,25) + 80(0,25) + 60(0,20) = 27 + 12,5 + 20 + 12 = 71,5
 ```
 
-Asukoht C rangjastub kõrgeiMalt. TundlikkuseKäivitus, mis nihutab kogukonnaMõju kaalu 25 %-lt 35 %-le (võtaDES 10 punkti kapitaliKuluSt), muudab Asukoha C summa 71,5 − 3 + 8 = 76,5 ja Asukoha B 68 − 6 + 7 = 69-ks — Asukoht C juhib ikka, nii et rangjastus on robustSe selle usutava kaalumis-erimeeleSuse ees, mis on täpselt kontroll, mida Green Book ootab raporteeritavaKs.
+Koht C on järjestuses kõrgeim. Tundlikkusarvutus, mis nihutab kogukonnamõju kaalu 25 %-lt 35 %-le (võttes 10 punkti kapitalikulult), muudab koha C summaks 71,5 − 3 + 8 = 76,5 ja koha B summaks 68 − 6 + 7 = 69 — koht C on endiselt eespool, nii et järjestus peab vastu sellele usutavale lahkarvamusele kaalumises, ja just sellise kontrolli raporteerimist Green Book ootab.
 
-**Heategevusorganisatsioon**: toetust-andev fond, mis valib võlanõustamise-teenuse, toidupanga-võrgustiku, ja finantsKirjaOskuse-programmi rahastamise vahel, kasutab MCDA, mitte SROI-d (vaata [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/)) täpselt sellepärast, et usaldusMehed on heas usus erimeeleL selle kohta, kas kriisiAbi või ennetus peaks kaaluma rohkem — MCDA laseb neil kokkuLeppida erimeeleSuse *kuju* (kaalu-vahemiku), mitte teeselda, et üks SROI-suhe seda lahendab.
+**Heategevusorganisatsioon**: toetusi jagav sihtasutus, mis valib võlanõustamisteenuse, toidupankade võrgustiku ja finantskirjaoskuse programmi rahastamise vahel, kasutab SROI asemel MCDA-d (vt [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/)) just seepärast, et usaldusisikud on heas usus eri meelt selles, kas kriisiabi või ennetus peaks rohkem kaaluma — MCDA laseb neil kokku leppida lahkarvamuse *kujus* (kaalude vahemik), selle asemel et teeselda, et üks SROI suhtarv selle lahendab.
 
 ## Seos tarkvaraarendusega
 
-MCDA on loomulik riist tarnija- ja arhitektuuri-valikuKs, kui kriteeriumid tõepoolest konfliktivad — pilve-majutatuD ja kohapealse juhtumiHaldusSüsteemi vahel valimine kaalub kulu, andmeSuveräänsuse-riski, kättesaadavuse, ja tarneKiiruse viisidel, mis ei redutseeru ühte numbriKs. InseneriJuhid peaksid nõudma, et kaalumine toimub enne variantide skoorimist, täpselt nagu Green Book nõuab, sest kaalumisHarjutus, mis toimub pärast shortListi näGemist, triivib usaldusVäärselt variandiLe, mida ruum juba soosiS. Vaata [ehitA versus ostA valitsuses](../ehita-versus-osta-valitsuses/) levinud MCDA-rakenduse jaoks, ja [avaliku väärtuse scorecard](../avaliku-väärtuse-scorecard/) seotud struktureeritud-skoorimisE riista jaoks, mida kasutatakse pärast-otsust, mitte enne-otsust.
+MCDA on loomulik tööriist tarnija ja arhitektuuri valikuks, kui kriteeriumid on tõeliselt vastuolus — pilves ja kohapeal majutatud juhtumihaldussüsteemi vahel valimine kaalub kulu, andmesuveräänsuse riski, ligipääsetavust ja tarnekiirust viisil, mida ei saa taandada üheks numbriks. Inseneride juhid peaksid nõudma, et kaalumine toimuks enne variantide hindamist, täpselt nagu Green Book nõuab, sest pärast lühinimekirja nägemist tehtud kaalumisharjutus triivib usaldusväärselt selle variandi poole, mida ruum juba eelistas. Vt [ehitada või osta valitsuses](../ehita-versus-osta-valitsuses/) levinud MCDA rakenduse kohta ja [avaliku väärtuse tulemuskaart](../avaliku-väärtuse-scorecard/) seotud struktureeritud hindamistööriista kohta, mida kasutatakse pärast otsust, mitte enne seda.
 
 ## Lõksud
 
-- **Kaalude seadmine pärast variantide näGemist.** See on üks levinuM viis, kuidas MCDA-ga manipuleeritakse, sihilikult või mitte; avalda kaalud enne skoorimist, ja registreeri, kes need seadis.
-- **Kaalutud summa käsitlemine kõvA numbriNa.** 71,5 versus 68 skoor ei ole statistiLiselt oluline erinevus, kui tundlikkuseAnalüüs ei kinnita rangjastuse stabiilsust; raporteeri vahemikke, mitte vale täpsust.
-- **MCDA kasutamine monetiseerimiSe vältimiSeKs, mis oli tegelikult teostatav.** Kui enamik kriteeriumidest sai usutavalt hinnastada, kaotab vaikimisi-MCDA SCBA asemel informatsiooni, mida hindamine oleks saanud kasutada.
-- **Ühe domineeriva sidusgrupi lubamine seada kõik kaalud üksi.** Green Booki hea praktika eeldab kaalude elitsitatsiooni esindusLikuLt paneeLiLt, mitte sponsoriLt direktoriLt, et vältida hindamist, mis lihtsalt taasTuletab, mida see inimene juba tahtiS.
+- **Kaalude määramine pärast variantide nägemist.** See on MCDA-ga manipuleerimise kõige levinum viis, olgu tahtlikult või mitte; avaldage kaalud enne hindamist ja salvestage, kes need määras.
+- **Kaalutud summa käsitlemine kõva numbrina.** Skoor 71,5 versus 68 ei ole statistiliselt tähenduslik vahe, kui tundlikkusanalüüs ei kinnita järjestuse stabiilsust; raporteerige vahemikke, mitte näilist täpsust.
+- **MCDA kasutamine rahalise väärtustamise vältimiseks, mis oli tegelikult teostatav.** Kui enamikku kriteeriume saaks usaldusväärselt hinnastada, heidab vaikimisi MCDA valimine [sotsiaalse kulu-tulu analüüsi](../sotsiaalse-kulu-kasu-analüüs/) asemel kõrvale teabe, mida hindamine oleks saanud kasutada.
+- **Ühe domineeriva huvirühma lubamine määrata kõik kaalud üksi.** Green Booki hea tava ootab, et kaalud selgitataks välja esindusliku komisjoni, mitte toetava direktori käest, et hindamine ei tuletaks lihtsalt uuesti seda, mida see inimene juba tahtis.
 
 ## Allikad
 
-- HM Treasury. "The Green Book: appraisal and evaluation in central government." 2022, Annex A
-  (multi-criteria decision analysis) and Box 2 case studies.
+- HM Treasury. "The Green Book: appraisal and evaluation in central government." 2022, Annex A (multi-criteria decision analysis) and Box 2 case studies.
   <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
 - Department for Communities and Local Government. "Multi-criteria analysis: a manual." 2009.
   <https://www.gov.uk/government/publications/multi-criteria-analysis-a-manual>
-- Belton V, Stewart TJ. "Multiple Criteria Decision Analysis: An Integrated Approach." Kluwer,
-  2002.
+- Belton V, Stewart TJ. "Multiple Criteria Decision Analysis: An Integrated Approach." Kluwer, 2002.

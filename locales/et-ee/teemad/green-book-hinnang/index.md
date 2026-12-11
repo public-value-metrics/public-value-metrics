@@ -1,68 +1,62 @@
-# Green Book hinnang (viie-juhtumi mudel)
+# Green Booki hindamine (viie juhtumi mudel)
 
-Green Book on HM Treasury kohustuslik juhend Ühendkuningriigi valitsuse kulutusEttepanekute hindamiseks ja evalueerimiseks. Selle kesksed riist, viie-juhtumi mudel, sunnib äriJuhtumit vastama viiele eraldi küsimusele — kas see on hea idee, kas see annab väärtuse, kas see saab hankida, kas see on taskukohane, ja kas see saab tarnida — mitte lõpetades kõike ühes numbris, mida minister saab lehvitades läbi lasta.
+Green Book on HM Treasury kohustuslik juhend Ühendkuningriigi valitsuse kuluettepanekute hindamiseks ja evalveerimiseks. Selle keskne tööriist, viie juhtumi mudel, sunnib äriloogikat vastama viiele eraldi küsimusele — kas see on hea mõte, kas see annab väärtust, kas seda saab hankida, kas seda saab endale lubada ja kas seda saab ellu viia —, selle asemel et suruda kõik kokku üheks numbriks, mille minister saab lihtsalt läbi lasta.
 
 ## Miks see on oluline
 
-Iga Ühendkuningriigi keskvalitsuse kulutusEttepanek üle osakondlike volitatuD piiride peab läbima Green Booki hinnangu enne rahastamise vabastamist, ja HM Treasury Green Book Review 2020 (avaldatud pärast kriitikat, et protsess oli kallutatud vaesemate regioonide vastu, vaata <https://www.gov.uk/government/publications/green-book-review-2020-findings-and-response>) tihendas nõuet, et variante võrreldaks tõelise "do minimum" baasJoonega ja et strateegiline sobivus näidataks enne kui value for money üldse hinnatakse. Viie-juhtumi mudel ise eelneb Green Bookile — see pärineb Office of Government Commerce'ist standardse äriJuhtumi struktuuriNa — kuid 2022. aasta Green Book väljaanne manustab selle kohustuslikuKs vormiKs igale äriJuhtumile, mis taotleb Treasury kinnitust: <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>.
+Iga Ühendkuningriigi keskvalitsuse kuluettepanek, mis ületab ministeeriumi delegeeritud piirmäärad, peab enne rahastuse vabastamist läbima Green Booki hindamise, ja HM Treasury Green Book Review 2020 (avaldatud pärast kriitikat, et protsess oli vaesemate piirkondade suhtes kallutatud, vt <https://www.gov.uk/government/publications/green-book-review-2020-findings-and-response>) karmistas nõuet, et variante võrreldaks tõelise „minimaalse tegevuse“ (do minimum) lähtealusega ning et strateegiline sobivus oleks tõendatud enne, kui raha eest saadavat väärtust üldse hinnatakse. Viie juhtumi mudel ise on Green Bookist vanem — see sai alguse Office of Government Commerce'ist standardse äriloogika struktuurina —, kuid 2022. aasta Green Booki väljaanne sätestab selle kohustusliku kujuna igale äriloogikale, mis taotleb Treasury heakskiitu: <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>.
 
-Juhtumi viieks jagamise mõte on, et ettepanek võib ebaõnnestuda igal dimensioonil sõltumata teistest. Strateegiliselt mõistlik, kuluefektiivne IT-ümberplatVormimine võib siiski ebaõnnestuda kommertsJuhtumi puhul, kui ainult üks tarnija saab seda tarnida (luues üksik-pakkumise-riski), või ebaõnnestuda juhtimisJuhtumi puhul, kui osakonnal ei ole kogemust sellise suurusega programmide tarnimisel. Üks "value for money" skoor peidab täpselt sellist ebaõnnestumisMustrit.
+Juhtumi viieks jagamise mõte on, et ettepanek võib kukkuda läbi mis tahes ühes mõõtmes, olenemata teistest. Strateegiliselt põhjendatud ja kulutõhus IT-platvormi vahetus võib ikkagi kukkuda läbi kommertsjuhtumis, kui seda suudab tarnida ainult üks tarnija (tekitades ainupakkumise riski), või juhtimisjuhtumis, kui ministeeriumil puudub sellise suurusega programmide elluviimise kogemus. Üks „raha eest saadava väärtuse“ hinne peidab just sellise ebaõnnestumise viisi.
 
 ## Arvutus
 
-Viie-juhtumi mudel on struktuur, mitte formula, kuid igal juhtumil on oma kvantitatiivne või tõenduslik test:
+Viie juhtumi mudel on struktuur, mitte valem, kuid igal juhtumil on oma kvantitatiivne või tõenduslik test:
 
 ```
-1. StrateegiLinE juhtum
-   Tõend kulutusEesmärgist, mis on ühendatud organisat-
-   siooniLise strateegiaGa.
-   Test: on muutuseJuhtum üldse olemas? ("ei tee midagi"
-   on alati valik.)
+1. Strateegiline juhtum
+   Tõendid organisatsiooni strateegiaga seotud kulueesmärgi kohta.
+   Test: kas muutuseks on üldse põhjust? („mitte midagi teha“ on alati variant.)
 
-2. MajandusLik juhtum
-   VariantideHindamine "do minimum" baasJoone vastu,
-   kasutaDES sotsiaalset kulu-kasu-analüüsi või
-   kuluefektiivsuse-analüüsi.
-   Test: milline variant maksimeerib netoAvalikKu väärtust?
-   Vaata ../social-cost-benefit-analysis/ ja
-   ../cost-effectiveness-analysis-in-government/
+2. Majanduslik juhtum
+   Variantide hindamine „minimaalse tegevuse“ lähtealuse suhtes,
+   kasutades sotsiaalset kulu-tulu analüüsi või kulutõhususe analüüsi.
+   Test: milline variant maksimeerib avaliku netoväärtuse?
+   Vt ../social-cost-benefit-analysis/ ja ../cost-effectiveness-analysis-in-government/
 
-3. KommertsJuhtum
-   TuruKaasamine, hankeTee, riskiJaotus ostja ja tarnija
-   vahel.
-   Test: on eelistatud variant hangitav vastuVõetavaTeL
-   tingimusteL?
+3. Kommertsjuhtum
+   Turuga suhtlemine, hanketee, riskide jaotus ostja
+   ja tarnija vahel.
+   Test: kas eelistatud varianti saab hankida vastuvõetavatel tingimustel?
 
-4. FinantsJuhtum
-   Taskukohasus osakondlike eelArvePiiride sees,
-   rahastamisAlliKas, bilansi käsitlus.
-   Test: saame me seda endale lubada, sel aastal ja igal
-   järgneval aastal?
+4. Finantsjuhtum
+   Taskukohasus ministeeriumi eelarvepiirides, rahastamisallikas,
+   bilansiline käsitlus.
+   Test: kas me saame seda endale lubada sel aastal ja igal järgneval aastal?
 
-5. JuhtimisJuhtum
-   HalDus, projektiPlaan, kasuteostuseKAva, riskiRegister.
-   Test: suudab see organisatsioon seda tegelikult tarnida?
-   Vaata ../benefits-realization/
+5. Juhtimisjuhtum
+   Juhtimine, projektiplaan, kasu realiseerimise plaan, riskiregister.
+   Test: kas see organisatsioon suudab selle tegelikult ellu viia?
+   Vt ../benefits-realization/
 ```
 
-MajandusLik juhtum on, kus kvantitatiivne hindamine elab: variante võrreldakse [sotsiaalse diskontomäärA](../sotsiaalne-diskontomäär/)-kohandatud neto-tänapäeva-väärtuse alusel, kasutaDES [sotsiaalse kulu-kasu-analüüsi](../sotsiaalse-kulu-kasu-analüüs/) meetodit, või, kus kasusid ei saa ausalt monetiseerida, [kuluefektiivsuse-analüüsi](../kuluefektiivsuse-analüüs-valitsuses/) või [multikriteeriumi-otsuste-analüüsi](../multikriteeriumi-otsuste-analüüs/) kaudu.
+Kvantitatiivne hindamine asub majanduslikus juhtumis: variante võrreldakse [sotsiaalse diskontomääraga](../sotsiaalne-diskontomäär/) korrigeeritud nüüdispuhasväärtuse alusel, kasutades [sotsiaalse kulu-tulu analüüsi](../sotsiaalse-kulu-kasu-analüüs/) meetodit, või kui kasusid ei saa ausalt rahaliselt väärtustada, [kulutõhususe analüüsi](../kuluefektiivsuse-analüüs-valitsuses/) või [mitmekriteeriumilise otsuseanalüüsi](../multikriteeriumi-otsuste-analüüs/) kaudu.
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus**: linnavalitsus, mis hindab 12 miljoni naela eluasemeRemontide IT-süsteemi, käitab viis juhtumit järgnevalt. StrateegiLinE juhtum: remontideJärjekord rikub statutoorse korrAlikE-koduDE standardi 18 kuu jooksul ilma interventsioonita. MajandusLik juhtum: kolm varianti kuluArVutatuD üle 10-aastase hindamisPerioodi 3,5 % diskontomäärAGa (2022. aasta Green Booki standardse sotsiaalse-aja-preferentsi-määrA kohaselt) — "do minimum" (paika legacy-süsteem, NPV −4,1m£), "ostA" (COTS-platVorm, NPV +2,3m£), "ehitA" (skräddersyd platVorm, NPV +0,6m£, kui 40 % optimismiKallutatuSt tarkvaraArenduse jaoks rakendatakse diskonteerimataSE kapitaliKuluSE vastu, Green Book Lisa A kohaselt). "ostA" võidab majanduslikE juhtumi. KommertsJuhtum: kaks elujõulist tarnijat eksisteerib, konkurentSiHanked on teostatavad — läbib. FinantsJuhtum: kapital saadaval Public Works Loan Board'ist, tuluKulud mahuvad keskPika-tähtajaLiSE finantsPlaani sisse — läbib. JuhtimisJuhtum: linnavalitsus on tarninud kaks võrreldAvat süsteemi viimase viie aasta jooksul — läbib. Ettepanek jätkub "ostA"-ga.
+**Kohalik omavalitsus**: £12 miljoni suurust eluasemete remondi IT-süsteemi hindav nõukogu läbib viis juhtumit järgmiselt. Strateegiline juhtum: remondijärjekord rikub ilma sekkumiseta 18 kuu jooksul seadusjärgset korralike kodude standardit (decent homes). Majanduslik juhtum: kolm varianti kalkuleeritud 10-aastase hindamisperioodi peale 3,5 % diskontomääraga (2022. aasta Green Booki standardse sotsiaalse ajaeelistuse määra järgi) — „minimaalne tegevus“ (pärandsüsteemi lappimine, NPV −£4,1 mln), „ostmine“ (valmistoode, NPV +£2,3 mln), „ehitamine“ (eritellimusel platvorm, NPV +£0,6 mln pärast tarkvaraarenduse 40 % optimismikallutatuse rakendamist diskonteerimata kapitalikulule Green Booki lisa A järgi). Majandusliku juhtumi võidab ostmine. Kommertsjuhtum: on kaks elujõulist tarnijat, konkurentsipõhine hange on teostatav — läbib. Finantsjuhtum: kapital on saadaval Public Works Loan Boardilt, tegevuskulud mahuvad keskpika perioodi finantsplaani — läbib. Juhtimisjuhtum: nõukogu on viimase viie aasta jooksul ellu viinud kaks võrreldavat süsteemi — läbib. Ettepanek liigub edasi „ostmisega“.
 
-**Keskvalitsuse osakond**: ettepanek tugeva majandusliKu juhtumiGa (NPV +40m£), kuid kus ainult üks tarnija omab asjakohast akrediteeringut, ebaõnnestub kommertsJuhtumi testiS konkurentsi-pinge jaoks, sundiDES kas üksik-pakkumise-vabastuse (oma kontrolliKoormaGa) või spetsifikatsiooni ümber-disainimise turu avamiseks — majanduslik juhtum üksi ei oleks seda kunagi paljastanud.
+**Keskvalitsuse ministeerium**: ettepanek tugeva majandusliku juhtumiga (NPV +£40 mln), kuid kus asjakohane akrediteering on ainult ühel tarnijal, kukub läbi kommertsjuhtumi konkurentsi testis, sundides kas ainupakkumise erandit (millel on oma kontrollikoormus) või spetsifikatsiooni ümberkujundamist turu avamiseks — majanduslik juhtum üksi poleks seda kunagi esile toonud.
 
 ## Seos tarkvaraarendusega
 
-InseneriMeeskonnad valitsuse või toetuseRahastatud organisatsioonide sees näevad tavaliselt ainult majandusLikKu juhtumit, sest see on osa, mida toote- ja inseneriJuhtkonnalt palutakse õigustada ("mis on selle migratsiooni ROI?"). Kuid äriJuhtum, mis läbib Treasury või toetusKomitee, vajab kõiki viit, ja insenerid on sageli paremini-positsioneeritud inimesed vastama kommertsJuhtumiLe (saab seda tegelikult hankida, või see lukustab meid ühe tarnija proprietaarse formaadi sisse?) ja juhtimisJuhtumiLe (on meil tarneVõimekus, või sõltub see kolmest konkreetsest inimesest, kes ei lahku?). Käsitle taotlust "ainult äriJuhtumi numbrite" kohta taotluSe üheS viiendikuS tegelikust otsusest. Vaata [value for money](../raha-eest-saadav-väärtus/), kuidas majandusliKu juhtumi väljund tavaliselt kokkuVõetakse, ja [omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/) finantsJuhtumi tavalise kvantitatiivse tuuma jaoks.
+Valitsuses või toetustega rahastatud organisatsioonides töötavad inseneride meeskonnad näevad tavaliselt ainult majanduslikku juhtumit, sest just seda osa palutakse toote- ja inseneriosakonna juhtidel põhjendada („mis on selle migratsiooni ROI?“). Kuid Treasury või toetuskomisjoni läbiv äriloogika vajab kõiki viit, ja insenerid on sageli parimal positsioonil vastama kommertsjuhtumile (kas seda saab tegelikult hankida või lukustab see meid ühe tarnija suletud vormingusse?) ja juhtimisjuhtumile (kas meil on tarnevõimekus või sõltub see sellest, et kolm konkreetset inimest ei lahku?). Käsitlege palvet „ainult äriloogika numbrite“ järele palvena ühe viiendiku tegeliku otsuse järele. Vt [raha eest saadav väärtus](../raha-eest-saadav-väärtus/) selle kohta, kuidas majandusliku juhtumi tulemust tavaliselt kokku võetakse, ja [omamise kogukulu](../koguomandikulu-statslikus-it-s/) finantsjuhtumi tavapärase kvantitatiivse tuuma kohta.
 
 ## Lõksud
 
-- **MajandusliKu juhtumi kirjutamine esimesena ja strateegiliSe juhtumi kohandamine selleGa sobivaKs.** Green Book Review 2020 leidis täpselt selle ebaõnnestumisMustri, mis vedas hindamisKallutatuSt kohtade ja sektorite suunas, mis olid juba hästi-tõendatud, kinnistaDES regionaalset ebavõrdsust; strateegiline juhtum peaks kehtestama eesmärgi enne variantide võrdlemist.
-- **"Do minimum" käsitlemine "ei tee midagi"-na.** Korrektne baasJoon on madalaimA-kuluGa variant, mis endiselt vastab minimaalsEteLe juriidilisteLe või turvalisuseKohustusteLe, mitte fantaasia null-kulutuSeSt — võrdlemine liteRaalse nulliGa inflatsioonib iga variandi ilmset väärtust.
-- **KommertsLiku ja juhtimisliKu juhtumi vahele jätmine, sest majanduslik juhtum on tugev.** Kõrge NPV-GA ettepanek, mida ei saa hankida konkurentSi-korraS või tarnida sponsoriva organisatsiooni poolt, ei ole rahastaTAv ettepanek; Treasury retsensendid lükkavad korrapäraselt tagasi sellistel põhjustel, isegi veenva majandusliKu juhtumiGA.
-- **Viie-juhtumi mudeli rakendamine üks korD, alguSeS.** Green Book nõuab juhtumi taasKülastamist igal järgneval kinnitusVäravaL (strateegiLinE visandJuhtum, visandÄriJuhtum, täisÄriJuhtum), kui kulud ja tõendid kindlustuvad — juhtum, mis on külmutatud visandi etapis, jätab vahele kuluEskalatsiooni, mille hilisem värav oleks tabanud.
+- **Majandusliku juhtumi kirjutamine esimesena ja strateegilise juhtumi kohandamine sellele.** Green Book Review 2020 leidis, et just see ebaõnnestumise viis kallutas hindamist juba hästi tõendatud kohtade ja sektorite poole, kinnistades piirkondlikku ebavõrdsust; strateegiline juhtum peaks eesmärgi paika panema enne variantide võrdlemist.
+- **„Minimaalse tegevuse“ käsitlemine „mitte millegi tegemisena“.** Õige lähtealus on odavaim variant, mis täidab endiselt minimaalsed õiguslikud või ohutuskohustused, mitte fantaasia nullkulust — sõna-sõnalise nulliga võrdlemine paisutab iga variandi näilist väärtust.
+- **Kommerts- ja juhtimisjuhtumi vahelejätmine, sest majanduslik juhtum on tugev.** Kõrge NPV-ga ettepanek, mida ei saa konkurentsipõhiselt hankida ega toetava organisatsiooni poolt ellu viia, ei ole rahastatav ettepanek; Treasury hindajad lükkavad sellistel alustel rutiinselt tagasi ka veenva majandusliku juhtumiga ettepanekuid.
+- **Viie juhtumi mudeli rakendamine üks kord, alguses.** Green Book nõuab, et juhtum vaadataks üle igas järgnevas heakskiiduväravas (strateegiline ülevaatlik juhtum, ülevaatlik äriloogika, täielik äriloogika), kui kulud ja tõendid täpsustuvad — ülevaatlikus etapis külmutatud juhtum jätab vahele kulude kasvu, mille hilisem värav oleks tabanud.
 
 ## Allikad
 
@@ -70,5 +64,4 @@ InseneriMeeskonnad valitsuse või toetuseRahastatud organisatsioonide sees näev
   <https://www.gov.uk/government/publications/the-green-book-appraisal-and-evaluation-in-central-government>
 - HM Treasury. "Green Book Review 2020: findings and response." 2020.
   <https://www.gov.uk/government/publications/green-book-review-2020-findings-and-response>
-- HM Treasury / Infrastructure and Projects Authority. "Guide to developing the project business
-  case." <https://www.gov.uk/government/publications/project-business-case-guide>
+- HM Treasury / Infrastructure and Projects Authority. "Guide to developing the project business case." <https://www.gov.uk/government/publications/project-business-case-guide>

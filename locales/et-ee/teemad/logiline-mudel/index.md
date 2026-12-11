@@ -1,54 +1,52 @@
-# Logiline mudel
+# Loogikamudel
 
-LogiLine mudel on lineaarne diagramm, mis ühendab sisendid, tegevused, väljundid, tulemused, ja mõju programmiLe, loetuD vasakuLt paremaLe vastutusAhelaNa: ressursid lähevad sisse, tegevused toimuvad, väljundid toodetakse, tulemused muutuvad kasusaajateLe, ja mõju päLöub laiemaL või pikeMal ajaSkaalal. See on standardStruktuur, mida rahastajad ja audiitorid eeldavad, et programm oleks selle vastu raporteeritaV, ja edasi-suunatuD vastE tagasi-kaardistatuD [muutuSe teooriaLe](../muutuse-teooria/).
+Loogikamudel on lineaarne skeem, mis ühendab programmi sisendid, tegevused, väljundid, tulemused ja mõju ning mida loetakse vasakult paremale vastutusahelana: ressursid lähevad sisse, tegevused toimuvad, väljundid toodetakse, abisaajate olukord muutub ja mõju koguneb laiemal või pikemal ajaskaalal. See on standardne struktuur, mille alusel rahastajad ja audiitorid ootavad programmilt aruandlust, ning tagasisuunas kaardistatud [muutuse teooria](../muutuse-teooria/) ettepoole suunatud vaste.
 
 ## Miks see on oluline
 
-HM Treasury Magenta Book spetsifitseerib logiLisE mudeli kui nõutuD elemendi programmHindamisE disainiL, ja rahastajad nagu National Lottery Community Fund ehitavad oma taotluS- ja raporteerimis-mallid täpselt sellE viie-veergu ahela ümber. Selle väärtus on, et see sunnib programmi angma, ühes diagrammiS, mida see kulutab, mida see selleGa teeb, mida see toodab, ja — kriitiLiselt — mis peaks selle tulemuseL muutuma, spetsiifilisuseAstmeL, mida proosaLõik kipuB varjama. LogiLine mudel, millel on täiDetud sisendite ja tegevuste veerg, kuid tühi või hägus tulemuste veerg, on diagnoositav pilguGa, mis on täpselt, miks rahastajad küsivad seda.
+HM Treasury Magenta Book nimetab loogikamudelit programmihindamise disaini kohustuslikuks osaks, ja sellised rahastajad nagu National Lottery Community Fund ehitavad oma taotlus- ja aruandlusvormid just selle viieveerulise ahela ümber. Selle väärtus seisneb selles, et see sunnib programmi ühel skeemil välja ütlema, mida see kulutab, mida sellega teeb, mida toodab ja — mis kõige olulisem — mis peaks selle tulemusel muutuma, sellise täpsusega, mida proosalõik kipub varjama. Loogikamudel, millel on täidetud sisendite ja tegevuste veerg, kuid tühi või ebamäärane tulemuste veerg, on esimese pilguga diagnoositav, ja just seepärast rahastajad seda küsivad.
 
 ## Arvutus
 
-LogiLine mudel on struktuuriLinE ahel, mitte formula:
+Loogikamudel on pigem struktuurne ahel kui valem:
 
 ```
-Sisendid       Tegevused       Väljundid         Tulemused            Mõju
-(kohustatuD    (mis neiga      (otseseD,         (muutus              (pikaAjalinE,
- ressursid)     tehakse)        loendatavaD       kasusaajaDeLe)        populatsiooni-
-                                 toodetE)                                tasandi või
-                                                                         süsteemne
-                                                                         muutus)
+Sisendid         Tegevused         Väljundid           Tulemused             Mõju
+(rakendatud      (mida nendega     (otsesed,           (muutus               (pikaajaline,
+ ressursid)       tehakse)          loendatavad         abisaajatele)         elanikkonna tasandi
+                                    tooted)                                   või süsteemne muutus)
 ```
 
-Igal veerul peaks olema spetsiifilisEM kui eelmiseL: sisendid on see, mida kulutad, tegevused on see, mida teed, väljundid on see, mis tarnitakse efektist sõltumata, tulemused on see, mis muutub selle tulemuseL — distinktsioon kaetud täielikult [tulemustes versus väljundites](../tulemused-versus-väljundid/) — ja mõju on vastupidav, sageli vaid-osaLiselt-omistaTaV, pikaAjalinE muutus.
+Iga veerg peaks olema eelmisest täpsem: sisendid on see, mida kulutate, tegevused on see, mida teete, väljundid on see, mis tarnitakse olenemata mõjust, tulemused on see, mis selle tulemusel muutub — eristus, mida käsitleb täielikult teema [tulemused versus väljundid](../tulemused-versus-väljundid/) —, ja mõju on püsiv, sageli ainult osaliselt omistatav pikaajaline muutus.
 
 ## Läbitöötatud näide
 
-**Kohalik omavalitsus (digitaalne võlaNõustamisE teenus)**:
+**Kohalik omavalitsus (digitaalne võlanõustamisteenus)**:
 
-- Sisendid: 180 000 £ aastane eelArve, 4,0 FTE nõustajat, juhtumiHaldusSüsteem.
-- Tegevused: outreach-sessioonid, üks-ühele-võlaNõustamisE kohtumised.
-- Väljundid: 900 kohtumist tarnitud; 750 võla- ja toetusPlaani väljaStatuD.
-- Tulemused: klientidest, kes jõuavad 6-kuuLiSeNi jälgimiSeNi, 60 % (450 750-st) raporteerivad vähendatud võlgA, keskmiselt 1200 £ vähenemine kliendi kohta — 540 000 £ agregeeritud võla-vähenemiNe.
-- Mõju: mõõdetav langus kodutuSe-taotlusteS teenuse klienDiBaasiSt üle kahE aasta, vaid osaLiselt omistataV sellele teenuSeLe koos muudeGa interventsioonideGa (vaata [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)).
+- Sisendid: £180 000 aastaeelarve, 4,0 täistööajaga nõustajat, juhtumihaldussüsteem.
+- Tegevused: teavitussessioonid, individuaalsed võlanõustamise kohtumised.
+- Väljundid: 900 läbiviidud kohtumist; 750 väljastatud võla- ja toetuskava.
+- Tulemused: 6 kuu järelkontrollini jõudnud klientidest 60 % (750-st 450) teatavad võlgnevuste vähenemisest, keskmiselt £1200 kliendi kohta — kokku £540 000 võlgnevuste vähenemist.
+- Mõju: kahe aasta jooksul teenuse kliendibaasist tulevate kodutuse taotluste mõõdetav vähenemine, mis on sellele teenusele omistatav ainult osaliselt koos muude sekkumistega (vt [kontrafaktuaalne analüüs](../kontrafaktuaalne-analüüs/)).
 
-**Heategevusorganisatsioon (toidupanga-suunamise-partnerlus)**:
+**Heategevusorganisatsioon (toidupanga suunamispartnerlus)**:
 
-- Sisendid: 45 000 £, 1,5 FTE koordinaatorit, partnerluSLepingud 12 suunamisAmetiGa.
-- Tegevused: suunamise-triaazh, pakeTIde pakkimine ja levitAmine.
-- Väljundid: 5000 toiduPaketi levitatuD 1100 leibkonnaLe.
-- Tulemused: 68 % uuritud leibkonDADeSt (748 1100-st) raporteerivad parandatuD toiduKindlustatuSe 4-nädalaseL jälgimisKõneL.
-- Mõju: panus vähendatuD kohaliku-kriisiteenuse-nõudluSeSSE, tõendatuD ainult agregeeritud ala-statistikaS, mitte omistataV ainult sellele heategevusorganisatsioonile.
+- Sisendid: £45 000, 1,5 täistööajaga koordinaatorit, partnerluslepingud 12 suunava asutusega.
+- Tegevused: suunamiste triaaž, pakkide pakkimine ja jagamine.
+- Väljundid: 5000 toidupakki jagatud 1100 leibkonnale.
+- Tulemused: 68 % küsitletud leibkondadest (1100-st 748) teatavad 4 nädala järelkõnes paranenud toiduga kindlustatusest.
+- Mõju: panus kohaliku kriisiteenuste nõudluse vähenemisse, tõendatud ainult piirkonna koondstatistikas, mitte omistatav ainult sellele heategevusorganisatsioonile.
 
 ## Seos tarkvaraarendusega
 
-LogiLine mudel on lähedal literAalseLe andmeMudeliLe tulemusteSüsteemiLe: sisendid ja tegevused on operatiivsed andmed, mida juba omad (kulutus, personal, sessiooniLogid); väljundid on lihtsad instrumenteeriDA, sest need loendatakse tarne-punktiS; tulemused vajavad sihilikult disainitud jälgimiS-andmete-kogumist (uuringud, administratiivsE-andme-sidumine), mida ei eksisteeri, kui keegi ei ehita seda; mõju vajab tavaliselt sidutud, longitudinaalseid, või populatsiooni-tasandi andmeid väljaspool mistahes ühE programmi süsteeme. Insenerid, kes ehitavad raporteerimisRiistaD, peaksid lükkama tellijaid defineerima tulemuse- ja mõju-indikaatoreid disaini-ajaL, selle asemel, et vaikimisi minna väljundeiD-ainult-dashboardi suunas, sest see on, mida transaktSiooniline andmestik juba toetab. Vaata [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodiKs, mis väärtustab tulemus- ja mõju-veerge spetsiifiliSelt, ja [kasuteostuS](../kasuteostus/) jälgimiSeKs, kas mõju-veerg tegelikult tarnitud.
+Loogikamudel on peaaegu sõna-sõnaline andmemudel tulemuste süsteemile: sisendid ja tegevused on tegevusandmed, mis teil juba on (kulud, töötajad, sessioonide logid); väljundeid on lihtne mõõta, sest need loendatakse osutamise hetkel; tulemused nõuavad teadlikult kavandatud järelandmete kogumist (küsitlused, haldusandmete linkimine), mida ei teki, kui keegi seda ei ehita; mõju nõuab tavaliselt lingitud, pikiuuringu- või elanikkonna tasandi andmeid väljaspool ühe programmi süsteeme. Aruandlustööriistu ehitavad insenerid peaksid suunama tellijaid määratlema tulemus- ja mõjunäitajad disainietapis, selle asemel et vaikimisi piirduda ainult väljundite töölauaga, sest seda toetavad tehinguandmed juba niigi. Vt [sotsiaalne tulu investeeringult](../sotsiaalne-tulu-investeeringult/) meetodi kohta, mis väärtustab just tulemuste ja mõju veerge, ning [kasu realiseerimine](../kasuteostus/) selle jälgimise kohta, kas mõjuveerg tegelikult saavutati.
 
 ## Lõksud
 
-- **Väljunditeja peatumine.** Dashboard, mis raporteerib tarnitud kohtumiSi või levitatud pakeTE, ja implitseerib kasu, raporteerib tegevuSt, mitte tulemusi — vaata [tulemused versus väljundid](../tulemused-versus-väljundid/).
-- **Puudub väidetud põhjusLik seos veergude vahel.** LogiLine mudel sätestab ahela, kuid mitte, miks tegevused peaksid tootma väljundeid, mis peaksid tootma tulemusi; see ratsionaal kuulub [muutuSe teooriaLe](../muutuse-teooria/), ja logiLine mudel selleTa taga on testimata.
-- **Selle käsitlemine ühekordse taotluS-dokumendiNa.** LogiLised mudelid, mis on toodetud ainult rahastuS-taotluSe rahuLdamiSeKs ja mitte kunagi uuendatud, lõpetavad peegeldamisE sellE, mida programm tegelikult teeb.
-- **Omistamise-kreep mõju-veeruS.** Populatsiooni-tasandi muutuSe väitmine, mis on põhjustatud ainult üheST programmiST, kontrafaktuaaliTa, ülehindab, mida tõendid toetavad.
+- **Väljunditel peatumine.** Töölaud, mis raporteerib läbiviidud kohtumisi või jagatud pakke ja vihjab kasule, raporteerib tegevust, mitte tulemusi — vt [tulemused versus väljundid](../tulemused-versus-väljundid/).
+- **Veergude vahel puudub sõnastatud põhjuslik seos.** Loogikamudel nimetab ahela, kuid mitte seda, miks tegevused peaksid tootma väljundeid, mis omakorda peaksid tootma tulemusi; see arutluskäik kuulub [muutuse teooriasse](../muutuse-teooria/), ja loogikamudel, mille taga seda pole, on testimata.
+- **Selle käsitlemine ühekordse taotlusdokumendina.** Loogikamudelid, mis koostatakse ainult rahastustaotluse rahuldamiseks ja mida kunagi ei uuendata, lakkavad peegeldamast seda, mida programm tegelikult teeb.
+- **Omistamise roomamine mõjuveerus.** Elanikkonna tasandi muutuse väitmine üksnes ühe programmi põhjustatuna, ilma kontrafaktuaalita, liialdab sellega, mida tõendid toetavad.
 
 ## Allikad
 

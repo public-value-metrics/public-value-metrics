@@ -1,79 +1,72 @@
-# Riikliku sektori küberturvalisuse väärtus
+# Avaliku sektori küberturvalisuse väärtus
 
-RiiklikU sektori küberturvalisuSE väärtus on distsipliin riski-vähenemiSe hinnaStamiSeKs: mis on väärT, muudaMaKs kodaniku-andmete-rikkumise vähem tõenäoliseKs, arvestades, et turvalisuSE-kulutuS ei toodA mingit nähtavAt väljundiT, kui see töötab, ja väga nähtavAt üheT, kui see ebaõnnestub? TeenuSeLe, mis hoiab toetusE-registreid, tervishoiuAndmeid, või maksuRegistreid, on see "nähtamaTu-kui-töötab"-omaDus täpselt, miks see vajab selgeSõnalist väärtuSe-argumenTi, mitte lihtsalt compliance-afKrüüsTust.
+Avaliku sektori küberturvalisuse väärtus on riski vähendamise hinnastamise distsipliin: kui palju on väärt muuta kodanike andmete leke vähem tõenäoliseks, arvestades, et turvakulutused ei tooda toimides nähtavat väljundit, kuid ebaõnnestudes väga nähtava? Toetuste-, tervise- või maksuandmeid hoidva teenuse puhul on just see omadus „toimides nähtamatu“ põhjus, miks see vajab selgesõnalist väärtusargumenti, mitte ainult nõuetele vastavuse linnukest.
 
 ## Miks see on oluline
 
-Ühendkuningriigi National Cyber Security Centre Cyber Assessment Framework (CAF) annab riiklikuteLe organisatsioonideLe struktureeritud viisi muutmaKs turvalisuSt hinnataVaKs, tulemuS-põhiseKs distsipliiniKs, mitte checkListiKs: see defineerib neli kõrgE-tasemE eesmärkI (turvalisuSE-riski-haldamine, kaitse cyberRünnakuTe vastu, cyberTurvalisuSE-sündmuste detekteerimine, ja incidentiDe mõju minimeerimine), lõiGatuNa panustavaTeKs tulemuSteKs, mille vastu süsteemI-omanikKu saaB hinnata, samaS vaimuS, nagu [digitaalseS teenusestandardis](../digitaalne-teenusestandard/) punkt 9 ("looB turvalinE teenus, mis kaitseb kasutajaTe privaatsust"). Mida CAF-hindamine kaitseb vastu, oMab dokumenteeritud hinnA-etiketti: IBM Cost of a Data Breach Report jälgib keskmiSt rikkumisE-kulu sektori järGi, ja on konsistentSelt leiDnud riiklikU sektori madalaMa otsA vahemikuST, võrreldaDes finantsiGa või tervishoiuGa — hiljutiseD väljaandeD panevaD riiklikU sektori keskmiSe ligikaudu $2,6-2,9 miljoniLe rikkumise kohta — kuid "madalaM kui finants" ei ole "madal," ja riiklikud rikkumised kannaVaD kulusid, mida raporti figuurid ei fikseeri täielikult: kodanikE usalduSe kaotuS digiTaalseteST kanaliteST, mis vähendab [digiTaalsE-kasutuselevõtu](../kanalivahetuse-säästud/), millEST kanalivahetuSE-äriJuhtumid sõltuvaD, ja poliitiline ja juriidiline kulu eksponeeriMiSeST andmeid, mida riik sundiS kodanikke üleAndMa esmalt.
+Ühendkuningriigi National Cyber Security Centre'i küberhindamisraamistik (Cyber Assessment Framework, CAF) annab avaliku sektori organisatsioonidele struktureeritud viisi muuta turvalisus hinnatavaks, tulemuspõhiseks distsipliiniks, mitte kontrollnimekirjaks: see määratleb neli kõrgetasemelist eesmärki (turvariski juhtimine, kaitse küberrünnete eest, küberturvasündmuste tuvastamine ja intsidentide mõju minimeerimine), mis on jagatud toetavateks tulemusteks, mille järgi süsteemi omanikku saab hinnata, samas vaimus nagu [digitaalse teenusestandardi](../digitaalne-teenusestandard/) 9. punkt („looge turvaline teenus, mis kaitseb kasutajate privaatsust“). Sellel, mille eest CAF-hindamine kaitseb, on dokumenteeritud hinnasilt: IBM-i Cost of a Data Breach Report jälgib keskmist leketekulu sektorite kaupa ja on järjekindlalt leidnud, et avalik sektor on vahemiku madalamas otsas võrreldes rahanduse või tervishoiuga — viimased väljaanded panevad avaliku sektori keskmiseks umbes $2,6–2,9 miljonit lekke kohta —, kuid „madalam kui rahanduses“ ei ole „madal“, ja valitsuse lekked kannavad kulusid, mida aruande arvud täielikult ei kajasta: kodanike usalduse kaotus digikanalite vastu, mis pärsib [digitaalset kasutuselevõttu](../kanalivahetuse-säästud/), millest kanalinihke äriloogikad sõltuvad, ning poliitiline ja õiguslik kulu andmete paljastamisest, mida riik sundis kodanikke üldse üle andma.
 
 ## Arvutus
 
-TurvalisuSE-investeeringut väärtustatakse viisil, kuidas mistahes riski-vähendamiSE-kulutuSt väärtustatakse: eeldataVA-kao-vähenemiSeNa, kasutaDes klassikalist riskiHaldusE-identiteedi.
+Turvainvesteeringut väärtustatakse samamoodi nagu mis tahes riski vähendamise kulutust: oodatava kahju vähenemisena, kasutades klassikalist riskijuhtimise samasust.
 
 ```
-AnnualiseerituD KaO-Ootus (ALE) = ÜksiKU KaO-OotuS (SLE) ×
-                                 AnnualiseerituD
-                                 ForekoMisE-MäärA (ARO)
+Aastane oodatav kahju (ALE) = ühekordne oodatav kahju (SLE)
+                              × aastane esinemissagedus (ARO)
 
-TurvalisuSE-kontrolli väärtus =
-  ALE_enne_kontrolli − ALE_pärast_kontrolli − kontrolli
-  aastane kulu
+Turvameetme väärtus =
+  ALE_enne_meedet − ALE_pärast_meedet − meetme aastakulu
 
-Kontroll on väärT rahastaDa, kui:
-  (ALE_enne − ALE_pärast) > kontrolli aastane kulu
+Meedet tasub rahastada, kui:
+  (ALE_enne − ALE_pärast) > meetme aastakulu
 
-CAF-hindamine ei väljaStA otse tõenäosust, kuid teenuSe CAF-
-tulemuSe-profiil (millised panustavaD tulemused on
-"saavutatud," "osaLiselt saavutatud," või "ei saavutatuD")
-on mõistlik proksi-sisend ARO hinDamiSeKs — süsteem ühEta
-haldaTud privilegeeritud ligiPääSuTa või testiTa incidentI-
-respons-plaanITa oMab materiaalSelt kõrgeMA realistlikU ARO
-kui üks mõlemaGa olemaS.
+CAF-hindamine ei anna otse tõenäosust, kuid teenuse
+CAF-tulemusprofiil (millised toetavad tulemused on „saavutatud“,
+„osaliselt saavutatud“ või „saavutamata“) on mõistlik asendussisend
+ARO hindamiseks — süsteemil, millel on haldamata privilegeeritud
+ligipääs või testimata intsidentidele reageerimise plaan, on
+realistlik ARO oluliselt kõrgem kui süsteemil, kus mõlemad on paigas.
 ```
 
 ## Läbitöötatud näide
 
-**MaaKonna juhtumiHalDuSE-süsteem, mis hoiab sotsiaalhoolDusE-registreid 40 000 elanikuLe**:
+**Maakonnanõukogu juhtumihaldussüsteem, mis hoiab 40 000 elaniku sotsiaalhoolekande andmeid**:
 
 ```
-ÜksiKU KaO-OotuS (rikkumiSe-kulu), kasutaDes statslikU-
-sektori-keskmist viimaSeST IBM Cost of a Data Breach Report'iST
-≈ £2,1m (konverteeritud, suurusJärgu-figuur — genereeri
-alati uuesti praeguseST raporti-väljaanDest, ei taaskasuta
-fikseeritud numbrit)
+Ühekordne oodatav kahju (lekke kulu), kasutades avaliku sektori
+keskmist hiljutisest IBM Cost of a Data Breach Reportist ≈ £2,1 mln
+(konverteeritud suurusjärgu arv — tuletage alati uuesti kehtivast
+aruande väljaandest, mitte ärge kasutage fikseeritud numbrit uuesti)
 
-Praegune ARO (haldamaTa privilegeeritud ligiPääs, testiMaTa
-incidentI-respons, siseMiSe CAF-iseHindamiSE järGi, mis näitab
-mitut "ei saavutatuD"-tulemust) ≈ hinnanguliselt 8% aastaS
-  ALE_enne = £2,1m × 0,08 = £168 000/aastas
+Praegune ARO (haldamata privilegeeritud ligipääs, testimata
+intsidentidele reageerimine, sisemise CAF-enesehindamise järgi,
+mis näitab mitut „saavutamata“ tulemust) ≈ hinnanguliselt 8 % aastas
+  ALE_enne = £2,1 mln × 0,08 = £168 000 aastas
 
-PakutuD kontroll: privilegeeritud-ligiPääsu-haldus + testiTud
-incidentI-respons-plaan, viiv relevantsEd CAF-tulemused
-"saavutatuD"-oleKusSe, hinnanguliselt kärpiDes ARO 3%-le/
-aastas
-  ALE_pärast = £2,1m × 0,03 = £63 000/aastas
+Kavandatud meede: privilegeeritud ligipääsu haldus + testitud
+intsidentidele reageerimise plaan, mis viib asjakohased CAF-tulemused
+olekusse „saavutatud“, hinnanguliselt vähendab ARO 3 %-le aastas
+  ALE_pärast = £2,1 mln × 0,03 = £63 000 aastas
 
-Kontrolli aastane kulu (riistaD + protsess + testimine) =
-£45 000
+Meetme aastakulu (tööriistad + protsess + testimine) = £45 000
 
-Kontrolli väärtus = (168 000 − 63 000) − 45 000 =
-£60 000/aastas netoPositiivne — rahasta sedA. Aritmeetika
-näitab ka, kontroll oleKs ikka väärT rahastaDa ligi kolm
-korda kõrgeMA kuluGa, mis on sellE tüüpi tundlikKuse-kontroll,
-mis peaks kaasnEma mistahes ALE-figuuriGa, mis on ehitatud
-hinnatuD tõenäosuste peal.
+Meetme väärtus = (168 000 − 63 000) − 45 000 = £60 000 aastas
+  neto positiivne — rahastage. Aritmeetika näitab ka, et meedet
+  tasuks rahastada ka peaaegu kolmekordse kulu juures, ja just
+  selline tundlikkuskontroll peaks saatma iga hinnangulistel
+  tõenäosustel põhinevat ALE arvu.
 ```
 
 ## Seos tarkvaraarendusega
 
-Insenerid oMavaD enamust hooBaDeST ALE-võrdSusEs: ligiPääSu-kontrolli-disain, sõltuvuSte- ja patchi-hüGieen, logimise- ja detektsiooni-kaTvuS, ja incidentI-respons-riistaD liigutaVaD kõik ARO-termini otse, mis on, miks CAF-hindamine loeB tehniliseKs arhitektuuri-läbiVaateKs nii palju, kui poliitiliseKs audiTiKs. See on [tehniline võlg kui avaliku väärtuse erosioon](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/) selle kõige akuuTseMaS vormIs — patchiMaTa, monitooriMaTa, halvasti-ligiPääsu-kontrollitud süsteemid on võlg, millE intressi-makse on tail-risk, ei stabiilsE lohistus — ja see peaks olema forEenitud vastu [koGu-omandiKulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/), nii et turvalisuSE-kulutuS ei ole käsitletud eraldi süsteemi tõeliseST jooksvaST kuluST. See on ka otseNe sisend [value-for-money](../raha-eest-saadav-väärtus/)-hindamisTele Green Book all: riski-kohandatuD kulu on osa mistahes variantideHindamiSE "kulu"-pooleST, ei eelMõtE, mis on boltitud lõppu.
+Insenerid omavad enamikku ALE võrrandi hoobadest: ligipääsukontrolli disain, sõltuvuste ja paikade hügieen, logimise ja tuvastamise katvus ning intsidentidele reageerimise tööriistad liigutavad kõik otse ARO liiget, mistõttu CAF-hindamine meenutab sama palju tehnilise arhitektuuri ülevaatust kui poliitikaauditit. See on [tehniline võlg kui avaliku väärtuse kulumine](../tehniline-võlg-kui-avaliku-väärtuse-erosioon/) selle kõige teravamal kujul — paikamata, jälgimata ja halva ligipääsukontrolliga süsteemid on võlg, mille intressimakse on sabarisk, mitte ühtlane pidurdus —, ja see tuleks ühildada teemaga [omamise kogukulu valitsuse IT-s](../koguomandikulu-statslikus-it-s/), et turvakulutusi ei käsitletaks süsteemi tegelikust käituskulust eraldi. See on ka otsene sisend [raha eest saadava väärtuse](../raha-eest-saadav-väärtus/) hindamistesse Green Booki alusel: riskiga korrigeeritud kulu on iga variantide hindamise „kulu“ poole osa, mitte lõpus külge poltitud järelmõte.
 
 ## Lõksud
 
-- **CAF-iseHindamiSE käsitlemine turvalisuSeNa ise.** LõpetatuD hindamine kirjelDab turvalisuSE-positsiooni; see ei looB üht — väärtus on saavutatud tulemustEs, ei dokumendis.
-- **GlobAalSe-keskmise-rikkumisE-kulude kasutamine lokaalseKs hinnanguKs kohandamaTa.** IBM figuurid on keskmised üle suurTE, varieeruVate samplite; väikseS kohalikuS omavalitsuSES realistlik üksiK-kao-ootuS on harva sama kui rahVusLikuL valitsuSE-osakonnaL.
-- **Tail-risk-psühholoogiA ignoreerimine investeerimis-otsusteS.** Madal aastane tõenäosus muudab turvalisuSE-kulutuSe lihtsaKs lükataDA edasi lõputult, õigE selleni aastaNi, mil see ei ole — ALE-arvutuSe tundlikKuse-testimine vastu AROde vahemikuLe, nagu läbitöötatud näiteS, vastuAstub sellE.
-- **Ainult IBM-stiiLi-rikkumiSE-kulu loenDamine, ei usalduSE-kulu.** Rikkumine, mis vähendab kodanikE valmidust kasutada digiTaalsEid kanaleid, eroDeerib [kanalivahetuSE-säästuDe](../kanalivahetuse-säästud/) juhtumit aastateKs edasI, kulu, mis harva on inkludeeritud rikkumise-kulu-hinnanguteS.
+- **CAF-enesehindamise käsitlemine turvalisuse endana**: lõpetatud hindamine kirjeldab turvaseisundit; see ei loo seda — väärtus on saavutatud tulemustes, mitte dokumendis.
+- **Globaalsete keskmiste lekkekulude kasutamine kohaliku hinnanguna ilma kohanduseta**: IBM-i arvud on keskmised suurtest ja mitmekesistest valimitest; väikese kohaliku omavalitsuse realistlik ühekordne oodatav kahju on harva sama mis riikliku ministeeriumi oma.
+- **Sabariski psühholoogia eiramine investeerimisotsustes**: madal aastane tõenäosus muudab turvakulutuste lõputu edasilükkamise lihtsaks, kuni aastani, mil see enam ei õnnestu — ALE arvutuse tundlikkuse testimine ARO vahemiku suhtes, nagu läbitöötatud näites, töötab sellele vastu.
+- **Ainult IBM-stiilis lekkekulu, mitte usalduskulu arvestamine**: leke, mis vähendab kodanike valmisolekut digikanaleid kasutada, õõnestab [kanalinihke säästude](../kanalivahetuse-säästud/) argumenti veel aastaid hiljem — kulu, mida lekkekulu hinnangutesse harva arvatakse.
 
 ## Allikad
 

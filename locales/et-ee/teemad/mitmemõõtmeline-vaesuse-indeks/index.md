@@ -1,42 +1,36 @@
-# Mitmemõõtmeline vaesuse indeks (MPI)
+# Mitmemõõtmeline vaesusindeks (MPI)
 
-MPI mõõdab vaesust kattuVaTe puuduSteNa, mida isik kogeb samaAegSelt — tervises, hariduSeS, ja elamisStandardites — selle asemel, et seda mõõdetaKs ainult sissetulekuGa, mis langeb alla joonE. Selle väljaTöötaS Oxford Poverty and Human Development Initiative (OPHI) Sabina Alkire'i ja James Foster'i poolt, ja seda on avaldatuD koos UNDP'GA igAS Human Development Report'is alates 2010, koos [Human Development Index'iGa](../inimarengu-indeks/).
+MPI mõõdab vaesust kui kattuvaid puudusi, mida inimene kogeb korraga — tervises, hariduses ja elatustasemes —, mitte ainult kui sissetuleku langemist alla piiri. Selle töötasid välja Oxford Poverty and Human Development Initiative (OPHI) koos Sabina Alkire ja James Fosteriga, ning alates 2010. aastast on seda avaldatud koos UNDP-ga igas inimarengu aruandes [inimarengu indeksi](../inimarengu-indeks/) kõrval.
 
 ## Miks see on oluline
 
-SissetulekU-vaesuSE-joonED missiVaD inimesed, kes oMavaD piisavalt kontant-sissetulekut, kuid kelLel puudub puhas vesi, koolihariDus, või kes elavaD üle lapse surma — ja need missiVaD faktI, et puudused klastEruvaD: leibkond ühEta elektriTa on disproportsionaalSelt tõenäoliseLt ka ühEta sanitatSiooniTa ja oMab allToitunuD lapse. Alkire-Foster-meetod, millE peal MPI on ehitatud, loeB igA isikU puudusi üle kümnE indikaatori, grupeeritud kolmEks võrdSelt kaalutuD dimensiooniKs — tervis, haridus, elamisStandardid — ja klasseFitseerib isiku "MPI-vaeseKs" ainult, kui nendE kaalutuD puudusE-skoor ületab fikseeritud tärskli, fikseeriDes kattuvuSt, mida komplekt eraldi üksik-indikaatori-statistikuid ei saaKs. OPHI avaldab täieliku metodoloogia ja riigi-andmed <https://ophi.org.uk/multidimensional-poverty-index/>-s; globAalnE MPI, millE see vedaB koos UNDP'GA, katab nüüD üle 110 riigi. Tarkvara jaoks, mis on ehitatud anti-vaesuSE-programmidELe — kontant-ülekanDed, sotsiaalhoolDuse-triaazh, abi-sihtimine — on MPI indikaatori-sett sageli lähim asi standardiseeritud puudusE-skeemiLe, mis on juba valideeritud dusinaTE rahVuslikKu statistikaAmeti poolt.
+Sissetuleku vaesuspiirid jätavad kahe silma vahele inimesed, kellel on piisavalt rahalist sissetulekut, kuid puudub puhas vesi või koolitee või kes on üle elanud lapse surma — ja nad jätavad kahe silma vahele asjaolu, et puudused kuhjuvad: elektrita leibkonnal on ebaproportsionaalselt suur tõenäosus, et tal puuduvad ka kanalisatsioon ja et tal on alatoidetud laps. Alkire-Fosteri meetod, millele MPI on ehitatud, loendab iga inimese puudused kümnes näitajas, mis on rühmitatud kolme võrdse kaaluga mõõtmesse — tervis, haridus, elatustase —, ja liigitab kellegi „MPI järgi vaeseks“ ainult siis, kui tema kaalutud puuduseskoor ületab fikseeritud läve, tabades kattuvust, mida eraldi ühe näitaja statistikad tabada ei suuda. OPHI avaldab täieliku metoodika ja riikide andmed aadressil <https://ophi.org.uk/multidimensional-poverty-index/>; globaalne MPI, mida see koos UNDP-ga peab, hõlmab nüüd üle 110 riigi. Vaesusevastaste programmide jaoks ehitatud tarkvara jaoks — rahaülekanded, sotsiaalhoolekande triaaž, abi sihtimine — on MPI näitajate kogum sageli lähim asi standardiseeritud puuduseskeemile, mis on juba kümnetes riiklikes statistikaametites valideeritud.
 
 ## Arvutus
 
 ```
-10 indikaatorit, 3 dimensiooni, kumbki dimensioon kaalutuD
-1/3-GA:
+10 näitajat, 3 mõõdet, iga mõõtme kaal 1/3:
 
-Tervis (1/3):            toiTumine (1/6), lasteSuremuS (1/6)
-Haridus (1/3):            koolihariDuse-aastaD (1/6),
-                         kooliKohalKäimine (1/6)
-ElamisStandardid (1/3):   küpsetamise-kütus, sanitatsioon,
-                         joogiVesi, elektriSus, elamispind,
-                         varad (1/18 igaüKs)
+Tervis (1/3):          toitumine (1/6), laste suremus (1/6)
+Haridus (1/3):         kooliaastate arv (1/6), koolis käimine (1/6)
+Elatustase (1/3):      toidu valmistamise kütus, kanalisatsioon, joogivesi,
+                       elekter, eluase, vara (igaüks 1/18)
 
-PuudusE-skoor (c) = indikaatorite kaalude summA, millES
-                   isik on puudulik
+puuduseskoor (c) = nende näitajate kaalude summa, milles inimesel on puudus
 
-isik on "MPI-vaene", kui c ≥ 1/3 (vaesuSE-lõiKEpunkt,
-k = 33%)
+inimene on „MPI järgi vaene“, kui c ≥ 1/3 (vaesuspiir, k = 33 %)
 
-H (hulgaSuhe) = MPI-vaeste arv / koGu populatsioon
-A (intensiivsus)       = keskmine puudusE-skoor ainult MPI-
-                        vaesTe seas
+H (vaeste osakaal) = MPI järgi vaeste arv / kogu elanikkond
+A (intensiivsus)   = keskmine puuduseskoor ainult MPI järgi vaeste seas
 
 MPI = H × A
 ```
 
-Sest MPI multipliTseerib *osakaalu*, mis on vaesEd, sellEGa, *kui* vaeSEd nad on, saaVaD kaks regiooni samaGa hovedTellinG-suhteGa omaDa väga erinevaid MPI-skoore, kui puudused on raskeMaD üheS — sama "ei substitUtsiooni üle dimensioonide"-loogika, mis on HDI geomeetrilise keskmise taga.
+Kuna MPI korrutab vaeste *osakaalu* sellega, *kui* vaesed nad on, võivad kahel sama vaeste osakaaluga piirkonnal olla väga erinevad MPI skoorid, kui ühes on puudused raskemad — sama „mõõtmete vahel ei asendata“ loogika, mis on HDI geomeetrilise keskmise taga.
 
 ## Läbitöötatud näide
 
-**1000-inimese rahVuslik uuring**: 350 identifitseeritaKse multidimensiOnaalSelt vaeseKs (puudusE-skoor ≥ 33 %). Nende 350 vaese indiviidi seaS, on keskmine puudusE-skoor 45 %.
+**1000 inimese riiklik küsitlus**: 350 tuvastatakse mitmemõõtmeliselt vaestena (puuduseskoor ≥ 33 %). Ainult nende 350 vaese inimese seas on keskmine puuduseskoor 45 %.
 
 ```
 H = 350 / 1000                = 0,350
@@ -44,31 +38,30 @@ A = 0,45
 MPI = H × A = 0,350 × 0,45    = 0,1575
 ```
 
-**Kahe distriktI võrdlemine võrdSe hulgaSuheGa**: Distrikt A oMab H = 0,30 ja A = 0,40 (palju vaeseid, moderaatSelt puudulikud); Distrikt B oMab H = 0,30 ja A = 0,60 (sama arv vaeseid, kuid raskeMalt puudulikuD — puudub elektriSus *ja* sanitatsioon *ja* kooliKohalKäimine samAAegSelt).
+**Kahe võrdse vaeste osakaaluga ringkonna võrdlus**: ringkonnas A on H = 0,30 ja A = 0,40 (palju vaeseid, mõõduka puudusega); ringkonnas B on H = 0,30 ja A = 0,60 (sama arv vaeseid, kuid raskema puudusega — korraga puuduvad elekter *ja* kanalisatsioon *ja* koolis käimine).
 
 ```
 MPI_A = 0,30 × 0,40 = 0,120
 MPI_B = 0,30 × 0,60 = 0,180
 ```
 
-Sama hulgaSuhe, 50 % kõrgEM MPI Distriktis B — sihtimiSsüsteem, baseeritud vaid hulgaSuhe-vaesuSel, rangjastaKs kahte distrikti identiLiselt ja missiKs, et Distrikt B vajab sügavaMat interventsiooni.
+Sama vaeste osakaal, ringkonnas B 50 % kõrgem MPI — ainult vaeste osakaalul põhinev sihtimissüsteem järjestaks kaks ringkonda ühtemoodi ja jätaks märkamata, et ringkond B vajab sügavamat sekkumist.
 
 ## Seos tarkvaraarendusega
 
-- SotsiaalseteLe programmidELe juhtumiHalDuSe- ja õigustatuSe-süsteemid säilitaVaD sageli juba mitmed kümneST indikaatoriST (elamispind, kooliKohalKäimine, tervise-markerid) eraldi siloDes; Alkire-Foster-tellimiSE-meetod on valmiS skeem nende kombineerimiSeKs üheKs puudusE-skooriKs, selle asemel, et ehitada skräddersyd skoorimis-mudel algusest peale.
-- HulgaSuhe-/intensiivsuSe-jaotuS (H × A) on üldiselt kasulik mustEr igaLe dashboardile, mis raporteerib "kui palju on mõjutatuD" koos "kui tõsiselT" — mõlema kollapseerimine üheKs numbriKs, nagu toores-prevalentsi-statistikaD teevaD, peidaB täpselt sedA sihtGruppi, mis vajab kõige rohkem ressursSi.
-- MPI-stiiLiSed indikaatori-dashboardid koMpoNeeruvaD naturaalSelt [kulu-abiSaaja-kohta](../kulu-abisaaja-kohta/)-raporteerimiSeGa anti-vaesuSE-programmidELe: kulu MPI-vähenemiSe-punkti kohta on kaitstAv ühik erinevaTe interventsioonide võrdlemiSeKs (kontant-ülekanne vs. sanitatSiooniInfrastruktuur).
+- Sotsiaalprogrammide juhtumihaldus- ja abikõlblikkussüsteemid hoiavad sageli juba mitut kümnest näitajast (eluase, koolis käimine, tervisemarkerid) eraldi silodes; Alkire-Fosteri loendusmeetod on valmis skeem nende ühendamiseks üheks puuduseskooriks, selle asemel et ehitada eritellimusel hindamismudel nullist.
+- Osakaalu ja intensiivsuse jaotus (H × A) on üldiselt kasulik muster iga töölaua jaoks, mis raporteerib „kui palju on mõjutatud“ koos „kui rängalt“ — mõlema kokkusurumine üheks numbriks, nagu teevad toored levimusstatistikad, peidab just selle juhtumi, mis vajab kõige rohkem ressurssi.
+- MPI-laadsed näitajate töölauad sobivad loomulikult kokku [kulu abisaaja kohta](../kulu-abisaaja-kohta/) aruandlusega vaesusevastaste programmide puhul: kulu MPI vähenemise punkti kohta on kaitstav ühik väga erinevate sekkumiste võrdlemiseks (rahaülekanne vs. kanalisatsioonitaristu).
 
 ## Lõksud
 
-- **Kümne indikaatori käsitlemine universaalseteNa.** OPHI globAalseD MPI-indikaatorid on kalibreeritud tvär-riigi-võrreldAvuSeKs; rahVuslikud MPId (palju riike, sealhulgas mitu LõuNa-AasiaS ja AafrikaS, avaldavaD oma) kohandavaD indikaatoreid ja kaalud lokaalSeLe kontekstiLe, ja need kaks ei ole otse võrreldAvad.
-- **H raporteerimine üksi.** HulgaSuhe ignoreerib intensiivsust täielikult; raporteeri alati A koos sellEGa, või MPI ise.
-- **Eeldamine, et MPI-vaene ja sissetulek-vaene on sama populatsioon.** OPHI oma riigi-brieFid näitaVad tüüpiliselt ainult osaLiSt kattuvust nendE kahE vahel; programm, mis sihib ainult sissetulek-vaeseid, missiB süstemaatiLiselt meaningful osa multidimensiOnaalSelt vaestEst.
+- **Kümne näitaja käsitlemine universaalsetena** — OPHI globaalse MPI näitajad on kalibreeritud riikidevahelise võrreldavuse jaoks; riiklikud MPI-d (paljud riigid, sealhulgas mitu Lõuna-Aasias ja Aafrikas, avaldavad oma) kohandavad näitajaid ja kaale kohalikule kontekstile, ja need kaks ei ole otse võrreldavad.
+- **Ainult H raporteerimine** — vaeste osakaal eirab intensiivsust täielikult; raporteerige või arvutage alati selle kõrval A või MPI ise.
+- **Eeldus, et MPI järgi vaesed ja sissetuleku järgi vaesed on sama rühm** — OPHI enda riigiülevaated näitavad tavaliselt kahe rühma vahel ainult osalist kattuvust; ainult sissetuleku järgi vaeseid sihtiv programm jätab süstemaatiliselt märkimisväärse osa mitmemõõtmeliselt vaestest kõrvale.
 
 ## Allikad
 
 - Oxford Poverty and Human Development Initiative. "Multidimensional Poverty Index."
   <https://ophi.org.uk/multidimensional-poverty-index/>
-- Alkire S, Foster J. "Counting and Multidimensional Poverty Measurement." Journal of Public
-  Economics, 2011.
-- UNDP & OPHI. "Global Multidimensional Poverty Index" (annual report).
+- Alkire S, Foster J. "Counting and Multidimensional Poverty Measurement." Journal of Public Economics, 2011.
+- UNDP & OPHI. "Global Multidimensional Poverty Index" (aastaaruanne).
