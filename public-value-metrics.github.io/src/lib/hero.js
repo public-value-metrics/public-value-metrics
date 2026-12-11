@@ -536,6 +536,10 @@ export const HERO = {
  "fa-ir": {
   "tagline": "ریاضیات ارزش عمومی، مثال‌ها و استدلال‌ها برای مهندسان نرم‌افزار.",
   "translations": "ترجمه‌ها: "
+ },
+ "gu-in": {
+  "tagline": "સોફ્ટવેર એન્જિનિયરો માટે જાહેર મૂલ્યનું ગણિત, ઉદાહરણો અને તર્ક.",
+  "translations": "અનુવાદો: "
  }
 };
 
@@ -626,6 +630,7 @@ export const ENDONYMS = {
  "gd-001": "Gàidhlig",
  "gd-gb": "Gàidhlig (An Rìoghachd Aonaichte)",
  "gu-001": "ગુજરાતી",
+ "gu-in": "ગુજરાતી (ભારત)",
  "ha-001": "Hausa",
  "he-001": "עברית",
  "hr-001": "Hrvatski",

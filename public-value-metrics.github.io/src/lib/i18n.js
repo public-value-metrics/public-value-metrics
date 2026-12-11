@@ -3278,6 +3278,7 @@ const TRANSLATIONS = {
 	'gd-001': gd,
 	'gd-gb': gd,
 	'gu-001': gu,
+	'gu-in': gu,
 	'ha-001': ha,
 	'he-001': he,
 	'hr-001': hr,
