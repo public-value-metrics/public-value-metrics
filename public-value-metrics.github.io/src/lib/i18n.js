@@ -3272,6 +3272,7 @@ const TRANSLATIONS = {
 	'eu-001': eu,
 	'eu-es': eu,
 	'fa-001': fa,
+	'fa-ir': fa,
 	'ga-001': ga,
 	'ga-ie': ga,
 	'gd-001': gd,

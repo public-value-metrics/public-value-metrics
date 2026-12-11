@@ -532,6 +532,10 @@ export const HERO = {
  "bho-in": {
   "tagline": "सॉफ्टवेयर इंजीनियरन खातिर सार्वजनिक मूल्य के गणित, उदाहरण आ तर्क।",
   "translations": "अनुवाद: "
+ },
+ "fa-ir": {
+  "tagline": "ریاضیات ارزش عمومی، مثال‌ها و استدلال‌ها برای مهندسان نرم‌افزار.",
+  "translations": "ترجمه‌ها: "
  }
 };
 
@@ -616,6 +620,7 @@ export const ENDONYMS = {
  "eu-001": "Euskara",
  "eu-es": "Euskara (Espainia)",
  "fa-001": "فارسی",
+ "fa-ir": "فارسی (ایران)",
  "ga-001": "Gaeilge",
  "ga-ie": "Gaeilge (Éire)",
  "gd-001": "Gàidhlig",
