@@ -7,6 +7,7 @@
 // Runs at build time only: every route that calls this is prerendered.
 
 import { Marked } from 'marked';
+import { accessibleMarkup } from './accessible-markdown.js';
 import GithubSlugger from 'github-slugger';
 import { resolve } from '$app/paths';
 import { isExternal, rewriteHref } from './paths.js';
@@ -78,7 +79,7 @@ export function render(source, file) {
 	return {
 		title,
 		summary: firstParagraph(body),
-		html: marked.parse(body),
+		html: marked.use(accessibleMarkup).parse(body),
 		headings
 	};
 }
