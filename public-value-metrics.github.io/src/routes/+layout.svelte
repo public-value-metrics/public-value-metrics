@@ -112,7 +112,13 @@
 	// search have no per-locale slug). With no locale in the URL at all
 	// (the root picker, /about/), there's nothing to preserve — go to that
 	// locale's home.
+	let restoredOnce = false;
+
 	function navigateToLocale(next) {
+		// The first call after a full page load is the picker's automatic
+		// restore of the saved locale, not a choice the reader made.
+		const restoring = !restoredOnce;
+		restoredOnce = true;
 		// The picker also calls this when it merely *follows* the URL (a
 		// link, Back/Forward, a direct load): it applies the new locale and
 		// fires onChange. Those are not user choices, and `page` can still
@@ -136,6 +142,8 @@
 		// A search (/?<target>) is on the root page: the picker's automatic
 		// restore of the stored locale must not navigate away and drop it.
 		if (page.url.pathname === '/' && page.url.search) return;
+		// Nor may that restore carry a reader away from /about/.
+		if (restoring && page.url.pathname !== '/') return;
 		goto(resolve(`${next}/`), { refreshAll: true });
 	}
 </script>
