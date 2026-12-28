@@ -144,7 +144,10 @@
 		if (page.url.pathname === '/' && page.url.search) return;
 		// Nor may that restore carry a reader away from /about/.
 		if (restoring && page.url.pathname !== '/') return;
-		goto(resolve(`${next}/`), { refreshAll: true });
+		// From "/" make a full navigation: swapping the chooser for the locale
+		// page in place shifts the layout under the reader (Lighthouse CLS).
+		if (page.url.pathname === '/') location.replace(resolve(`${next}/`));
+		else goto(resolve(`${next}/`), { refreshAll: true });
 	}
 </script>
 
